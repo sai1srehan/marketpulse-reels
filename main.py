@@ -3442,10 +3442,11 @@ def slot_task():
         h, _, task = item.partition(":")
         if h.strip().isdigit() and task.strip().lower() in ("animated", "queued"):   # story reels only, never posts
             plan[int(h)] = task.strip().lower()
-    # the planned hour nearest to now (GitHub often starts scheduled runs late)
-    gap = lambda h: min((hour - h) % 24, (h - hour) % 24)
-    best = min(plan, key=gap, default=None)
-    return plan[best] if best is not None and gap(best) <= 1.25 else "none"
+    # GitHub often starts scheduled runs 1-2 hours LATE: a run belongs to the latest planned hour that started up to
+    # 3.5 hours ago (or is at most 30 minutes ahead)
+    late = lambda h: (hour - h + 0.5) % 24 - 0.5
+    ok = [h for h in plan if late(h) <= 3.5]
+    return plan[min(ok, key=late)] if ok else "none"
 
 
 # -------------------------------- manual mode: you make the clip with your own Gemini plan, the bot does the rest

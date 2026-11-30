@@ -9,7 +9,8 @@ on:
     #   06:30 Kaggle makes 2 videos -> video 1 posts ~08:30 | 12:30 video 2 (saved)
     #   16:30 Kaggle makes 2 more  -> video 3 posts ~18:30 | 21:30 video 4 (saved, Telugu prime time)
     # 2 Kaggle sessions a day stay inside the free 30 GPU hours a week.
-    - cron: "0 1,7,11,16 * * *"
+    # minute 17, not 0: runs queued at the top of the hour are delayed most by GitHub
+    - cron: "17 1,7,11,16 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
