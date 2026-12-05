@@ -1,5 +1,18 @@
-run at 2026-12-05T08:24:15.997442+00:00 event=schedule
+run at 2026-12-05T11:59:59.239384+00:00 event=schedule
 MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: free Pollinations
-THIS RUN: queued
-No queued reel waiting (the last Kaggle run made only one, or it was already posted).
+THIS RUN: animated
+Story written by Gemini (gemini-3.8-flash)
+  image attempt 1 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
+  waiting 45s for the free image tier
+  reel 1 opening picture via pollinations (the GPU redraws it in the cute style)
+Short idea 1: ఇసుక తిన్నెలపై చిన్ని గెంతు | A tiny chubby desert jerboa named Bujji with fluffy cream fur, huge dark doe eyes, and a jaunty red bandana around its neck. AND A graceful golden-brown baby camel named Ramu with big dreamy eyes, thick eyelashes, and a bright royal-blue tasselled ne
+  Story: పొడుగు ఒంటెలా నడవాలని బుజ్జి ఎలుక పుల్లలు కట్టుకుంది. / ఒక్కసారిగా పుల్లలు విరిగి బుజ్జి ఇసుకలో జారడం మొదలైంది. / భయపడకుండా గుండ్రంగా మారి మెత్తని పరుపుపై దొర్లి చేరింది. / ఒంటె చప్పట్లు కొట్టగా తన ప్రత్యేకత గుర్తించి బుజ్జి మురిసిపోయింది. / నీతి: ఇతరులను అనుకరించే బదులు మన సొంత సహజ గుణాన్ని గౌరవించడమే నిజమైన గెలుపు.
+Gemini gemini-3.8-flash busy (503), retrying
+Story written by Gemini (gemini-3.8-flash)
+  reel 2 opening picture via pollinations (the GPU redraws it in the cute style)
+Short idea 2: వరి చేనులో బుజ్జి క్షమాపణ | Chintu is a plump, fuzzy bright orange field mouse with huge expressive black eyes and a tiny sky-blue scarf. AND Giri is a cheerful emerald-green grasshopper with oversized cartoon eyes, long twitching antennae, and a cute little red knitted cap.
+  Story: చింటూ వేగంగా పరిగెడుతూ గిరి పేర్చిన వరి గింజలను పడేసాడు. / గిరి కన్నీళ్లు చూసి చింటూ మనసుతో క్షమించమని వేడుకున్నాడు. / గిరి నవ్వుతూ చింటూతో కలిసి గింజలను తిరిగి పోగు చేశాడు. / ఒక చిన్న క్షమాపణ వారి స్నేహాన్ని మళ్లీ మెరిపించింది. / నీతి: మనసుతో చెప్పే చిన్న క్షమాపణ ఎటువంటి కలతనైనా క్షణంలో కరిగించేస్తుంది.
+  Kaggle push: Kernel push error: Maximum batch GPU session count of 2 reached.
+  Kaggle video failed: Kaggle push failed: Kernel push error: Maximum batch GPU session count of 2 reached.
+No reel got enough animated scenes (see the video lines above).
 Nothing made this run; the next scheduled run will try again.
