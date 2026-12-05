@@ -1828,7 +1828,58 @@ def still_to_clip(img_path, out_path, seconds, move):
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(img_path), "-vf", vf, "-frames:v", str(n),
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", str(out_path)])
 
+_MOTION_OFF = False   # set to True once the free GPU quota runs out, so we stop wasting time retrying
 
+def animated_shot(img, motion, out, seconds, seed, move):
+    """Turn ONE picture into a moving shot of `seconds` length (1080x1920, 30 fps).
+    1) real motion: Wan 2.2 image-to-video on the free Hugging Face GPU (up to 2 chained parts of <=5 s,
+       the second part starts from the last frame of the first, so the picture's look stays identical);
+    2) fallback: the old camera move over the still (set REQUIRE_MOTION=1 to skip the run instead)."""
+    global _MOTION_OFF
+    if not _MOTION_OFF:
+        try:
+            parts, src, left = [], img, seconds
+            for k in range(2):
+                if left < 0.4:
+                    break
+                step = min(5.0, left)
+                raw = out.with_name(f"{out.stem}_raw{k}.mp4")
+                animate_still(src, motion, raw, max(2.0, step), seed + k)
+                fixed = out.with_name(f"{out.stem}_p{k}.mp4")
+                have = media_seconds(raw)
+                vf = (f"minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:vsbmc=1,"
+                      f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},"
+                      f"unsharp=5:5:0.45:5:5:0.0,setsar=1,format=yuv420p")
+                if step > have:
+                    vf += f",tpad=stop_mode=clone:stop_duration={step - have:.2f}"
+                run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-vf", vf, "-t", f"{step:.2f}",
+                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", str(fixed)])
+                parts.append(fixed)
+                left -= step
+                if left >= 0.4:
+                    nxt = out.with_name(f"{out.stem}_last{k}.png")
+                    last_frame(fixed, nxt)
+                    src = nxt
+            if len(parts) == 1:
+                shutil.copy(parts[0], out)
+            else:
+                lst = out.with_name(f"{out.stem}_list.txt")
+                lst.write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
+                run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
+                     "-c", "copy", str(out)])
+            print(f"  shot animated with real motion ({len(parts)} part(s))")
+            return "motion"
+        except QuotaError as e:
+            _MOTION_OFF = True
+            print(f"  free GPU quota used up: {str(e)[:120]}")
+        except Exception as e:
+            print(f"  animation failed: {str(e)[:200]}")
+    if os.getenv("REQUIRE_MOTION") == "1":
+        raise QuotaError("no real motion available and REQUIRE_MOTION=1")
+    still_to_clip(img, out, seconds, move)
+    print("  shot uses the camera-move fallback")
+    return "camera"
+    
 def make_pixar_clips(story, force=False):
     """Fills clips/<story id>/ with Pixar-style shots. Keyframes are kept in keyframes/ so you can also
     feed them to a free image-to-video tool by hand and drop the result in as shotN.mp4."""
@@ -1850,7 +1901,9 @@ def make_pixar_clips(story, force=False):
                 prov = free_image(f"{scene} {looks} {PIXAR_STILL}.", seed + i, still)
                 cover_fit(still)
                 print(f"  shot {i}/{len(scenes)} keyframe via {prov}")
-            still_to_clip(still, clip, secs, CAMERA_MOVES[(i - 1) % len(CAMERA_MOVES)])
+            animated_shot(still, f"{scene} The characters move naturally with expressive faces and body motion, "
+                                 f"smooth cinematic camera, consistent look.",
+                          clip, secs, seed + i, CAMERA_MOVES[(i - 1) % len(CAMERA_MOVES)])
             made.append(clip)
         except Exception as e:
             print(f"  shot {i} failed: {str(e)[:300]}")
@@ -3111,12 +3164,12 @@ def generate_trend_reel(state, ig_titles):
         clips = []
         for i, img in enumerate(imgs):
             dur = max(1.0, bounds[i + 1] - bounds[i])
-            # quick cuts hold attention: a long line gets two different camera moves on its picture
-            parts = [dur] if dur < 4.5 else [dur / 2, dur - dur / 2]
-            for k, p_dur in enumerate(parts):
-                c = d / f"shot{i}_{k}.mp4"
-                still_to_clip(img, c, p_dur, moves[(i + k * 3) % len(moves)])
-                clips.append(c)
+            c = d / f"shot{i}.mp4"
+            motion = (f"{shots[i][1]} The scene comes alive with natural, smooth, lifelike motion: the main subject "
+                      f"moves, small details animate (wind, water, light, sparkles), gentle cinematic camera push-in. "
+                      f"Keep exactly the same look and colours, no new objects appear.")
+            animated_shot(img, motion, c, dur, seed + i, moves[i % len(moves)])
+            clips.append(c)
         cmd = ["ffmpeg", "-y", "-loglevel", "error"]
         for c in clips:
             cmd += ["-i", str(c)]
