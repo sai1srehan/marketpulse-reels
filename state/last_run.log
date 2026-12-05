@@ -1,19 +1,19 @@
-run at 2026-12-05T02:35:00.586935+00:00 event=schedule
+run at 2026-12-05T05:09:46.872972+00:00 event=workflow_dispatch
 MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: free Pollinations
 THIS RUN: animated
 Story written by Gemini (gemini-3.8-flash)
   reel 1 opening picture via pollinations (the GPU redraws it in the cute style)
-Short idea 1: రాత్రి వేళ చిన్ని కారు కొత్త పరుగు | A cute pocket-sized bright yellow wooden toy car named Rayyi with big expressive glossy headlight eyes and a tiny red knitted beanie on its roof. AND A small chubby mint-green plush bunny named Bujji with large black bead eyes, floppy ears, and a bri
-  Story: రాత్రి వేళ పరుగు తీసిన చిన్ని కారు జారి కింద పడింది. / వెంటనే వచ్చిన బుజ్జి బొమ్మ దానిని లేపి ధైర్యం చెప్పింది. / స్నేహితుడి అండతో ఆ చిన్ని కారు మళ్లీ వేగం పెంచింది. / కలిసి చేసిన ప్రయత్నంతో ఆ కారు పైకి చేరి గెలిచింది. / నీతి: పడిపోయిన ప్రతీసారీ తిరిగి లేచి సాగడమే అసలైన గెలుపు.
-Story written by Gemini (gemini-3.8-flash)
-Short concept attempt 1 failed: too similar to an earlier video
+Short idea 1: సరస్సు ఒడ్డున సంక్రాంతి చిరునవ్వు | Gopi is a chubby, soft-feathered sky-blue kingfisher bird with large curious cartoon eyes, wearing a tiny bright-yellow knitted beanie cap. AND Chintu is a miniature pastel-pink snail with big glossy black eyes on soft eyestalks, wearing a cute emera
+  Story: సంక్రాంతి వేళ కొలనులో చిట్టి నత్త పండు తేవడం చూసి కింగ్‌ఫిషర్ రెక్కలాడించింది. / పక్షి తొందరపాటుకు తామరాకు ఊగి పండు నీటిలో జారబోయింది. / వెంటనే రెక్కలు ముడుచుకుని, పక్షి కదలకుండా నిశ్శబ్దంగా వేచి ఉంది. / నిదానంగా చేరిన నేస్తంతో కలిసి తియ్యని పండును ఆనందంగా ఆరగించింది. / నీతి: హడావిడి లేకుండా మనసును ప్రశాంతంగా ఉంచుకుంటే ఏ మంచి పనైనా సులభంగా నెరవేరుతుంది.
 Story written by Gemini (gemini-3.8-flash)
   image attempt 1 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
+  waiting 44s for the free image tier
+  image attempt 2 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
   waiting 45s for the free image tier
   reel 2 opening picture via pollinations (the GPU redraws it in the cute style)
-Short idea 2: మామిడి తోటలో చిట్టి నేస్తం ధైర్యం | Chitti: A tiny, fluffy amber-orange squirrel with a bushy tail, wearing a small bright red neck scarf, with big glossy brown expressive eyes. AND Bujji: A chubby sky-blue baby sparrow with downy feathers, wearing a tiny sunny-yellow cap, with huge sp
-  Story: తోటలో బుజ్జి పిట్ట తన విత్తనం చీకటి తొర్రలో పోగొట్టుకుంది. / భయపడుతున్న స్నేహితుడిని చూసి చిట్టి ఉడుత ధైర్యంగా ముందుకు వచ్చింది. / గుండెనిబ్బరంతో తొర్రలోకి చేయి పెట్టి ఆ విత్తనాన్ని బయటకు తీసింది. / స్నేహితుడి మొహంలో నవ్వు చూసి ఇద్దరూ సంతోషంగా కౌగిలించుకున్నారు. / నీతి: స్నేహితుడి కన్నీరు తుడవడానికి చూపించే ధైర్యమే నిజమైన బలం.
-  Kaggle push: Kernel version 46 successfully pushed.  Please check progress at https://www.kaggle.com/code/saisrehan1/telugu-reel-video
+Short idea 2: మేఘాల డాబాపై చిట్టి విరిమొగ్గ | Bujji, an emerald-green tiny cartoon tree frog with enormous sparkling brown eyes, wearing a bright yellow rain cap. AND Chintu, a plump pastel-orange garden snail with a spiral sky-blue shell, expressive black eyes, and a tiny red knitted scarf.
+  Story: డాబాపై వర్షంలో బుజ్జి కప్ప ముకుళించుకున్న మొగ్గను బలవంతంగా విప్పబోయింది. / పక్కనే ఉన్న నత్త చింటూ బుజ్జి చేతిని సున్నితంగా పట్టుకుని ఆగమంది. / ఇద్దరూ కాసేపు వర్షపు చినుకులను చూస్తూ ఎంతో నిశ్శబ్దంగా ఎదురుచూశారు. / వాన వెలవగానే మొగ్గ అందంగా వికసించి తేనె బిందువును బహుమతిగా ఇచ్చింది. / నీతి: ప్రకృతి అందాన్ని మరియు జీవితపు మధురిమను అందుకోవడానికి తొందరపాటు కాక నిశ్శబ్దమైన ఓర్పే అవసరం.
+  Kaggle push: Kernel version 47 successfully pushed.  Please check progress at https://www.kaggle.com/code/saisrehan1/telugu-reel-video
   Kaggle GPU working... 1 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 2 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 4 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
@@ -61,19 +61,19 @@ Short idea 2: మామిడి తోటలో చిట్టి నేస్
   Kaggle GPU working... 67 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 68 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 70 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 72 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 71 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 73 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 75 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 74 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 76 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 78 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 77 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 79 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 81 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 80 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 82 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 84 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 83 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 85 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 87 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 86 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 88 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 90 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 89 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 91 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 93 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 94 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
@@ -106,6 +106,7 @@ Short idea 2: మామిడి తోటలో చిట్టి నేస్
   Kaggle GPU working... 135 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 136 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 138 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 139 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
   Kaggle video failed: Kaggle finished without clips (status: saisrehan1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
 No reel got enough animated scenes (see the video lines above).
 Nothing made this run; the next scheduled run will try again.
