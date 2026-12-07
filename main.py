@@ -3049,14 +3049,23 @@ def generate_pixar_short(state, ig_titles):
 
 
 def post_queued(state, ig_titles):
+    """Posts the saved reel; when there is none (an earlier run failed, was skipped or was delayed by GitHub), makes a
+    fresh animated reel on Kaggle instead, so the slot is never empty. QUEUED_FALLBACK_ANIMATED=0 turns that off."""
+    if post_saved_reel(state, ig_titles):
+        return True
+    if os.getenv("QUEUED_FALLBACK_ANIMATED", "1") == "0":
+        return False
+    print("No saved reel to post, so this run makes a new animated reel instead (posts 1, saves 1).")
+    # generate_pixar_short first collects an earlier Kaggle job if one is pending, and never starts a second one
+    return generate_pixar_short(state, ig_titles)
+
+
+def post_saved_reel(state, ig_titles):
     """Posts the reel the previous Kaggle run kept (fetched into queued/ by the workflow). Returns True if ready."""
     q = pathlib.Path("queued")
     meta_p, video = q / "meta.json", q / "reel.mp4"
     if not (meta_p.exists() and video.exists() and video.stat().st_size > 100000):
         print("No queued reel waiting (the last Kaggle run made only one, or it was already posted).")
-        # a Kaggle job that finished after its run gave up: post its reels now
-        if state.get("kaggle_pending") and kaggle_ready():
-            return bool(collect_pending(state, int(os.getenv("KAGGLE_QUEUED_SLOT_WAIT_MIN", "60"))))
         return False
     meta = json.loads(meta_p.read_text(encoding="utf-8"))
     age_h = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(meta["made"])).total_seconds() / 3600
