@@ -3536,7 +3536,15 @@ def slot_task():
     # 3.5 hours ago (or is at most 30 minutes ahead)
     late = lambda h: (hour - h + 0.5) % 24 - 0.5
     ok = [h for h in plan if late(h) <= 3.5]
-    return plan[min(ok, key=late)] if ok else "none"
+    if not ok:
+        return "none"
+    best = min(ok, key=late)
+    global CURRENT_SLOT   # e.g. "2026-12-07@11": lets a backup run see that this slot was already posted
+    CURRENT_SLOT = f"{(now - dt.timedelta(hours=late(best))).date().isoformat()}@{best}"
+    return plan[best]
+
+
+CURRENT_SLOT = ""
 
 
 # -------------------------------- manual mode: you make the clip with your own Gemini plan, the bot does the rest
@@ -3810,10 +3818,18 @@ def generate():
     if os.getenv("PIXAR_STORIES") == "1" and os.getenv("PIXAR_FORMAT", "short") == "short":
         # every 3 hours: animated story reels (Kaggle GPU) at the peak slots, devotional image posts in the others
         task = slot_task()
-        print(f"THIS RUN: {task}")
+        print(f"THIS RUN: {task}" + (f" (slot {CURRENT_SLOT})" if CURRENT_SLOT else ""))
+        if CURRENT_SLOT and CURRENT_SLOT in state.get("slots_done", []):
+            # the workflow has a backup trigger per slot (GitHub sometimes skips scheduled runs)
+            print("This slot's reel was already posted by the earlier run; nothing to do.")
+            set_output("has_post", "false")
+            return
         made = {"post": generate_devotional_post, "factpost": generate_fact_post, "queued": post_queued,
                 "trending": generate_trend_reel, "animated": generate_pixar_short}.get(task, lambda s, i: False)(state, ig)
         if made:
+            if CURRENT_SLOT and os.getenv("DRY_RUN") != "1":
+                state["slots_done"] = (state.get("slots_done", []) + [CURRENT_SLOT])[-30:]
+                save_state_dict(state)
             return
         # story videos only by default; FALLBACK_POST=1 fills a failed slot with a devotional image post
         if task in ("animated", "queued") and os.getenv("FALLBACK_POST", "0") == "1":

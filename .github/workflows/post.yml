@@ -11,6 +11,9 @@ on:
     # 2 Kaggle sessions a day stay inside the free 30 GPU hours a week.
     # minute 17, not 0: runs queued at the top of the hour are delayed most by GitHub
     - cron: "17 1,7,11,16 * * *"
+    # backup trigger ~1.5 h after each slot: GitHub sometimes skips scheduled runs (it skipped two on Dec 7).
+    # It does nothing when the slot's reel was already posted (state "slots_done").
+    - cron: "47 2,8,12,17 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
