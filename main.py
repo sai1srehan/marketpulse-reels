@@ -2614,10 +2614,10 @@ SDXL_NEG = ("realistic, photo, photorealistic, creepy, scary, ugly, deformed, di
             "signature, 2d, anime, sketch, dark, gloomy")
 
 
-def kaggle_animate(chains, workdir):
+def kaggle_push(chains, workdir):
     """chains: [{"key": png path, "image_prompt": str, "beats": [motion prompts], "seed": int}], one reel each.
     One Kaggle session animates every reel (one per T4 GPU, in parallel); inside a reel each scene continues from the
-    last frame of the previous one (one continuous scene, like the Nov 20 reel). Returns {reel index: [clip paths]}."""
+    last frame of the previous one (one continuous scene, like the Nov 20 reel). Starts the job; returns its id."""
     import io
     slug = os.getenv("KAGGLE_KERNEL_SLUG", "telugu-reel-video")
     kid = f"{kaggle_user()}/{slug}"
@@ -2657,6 +2657,9 @@ def kaggle_animate(chains, workdir):
     code, msg = kaggle_cli("kernels", "push", "-p", str(work))
     print(f"  Kaggle push: {msg[-300:]}")
     if code != 0 or "error" in msg.lower():
+        if "session count" in msg.lower():
+            print("  ::warning::Kaggle already holds 2 GPU jobs of this account (queued or running). Stop them at "
+                  "kaggle.com > Your Work (or wait until they finish); new jobs are refused until then.")
         raise RuntimeError(f"Kaggle push failed: {msg[-300:]}")
     # use the exact notebook address Kaggle reports (the account it really went to), not the one built from the secret
     m = re.search(r"kaggle\.com/code/([^/\s]+)/([^/\s?#]+)", msg)
@@ -2665,9 +2668,21 @@ def kaggle_animate(chains, workdir):
             print(f"  note: Kaggle created the notebook as {m.group(1)}/{m.group(2)} "
                   f"(set the KAGGLE_USERNAME secret to '{m.group(1)}')")
         kid = f"{m.group(1)}/{m.group(2)}"
-    deadline = time.time() + int(os.getenv("KAGGLE_TIMEOUT_MIN", "140")) * 60
-    status, t_start, errors = "", time.time(), 0
-    time.sleep(60)
+    return kid
+
+
+def kaggle_collect(kid, n_chains, workdir, minutes, queue_minutes=None):
+    """Wait (up to `minutes`) for the Kaggle job, then download its clips. Returns (clips per reel, finished?).
+    Gives up early when Kaggle keeps the job QUEUED (no free GPU / weekly hours used up) for `queue_minutes`; the job
+    stays remembered, so a later run collects it when it is done (see kaggle_pending)."""
+    queue_minutes = queue_minutes if queue_minutes is not None else int(os.getenv("KAGGLE_QUEUE_MAX_MIN", "30"))
+    work = workdir / "kaggle"
+    out = work / "out"
+    out.mkdir(parents=True, exist_ok=True)
+    for old in out.glob("*"):
+        old.unlink()
+    deadline = time.time() + minutes * 60
+    status, t_start, errors, finished = "", time.time(), 0, False
     while time.time() < deadline:
         code, status = kaggle_cli("kernels", "status", kid, timeout=120)
         s = status.lower()
@@ -2682,9 +2697,18 @@ def kaggle_animate(chains, workdir):
         errors = 0
         if "complete" in s or "error" in s or "cancel" in s:
             print(f"  Kaggle finished: {status[-120:]}")
+            finished = True
             break
-        print(f"  Kaggle GPU working... {int(time.time() - t_start) // 60} min ({status[-60:]})")
+        waited = int(time.time() - t_start) // 60
+        if "queued" in s and waited >= queue_minutes:
+            print(f"  ::warning::Kaggle has kept the GPU job QUEUED for {waited} min (no free GPU for this account: "
+                  "usually the weekly GPU hours are used up). Not waiting longer; a later run collects it once it runs.")
+            return {}, False
+        print(f"  Kaggle GPU working... {waited} min ({status[-60:]})")
         time.sleep(90)
+    if not finished:
+        print(f"  Kaggle job still not finished after {minutes} min ({status[-60:]}); a later run collects it.")
+        return {}, False
     code, msg = kaggle_cli("kernels", "output", kid, "-p", str(out), timeout=900)
     if code != 0:
         print(f"  Kaggle output download problem: {msg[-400:]}")
@@ -2701,20 +2725,27 @@ def kaggle_animate(chains, workdir):
         tail = [ln for ln in lines_ if any(k in ln for k in keep)][-30:] or lines_[-12:]
         print("  Kaggle notebook log (last lines):\n    " + "\n    ".join(x[:200] for x in tail))
     result = {}
-    for k in range(len(chains)):
+    for k in range(n_chains):
         # scenes are chained, so only the unbroken run beat1, beat2, ... is usable
         clips = []
         while (out / f"c{k}_beat{len(clips) + 1}.mp4").exists():
             clips.append(out / f"c{k}_beat{len(clips) + 1}.mp4")
         if clips:
             result[k] = clips
-            start = out / f"c{k}_start.png"
-            if start.exists():
-                chains[k]["start_png"] = start
     if not result:
-        raise RuntimeError(f"Kaggle finished without clips (status: {status[-120:]})")
-    print(f"  Kaggle made " + ", ".join(f"reel {k + 1}: {len(v)} scenes" for k, v in result.items()) +
-          f" in {int(time.time() - t_start) // 60} min")
+        print(f"  Kaggle finished without clips (status: {status[-120:]})")
+        return {}, True
+    print(f"  Kaggle made " + ", ".join(f"reel {k + 1}: {len(v)} scenes" for k, v in result.items()))
+    return result, True
+
+
+def kaggle_animate(chains, workdir):
+    """Push + wait in one call (kept for the manual test commands). Returns {reel index: [clip paths]}."""
+    kid = kaggle_push(chains, workdir)
+    time.sleep(60)
+    result, _ = kaggle_collect(kid, len(chains), workdir, int(os.getenv("KAGGLE_TIMEOUT_MIN", "140")))
+    if not result:
+        raise RuntimeError("Kaggle made no clips")
     return result
 
 
@@ -2863,15 +2894,79 @@ def queue_reel(idea, video, n_scenes):
         print("  second reel saved: it will be posted at the next 'queued' slot")
 
 
+def finish_reels(ideas, clips_for, d):
+    """Turn the animated clips into reels: the most complete one -> out/reel.mp4 (posted now), the next -> out/queue/.
+    Returns True if out/reel.mp4 is ready."""
+    min_scenes = int(os.getenv("SHORT_MIN_SCENES", "2"))
+    done = sorted(((k, v) for k, v in clips_for.items() if len(v) >= min_scenes), key=lambda kv: -len(kv[1]))
+    if not done:
+        print("No reel got enough animated scenes (see the video lines above).")
+        return False
+    posted = None
+    for n_, (k, clips) in enumerate(done):
+        idea = ideas[k]
+        sub = d / f"reel{k}"
+        sub.mkdir(parents=True, exist_ok=True)
+        out_path = OUT / "reel.mp4" if n_ == 0 else OUT / "queue" / "reel.mp4"
+        assemble_short(idea, clips, sub, out_path, idea["seed"])
+        if n_ == 0:
+            posted = (idea, len(clips))
+        else:
+            queue_reel(idea, out_path, len(clips))
+    idea, n_scenes = posted
+    return post_idea(idea, "short-", f"free animated short ({n_scenes}/{len(idea['beats'])} scenes, continuous)")
+
+
+def collect_pending(state, minutes):
+    """The Kaggle job a previous run started (state['kaggle_pending']): if it has finished, build and post its reels.
+    Returns True (posted), False (nothing to post) or None (it is still queued/running: start no other job)."""
+    pend = state.get("kaggle_pending")
+    if not pend:
+        return False
+    age_h = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(pend["pushed"])).total_seconds() / 3600
+    if age_h > float(os.getenv("KAGGLE_PENDING_MAX_HOURS", "30")):
+        print(f"Forgetting the Kaggle job started {age_h:.0f} h ago (it never finished).")
+        state.pop("kaggle_pending")
+        save_state_dict(state)
+        return False
+    print(f"Checking the Kaggle job started {age_h:.1f} h ago ({len(pend['ideas'])} reels: "
+          + ", ".join(i["title"] for i in pend["ideas"]) + ")")
+    d = OUT / "short"
+    d.mkdir(parents=True, exist_ok=True)
+    try:
+        clips_for, finished = kaggle_collect(pend["kernel"], len(pend["ideas"]), d, minutes)
+    except Exception as e:
+        print(f"  Kaggle check failed: {str(e)[:300]}")
+        return None
+    if not finished:
+        return None
+    if os.getenv("DRY_RUN") != "1":   # finished (with or without clips): never collect it twice
+        state.pop("kaggle_pending")
+        save_state_dict(state)
+    used = {u.get("title") for u in state["used"]}
+    ideas = [i for i in pend["ideas"]]
+    clips_for = {k: v for k, v in clips_for.items() if ideas[k]["title"] not in used}
+    return finish_reels(ideas, clips_for, d)
+
+
 def generate_pixar_short(state, ig_titles):
     """Animated story reels in the Nov 20 style (one continuous scene, each beat continues from the last frame).
     With Kaggle: REELS_PER_RUN reels (default 2, one per T4 GPU) in ONE session; the first becomes out/reel.mp4 and is
-    posted now, the second goes to out/queue/ for the next slot. Returns True if out/reel.mp4 is ready. Never raises."""
+    posted now, the second goes to out/queue/ for the next slot. Returns True if out/reel.mp4 is ready. Never raises.
+    Only ONE Kaggle job at a time: a job from an earlier run that is still queued/running is waited for and collected
+    instead of starting another (stacked jobs block the account: 'Maximum batch GPU session count of 2 reached')."""
     try:
+        use_kaggle = kaggle_ready() and os.getenv("VIDEO_BACKEND", "auto") in ("auto", "kaggle")
+        if use_kaggle and state.get("kaggle_pending"):
+            got = collect_pending(state, int(os.getenv("KAGGLE_TIMEOUT_MIN", "140")))
+            if got:
+                return True
+            if got is None:
+                print("The earlier Kaggle job has not finished, so no new job is started this run.")
+                return False
         used_titles = [u.get("title", "") for u in state["used"]] + [t.replace("📖", "").strip() for t in ig_titles]
         used_morals = [u.get("moral", "") for u in state["used"]]
         trends = fetch_trends() if os.getenv("STORY_TRENDS", "1") == "1" else []
-        use_kaggle = kaggle_ready() and os.getenv("VIDEO_BACKEND", "auto") in ("auto", "kaggle")
         want = max(1, min(2, int(os.getenv("REELS_PER_RUN", "2")))) if use_kaggle else 1
         d = OUT / "short"
         d.mkdir(parents=True, exist_ok=True)
@@ -2913,7 +3008,16 @@ def generate_pixar_short(state, ig_titles):
             try:
                 chains = [{"key": i["key"], "image_prompt": i["still_prompt"], "beats": i["motions"], "seed": i["seed"]}
                           for i in ideas]
-                clips_for = kaggle_animate(chains, d)
+                kid = kaggle_push(chains, d)
+                # remember the job at once: if it finishes after this run gives up, a later run posts its reels
+                state["kaggle_pending"] = {"kernel": kid, "pushed": dt.datetime.now(dt.timezone.utc).isoformat(),
+                                           "ideas": [{k: v for k, v in i.items() if k != "key"} for i in ideas]}
+                save_state_dict(state)
+                time.sleep(60)
+                clips_for, finished = kaggle_collect(kid, len(chains), d, int(os.getenv("KAGGLE_TIMEOUT_MIN", "140")))
+                if finished or os.getenv("DRY_RUN") == "1":   # a dry run's job is never posted later
+                    state.pop("kaggle_pending", None)
+                    save_state_dict(state)
             except Exception as e:
                 print(f"  Kaggle video failed: {str(e)[:500]}")
         else:
@@ -2938,27 +3042,10 @@ def generate_pixar_short(state, ig_titles):
             if clips:
                 clips_for = {0: clips}
         # a reel needs at least SHORT_MIN_SCENES animated scenes; the most complete one is posted now
-        min_scenes = int(os.getenv("SHORT_MIN_SCENES", "2"))
-        done = sorted(((k, v) for k, v in clips_for.items() if len(v) >= min_scenes), key=lambda kv: -len(kv[1]))
-        if not done:
-            print("No reel got enough animated scenes (see the video lines above).")
-            return False
-        posted = None
-        for n_, (k, clips) in enumerate(done):
-            idea = ideas[k]
-            sub = d / f"reel{k}"
-            sub.mkdir(exist_ok=True)
-            out_path = OUT / "reel.mp4" if n_ == 0 else OUT / "queue" / "reel.mp4"
-            assemble_short(idea, clips, sub, out_path, idea["seed"])
-            if n_ == 0:
-                posted = (idea, len(clips))
-            else:
-                queue_reel(idea, out_path, len(clips))
+        return finish_reels(ideas, clips_for, d)
     except Exception as e:
         print(f"Animated short failed: {str(e)[:500]}")
         return False
-    idea, n_scenes = posted
-    return post_idea(idea, "short-", f"free animated short ({n_scenes}/{len(idea['beats'])} scenes, continuous)")
 
 
 def post_queued(state, ig_titles):
@@ -2967,6 +3054,9 @@ def post_queued(state, ig_titles):
     meta_p, video = q / "meta.json", q / "reel.mp4"
     if not (meta_p.exists() and video.exists() and video.stat().st_size > 100000):
         print("No queued reel waiting (the last Kaggle run made only one, or it was already posted).")
+        # a Kaggle job that finished after its run gave up: post its reels now
+        if state.get("kaggle_pending") and kaggle_ready():
+            return bool(collect_pending(state, int(os.getenv("KAGGLE_QUEUED_SLOT_WAIT_MIN", "60"))))
         return False
     meta = json.loads(meta_p.read_text(encoding="utf-8"))
     age_h = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(meta["made"])).total_seconds() / 3600
