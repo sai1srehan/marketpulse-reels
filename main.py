@@ -2619,7 +2619,9 @@ def kaggle_push(chains, workdir):
     One Kaggle session animates every reel (one per T4 GPU, in parallel); inside a reel each scene continues from the
     last frame of the previous one (one continuous scene, like the Nov 20 reel). Starts the job; returns its id."""
     import io
-    slug = os.getenv("KAGGLE_KERNEL_SLUG", "telugu-reel-video")
+    # a NEW notebook for every job: Kaggle runs one version of a notebook at a time, so reusing one notebook made each
+    # new job wait (QUEUED for hours) behind older versions still running. Finished notebooks are deleted afterwards.
+    slug = os.getenv("KAGGLE_KERNEL_SLUG") or f"telugu-reel-{dt.datetime.now(dt.timezone.utc):%Y%m%d-%H%M}"
     kid = f"{kaggle_user()}/{slug}"
     work = workdir / "kaggle"
     out = work / "out"
@@ -2671,6 +2673,19 @@ def kaggle_push(chains, workdir):
     return kid
 
 
+def kaggle_delete(kid, why):
+    """Deletes one of the bot's own Kaggle notebooks (this also stops its queued/running versions, so they no longer
+    block new jobs or burn GPU hours). Never touches notebooks the bot did not make."""
+    if not re.fullmatch(r"[^/\s]+/telugu-reel-[\w-]+", kid or ""):
+        return
+    code, msg = kaggle_cli("kernels", "delete", kid, "-y", timeout=120)
+    print(f"  Kaggle notebook {kid.split('/')[-1]} deleted ({why})" if code == 0 and "deleted" in msg.lower()
+          else f"  could not delete Kaggle notebook {kid.split('/')[-1]}: {msg[-200:]}")
+
+
+KAGGLE_LAST_STATUS = ""
+
+
 def kaggle_collect(kid, n_chains, workdir, minutes, queue_minutes=None):
     """Wait (up to `minutes`) for the Kaggle job, then download its clips. Returns (clips per reel, finished?).
     Gives up early when Kaggle keeps the job QUEUED (no free GPU / weekly hours used up) for `queue_minutes`; the job
@@ -2686,6 +2701,8 @@ def kaggle_collect(kid, n_chains, workdir, minutes, queue_minutes=None):
     while time.time() < deadline:
         code, status = kaggle_cli("kernels", "status", kid, timeout=120)
         s = status.lower()
+        global KAGGLE_LAST_STATUS
+        KAGGLE_LAST_STATUS = s
         if code != 0 or "denied" in s or "cannot access" in s or "traceback" in s:
             errors += 1
             if errors == 1:
@@ -2701,8 +2718,9 @@ def kaggle_collect(kid, n_chains, workdir, minutes, queue_minutes=None):
             break
         waited = int(time.time() - t_start) // 60
         if "queued" in s and waited >= queue_minutes:
-            print(f"  ::warning::Kaggle has kept the GPU job QUEUED for {waited} min (no free GPU for this account: "
-                  "usually the weekly GPU hours are used up). Not waiting longer; a later run collects it once it runs.")
+            print(f"  ::warning::Kaggle has kept the GPU job QUEUED for {waited} min (Kaggle has no free T4 GPU right "
+                  "now, or this account already has GPU jobs running). Not waiting longer; a later run collects it "
+                  "once it runs, or replaces it if it is still stuck.")
             return {}, False
         print(f"  Kaggle GPU working... {waited} min ({status[-60:]})")
         time.sleep(90)
@@ -2926,23 +2944,35 @@ def collect_pending(state, minutes):
     age_h = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(pend["pushed"])).total_seconds() / 3600
     if age_h > float(os.getenv("KAGGLE_PENDING_MAX_HOURS", "30")):
         print(f"Forgetting the Kaggle job started {age_h:.0f} h ago (it never finished).")
+        kaggle_delete(pend["kernel"], "it never finished")
         state.pop("kaggle_pending")
         save_state_dict(state)
         return False
+    # a job Kaggle still has not even started after this long is stuck: stop it, so a fresh job can start this run
+    stale = age_h * 60 >= float(os.getenv("KAGGLE_STALE_QUEUE_MIN", "75"))
     print(f"Checking the Kaggle job started {age_h:.1f} h ago ({len(pend['ideas'])} reels: "
           + ", ".join(i["title"] for i in pend["ideas"]) + ")")
     d = OUT / "short"
     d.mkdir(parents=True, exist_ok=True)
     try:
-        clips_for, finished = kaggle_collect(pend["kernel"], len(pend["ideas"]), d, minutes)
+        clips_for, finished = kaggle_collect(pend["kernel"], len(pend["ideas"]), d, minutes,
+                                             queue_minutes=0 if stale else None)
     except Exception as e:
         print(f"  Kaggle check failed: {str(e)[:300]}")
         return None
     if not finished:
+        if stale and "queued" in KAGGLE_LAST_STATUS:
+            print(f"  The job is still QUEUED {age_h:.1f} h after it was started; stopping it and starting a fresh one.")
+            if os.getenv("DRY_RUN") != "1":
+                kaggle_delete(pend["kernel"], "stuck in Kaggle's queue")
+                state.pop("kaggle_pending")
+                save_state_dict(state)
+            return False
         return None
     if os.getenv("DRY_RUN") != "1":   # finished (with or without clips): never collect it twice
         state.pop("kaggle_pending")
         save_state_dict(state)
+        kaggle_delete(pend["kernel"], "finished, videos downloaded")
     used = {u.get("title") for u in state["used"]}
     ideas = [i for i in pend["ideas"]]
     clips_for = {k: v for k, v in clips_for.items() if ideas[k]["title"] not in used}
@@ -3018,6 +3048,8 @@ def generate_pixar_short(state, ig_titles):
                 if finished or os.getenv("DRY_RUN") == "1":   # a dry run's job is never posted later
                     state.pop("kaggle_pending", None)
                     save_state_dict(state)
+                if finished:
+                    kaggle_delete(kid, "finished, videos downloaded")
             except Exception as e:
                 print(f"  Kaggle video failed: {str(e)[:500]}")
         else:
