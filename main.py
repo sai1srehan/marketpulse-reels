@@ -3522,9 +3522,8 @@ SLOT_PLAN_DEFAULT = "1:animated,7:queued,11:animated,16:queued"
 
 def slot_task():
     """What this run makes: REEL_FORMAT, or the 3-hour slot's task from SLOT_PLAN (UTC hour: task)."""
+    global CURRENT_SLOT
     fmt = os.getenv("REEL_FORMAT", "auto").strip().lower()
-    if fmt in ("animated", "queued", "trending", "post", "factpost"):
-        return fmt
     now = dt.datetime.now(dt.timezone.utc)
     hour = now.hour + now.minute / 60
     plan = {}
@@ -3532,6 +3531,16 @@ def slot_task():
         h, _, task = item.partition(":")
         if h.strip().isdigit() and task.strip().lower() in ("animated", "queued"):   # story reels only, never posts
             plan[int(h)] = task.strip().lower()
+    if fmt in ("animated", "queued", "trending", "post", "factpost"):
+        # a manual 'animated' run takes the place of the nearest animated slot (up to 2.5 h ahead or 3.5 h back),
+        # so that slot's scheduled run does not start a second Kaggle job and overwrite the saved reel
+        gap = {h: (h - hour) % 24 for h in plan if plan[h] == fmt == "animated"}
+        near = [h for h, g in gap.items() if g <= 2.5 or g >= 24 - 3.5]
+        if near:
+            h = min(near, key=lambda x: min(gap[x], 24 - gap[x]))
+            day = now + dt.timedelta(hours=gap[h] if gap[h] <= 2.5 else gap[h] - 24)
+            CURRENT_SLOT = f"{day.date().isoformat()}@{h}"
+        return fmt
     # GitHub often starts scheduled runs 1-2 hours LATE: a run belongs to the latest planned hour that started up to
     # 3.5 hours ago (or is at most 30 minutes ahead)
     late = lambda h: (hour - h + 0.5) % 24 - 0.5
@@ -3539,7 +3548,7 @@ def slot_task():
     if not ok:
         return "none"
     best = min(ok, key=late)
-    global CURRENT_SLOT   # e.g. "2026-12-07@11": lets a backup run see that this slot was already posted
+    # e.g. "2026-12-07@11": lets a backup run see that this slot was already posted
     CURRENT_SLOT = f"{(now - dt.timedelta(hours=late(best))).date().isoformat()}@{best}"
     return plan[best]
 
@@ -3819,7 +3828,8 @@ def generate():
         # every 3 hours: animated story reels (Kaggle GPU) at the peak slots, devotional image posts in the others
         task = slot_task()
         print(f"THIS RUN: {task}" + (f" (slot {CURRENT_SLOT})" if CURRENT_SLOT else ""))
-        if CURRENT_SLOT and CURRENT_SLOT in state.get("slots_done", []):
+        auto = os.getenv("REEL_FORMAT", "auto").strip().lower() not in ("animated", "queued", "trending", "post", "factpost")
+        if auto and CURRENT_SLOT and CURRENT_SLOT in state.get("slots_done", []):
             # the workflow has a backup trigger per slot (GitHub sometimes skips scheduled runs)
             print("This slot's reel was already posted by the earlier run; nothing to do.")
             set_output("has_post", "false")
