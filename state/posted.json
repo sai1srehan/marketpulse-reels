@@ -641,5 +641,89 @@
    "moral": "పదార్థం చిన్నదైనా మనస్ఫూర్తిగా పంచుకోవడంలోనే అసలైన ఆనందం దాగి ఉంటుంది.",
    "ts": "2026-12-04T17:17:40.838408+00:00"
   }
- ]
+ ],
+ "kaggle_pending": {
+  "kernel": "saisrehan1/telugu-reel-video",
+  "pushed": "2026-12-07T13:49:00.122829+00:00",
+  "ideas": [
+   {
+    "title": "మామిడి తోటలో తీపి పండు",
+    "narration": [
+     "బుజ్జి చిలుక మామిడి పండును ముద్దుగా అందుకుంది.",
+     "చిన్ని ఉడుత మామిడి పండు కోసం పరిగెత్తింది.",
+     "ఇద్దరూ కలిసి పండును పంచుకుని తిన్నారు.",
+     "కలిసి తినడంలో వచ్చే ఆనందమే వేరు కదా."
+    ],
+    "caption": "నాకు నీతో ప్రతి క్షణం ఇలాగే పంచుకోవాలని ఉంది!",
+    "moral": "కలిసి పంచుకోవడంలోనే అసలైన ఆనందం ఉంది.",
+    "question": "మీకు ఎవరితో పంచుకోవడం ఇష్టం?",
+    "characters": [
+     "A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers.",
+     "A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile."
+    ],
+    "opening_image": "Close medium shot of a bright green parrot wearing a tiny blue cap and a fluffy brown squirrel wearing a yellow woolen scarf, sitting side by side on a thick mango tree branch, fully visible, filling the frame against a warm sunny mango orchard background.",
+    "beats": [
+     "The green parrot happily flaps its wings and gently rolls a ripe golden mango toward the brown squirrel with an excited smile.",
+     "The brown squirrel claps its paws in joy, leans forward, and inspects the big juicy mango with sparkling eyes.",
+     "Both characters use their tiny paws to carefully push the mango halves toward each other, laughing cheerfully.",
+     "The parrot and squirrel happily munch on the sweet mango together, surrounded by floating golden sparkle effects."
+    ],
+    "tag": "#sharing",
+    "hashtags": [
+     "#kidsstories",
+     "#moralstory",
+     "#telugureels",
+     "#telugu"
+    ],
+    "seed": 203713,
+    "looks": "A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers. AND A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile.",
+    "motions": [
+     "The green parrot happily flaps its wings and gently rolls a ripe golden mango toward the brown squirrel with an excited smile. The characters look exactly the same: A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers. AND A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The brown squirrel claps its paws in joy, leans forward, and inspects the big juicy mango with sparkling eyes. The characters look exactly the same: A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers. AND A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Both characters use their tiny paws to carefully push the mango halves toward each other, laughing cheerfully. The characters look exactly the same: A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers. AND A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The parrot and squirrel happily munch on the sweet mango together, surrounded by floating golden sparkle effects. The characters look exactly the same: A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers. AND A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+    ],
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Close medium shot of a bright green parrot wearing a tiny blue cap and a fluffy brown squirrel wearing a yellow woolen scarf, sitting side by side on a thick mango tree branch, fully visible, filling the frame against a warm sunny mango orchard background. The ONLY characters in the picture: A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers. AND A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+   },
+   {
+    "title": "పాఠశాల తోటలో నిజాయితీ మెరుపు",
+    "narration": [
+     "బుజ్జి కుందేలు తోటలో ఒక మెరిసే పెన్సిల్ చూసింది.",
+     "అది ఎవరిదో తెలియక కాస్త ఆలోచనలో పడింది.",
+     "వెంటనే ఉపాధ్యాయుడి దగ్గరికి వెళ్లి ఆ పెన్సిల్ ఇచ్చింది.",
+     "నిజాయితీగా పెన్సిల్ ఇచ్చిన కుందేలును అందరూ మెచ్చుకున్నారు."
+    ],
+    "caption": "నిజాయితీ ఎప్పుడూ అందమైన గుర్తింపును ఇస్తుంది, ఈ మాట నిజమే కదా!",
+    "moral": "నిజాయితీ మనకు ఎప్పుడూ మంచి పేరును తెచ్చిపెడుతుంది.",
+    "question": "మీరు ఎప్పుడైనా ఎవరిదైనా పోయిన వస్తువును తిరిగిచ్చారా?",
+    "characters": [
+     "A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf.",
+     "A clever little green frog with wide curious eyes, wearing a tiny yellow cap."
+    ],
+    "opening_image": "Close medium shot of a fluffy white rabbit with a red scarf and a green frog with a yellow cap, standing side by side in a vibrant sunny school garden, both looking directly at the camera with wide expressive eyes, brightly lit cinematic style.",
+    "beats": [
+     "The white rabbit finds a shiny coloured pencil on the garden path, gasps with wide surprised eyes, and gently picks it up.",
+     "The green frog walks over, looks at the pencil with curious eyes, and points towards the nearby classroom with a friendly gesture.",
+     "The rabbit nods with a determined smile, tightly holds the pencil, and hops happily towards the teacher's desk.",
+     "The teacher smiles warmly, pats the rabbit on the head, and the rabbit blushes happily while small golden sparkles float around them."
+    ],
+    "tag": "#honesty",
+    "hashtags": [
+     "#telugureels",
+     "#telugu",
+     "#teluguanimation",
+     "#moralstory"
+    ],
+    "seed": 747553,
+    "looks": "A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf. AND A clever little green frog with wide curious eyes, wearing a tiny yellow cap.",
+    "motions": [
+     "The white rabbit finds a shiny coloured pencil on the garden path, gasps with wide surprised eyes, and gently picks it up. The characters look exactly the same: A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf. AND A clever little green frog with wide curious eyes, wearing a tiny yellow cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The green frog walks over, looks at the pencil with curious eyes, and points towards the nearby classroom with a friendly gesture. The characters look exactly the same: A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf. AND A clever little green frog with wide curious eyes, wearing a tiny yellow cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The rabbit nods with a determined smile, tightly holds the pencil, and hops happily towards the teacher's desk. The characters look exactly the same: A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf. AND A clever little green frog with wide curious eyes, wearing a tiny yellow cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The teacher smiles warmly, pats the rabbit on the head, and the rabbit blushes happily while small golden sparkles float around them. The characters look exactly the same: A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf. AND A clever little green frog with wide curious eyes, wearing a tiny yellow cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+    ],
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Close medium shot of a fluffy white rabbit with a red scarf and a green frog with a yellow cap, standing side by side in a vibrant sunny school garden, both looking directly at the camera with wide expressive eyes, brightly lit cinematic style. The ONLY characters in the picture: A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf. AND A clever little green frog with wide curious eyes, wearing a tiny yellow cap.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+   }
+  ]
+ }
 }
