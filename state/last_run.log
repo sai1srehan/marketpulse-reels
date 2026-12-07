@@ -1,6 +1,10 @@
-run at 2026-12-07T13:42:43.595177+00:00 event=workflow_dispatch
+run at 2026-12-07T17:04:47.404163+00:00 event=workflow_dispatch
 MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: free Pollinations
-THIS RUN: animated (slot 2026-12-07@11)
+THIS RUN: animated
+Checking the Kaggle job started 3.3 h ago (2 reels: మామిడి తోటలో తీపి పండు, పాఠశాల తోటలో నిజాయితీ మెరుపు)
+  ::warning::Kaggle has kept the GPU job QUEUED for 0 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
+  The job is still QUEUED 3.3 h after it was started; stopping it and starting a fresh one.
+  Kaggle notebook telugu-reel-video deleted (stuck in Kaggle's queue)
 Gemini gemini-3.8-flash busy (503), retrying
 Gemini gemini-3.8-flash busy (503), retrying
 Gemini gemini-3.8-flash busy (503), retrying
@@ -26,42 +30,166 @@ Gemini gemini-3.7-flash failed: 503 {
 Gemini gemini-3.6-flash error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=100)
 Gemini gemini-3.5-flash-lite busy (503), retrying
 Gemini gemini-3.5-flash-lite busy (503), retrying
-Story written by Gemini (gemini-3.5-flash-lite)
-Short concept attempt 1 failed: too similar to an earlier video
 Gemini gemini-3.5-flash-lite busy (503), retrying
-Story written by Gemini (gemini-3.5-flash-lite)
+Gemini gemini-3.5-flash-lite failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini gemini-3.1-flash-lite busy (503), retrying
+Gemini gemini-3.1-flash-lite busy (503), retrying
+Gemini gemini-3.1-flash-lite busy (503), retrying
+Gemini gemini-3.1-flash-lite failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini model gemini-2.5-flash not available, trying the next one
+Gemini model gemini-2.5-flash-lite not available, trying the next one
+All Gemini models failed; using the free Pollinations text model instead.
+Story written by Pollinations (gpt-6-luna-classic, free)
+  image attempt 1 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
+  waiting 45s for the free image tier
   reel 1 opening picture via pollinations (the GPU redraws it in the cute style)
-Short idea 1: మామిడి తోటలో తీపి పండు | A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers. AND A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile.
-  Story: బుజ్జి చిలుక మామిడి పండును ముద్దుగా అందుకుంది. / చిన్ని ఉడుత మామిడి పండు కోసం పరిగెత్తింది. / ఇద్దరూ కలిసి పండును పంచుకుని తిన్నారు. / కలిసి తినడంలో వచ్చే ఆనందమే వేరు కదా. / నీతి: కలిసి పంచుకోవడంలోనే అసలైన ఆనందం ఉంది.
-Story written by Gemini (gemini-3.5-flash-lite)
-Short concept attempt 1 failed: Expecting ':' delimiter: line 11 column 51 (char 468)
-Gemini gemini-3.5-flash-lite busy (503), retrying
-Story written by Gemini (gemini-3.5-flash-lite)
-  waiting 6s for the free image tier
+Short idea 1: కొండదారి చిన్న మాట | A tiny round white cloud with soft blue shading, a little yellow scarf, and big expressive eyes. AND A small golden oil lamp with a teal handle, a warm glowing flame, and big expressive eyes.
+  Story: చిట్టి మబ్బు, దీపాన్ని కాపాడతానని మాటిచ్చింది. / గాలి వీయగానే దీపం అంచున వణుకుతూ ఆరబోయింది. / మబ్బు తన చిన్న రెక్కలతో గాలిని అడ్డుకుంది. / దీపం నవ్వింది; మబ్బు మాత్రం గొడుగులా నిలిచింది! / నీతి: ఇచ్చిన మాటను నిలబెట్టినప్పుడు, నమ్మకం వెలుగులా ప్రకాశిస్తుంది.
+Gemini gemini-3.8-flash busy (503), retrying
+Gemini gemini-3.8-flash busy (503), retrying
+Gemini gemini-3.8-flash busy (503), retrying
+Gemini gemini-3.8-flash failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini gemini-3.7-flash busy (503), retrying
+Gemini gemini-3.7-flash busy (503), retrying
+Gemini gemini-3.7-flash busy (503), retrying
+Gemini gemini-3.7-flash failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Story written by Gemini (gemini-3.6-flash)
   reel 2 opening picture via pollinations (the GPU redraws it in the cute style)
-Short idea 2: పాఠశాల తోటలో నిజాయితీ మెరుపు | A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf. AND A clever little green frog with wide curious eyes, wearing a tiny yellow cap.
-  Story: బుజ్జి కుందేలు తోటలో ఒక మెరిసే పెన్సిల్ చూసింది. / అది ఎవరిదో తెలియక కాస్త ఆలోచనలో పడింది. / వెంటనే ఉపాధ్యాయుడి దగ్గరికి వెళ్లి ఆ పెన్సిల్ ఇచ్చింది. / నిజాయితీగా పెన్సిల్ ఇచ్చిన కుందేలును అందరూ మెచ్చుకున్నారు. / నీతి: నిజాయితీ మనకు ఎప్పుడూ మంచి పేరును తెచ్చిపెడుతుంది.
-  Kaggle push: Kernel version 52 successfully pushed.  Please check progress at https://www.kaggle.com/code/saisrehan1/telugu-reel-video
-  Kaggle GPU working... 0 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 1 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 3 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 4 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 6 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 7 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 9 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 10 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 12 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 13 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 15 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 16 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 18 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 19 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 21 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 22 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 24 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 25 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 27 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 28 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
-  ::warning::Kaggle has kept the GPU job QUEUED for 30 min (no free GPU for this account: usually the weekly GPU hours are used up). Not waiting longer; a later run collects it once it runs.
-No reel got enough animated scenes (see the video lines above).
-Nothing made this run; the next scheduled run will try again.
+Short idea 2: కొలను వద్ద తియ్యని క్షమాపణ | A tiny cute fluffy yellow duckling with big expressive blue eyes, wearing a knitted red scarf around its neck. AND A small cute emerald green frog with large glowing golden eyes, wearing a tiny yellow baseball cap.
+  Story: పక్షుల కొలను దగ్గర పిన్ను తెలియక చిట్టి టోపీపై నీళ్లు చిమ్మాడు. / బాధపడ్డ స్నేహితుడిని చూసి పిన్ను తన ఎర్రటి స్కార్ఫ్‌తో తుడిచాడు. / మనస్ఫూర్తిగా క్షమాపణ చెబుతూ చిట్టికి అందమైన తామర పువ్వు ఇచ్చాడు. / చిట్టి ఆనందంగా నవ్వి పిన్నును ప్రేమగా గట్టిగా హత్తుకున్నాడు. / నీతి: మనస్ఫూర్తిగా చెప్పే ఒక చిన్న క్షమాపణ ఎలాంటి బాధనైనా తీపి జ్ఞాపకంగా మారుస్తుంది.
+  Kaggle push: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/saisrehan1/telugu-reel-20261207-1714
+  Kaggle GPU working... 0 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 1 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 3 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 4 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 6 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 7 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 9 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 10 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 12 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 13 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 15 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 16 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 18 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 19 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 21 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 22 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 24 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 25 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 27 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 28 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 30 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 31 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 33 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 34 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 36 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 37 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 39 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 40 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 42 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 43 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 45 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 46 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 48 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 49 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 51 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 52 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 54 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 55 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 57 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 58 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 60 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 61 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 63 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 64 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 66 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 67 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 69 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 70 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 72 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 73 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 75 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 76 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 78 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 79 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 81 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 82 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 84 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 85 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 87 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 88 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 90 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 91 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 93 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 94 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 96 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 97 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle GPU working... 99 min (u-reel-20261207-1714 has status "KernelWorkerStatus.RUNNING")
+  Kaggle finished: saisrehan1/telugu-reel-20261207-1714 has status "KernelWorkerStatus.COMPLETE"
+  Kaggle notebook log (last lines):
+    [gpu0] out = torch.nn.functional.scaled_dot_product_attention(
+    [gpu0] /usr/local/lib/python3.13/dist-packages/diffusers/models/attention_dispatch.py:3953: UserWarning: cuDNN attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/nati
+    [gpu0] out = torch.nn.functional.scaled_dot_product_attention(
+    [gpu0] memory-efficient attention not possible here (No available kernel. Aborting execution.): using the default
+    [gpu0] scene failed at 480x832, 81 frames (default attention)
+    [gpu1] video model on GPU, free GB: 7.6 | reels [1]
+    [gpu1] attention: memory-efficient
+    [gpu1] upscaler ready: x2
+    [gpu1] out = torch.nn.functional.scaled_dot_product_attention(
+    [gpu1] /usr/local/lib/python3.13/dist-packages/diffusers/models/attention_dispatch.py:3953: UserWarning: Expected query, key and value to all be of dtype: {Half, Float}. Got Query dtype: c10::BFloat16
+    [gpu1] out = torch.nn.functional.scaled_dot_product_attention(
+    [gpu1] /usr/local/lib/python3.13/dist-packages/diffusers/models/attention_dispatch.py:3953: UserWarning: Flash attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native
+    [gpu1] out = torch.nn.functional.scaled_dot_product_attention(
+    [gpu1] /usr/local/lib/python3.13/dist-packages/diffusers/models/attention_dispatch.py:3953: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/nati
+    [gpu1] out = torch.nn.functional.scaled_dot_product_attention(
+    [gpu1] /usr/local/lib/python3.13/dist-packages/diffusers/models/attention_dispatch.py:3953: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native
+    [gpu1] out = torch.nn.functional.scaled_dot_product_attention(
+    [gpu1] /usr/local/lib/python3.13/dist-packages/diffusers/models/attention_dispatch.py:3953: UserWarning: cuDNN attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/nati
+    [gpu1] out = torch.nn.functional.scaled_dot_product_attention(
+    [gpu1] memory-efficient attention not possible here (No available kernel. Aborting execution.): using the default
+    [gpu1] scene failed at 480x832, 81 frames (default attention)
+    [gpu0] reel 1 scene 1 done in 1785 s (at 2226 s)
+    [gpu1] reel 2 scene 1 done in 1822 s (at 2358 s)
+    [gpu0] reel 1 scene 2 done in 1778 s (at 4004 s)
+    [gpu1] reel 2 scene 2 done in 1820 s (at 4179 s)
+    [gpu0] reel 1 scene 3 done in 1779 s (at 5783 s)
+    [gpu0] time budget reached: reel 1 stops after 3 scenes
+    [gpu1] reel 2 scene 3 done in 1818 s (at 5998 s)
+    [gpu1] time budget reached: reel 2 stops after 3 scenes
+    workers finished with exit codes [0, 0] at 6020 s
+  Kaggle made reel 1: 3 scenes, reel 2: 3 scenes
+  Kaggle notebook telugu-reel-20261207-1714 deleted (finished, videos downloaded)
+Music: synthesized playful instrumental
+  reel 'కొండదారి చిన్న మాట': 3 animated scenes, 3 narration lines + moral, 16.8s -> out/reel.mp4
+Music: synthesized playful instrumental
+  reel 'కొలను వద్ద తియ్యని క్షమాపణ': 3 animated scenes, 3 narration lines + moral, 20.7s -> out/queue/reel.mp4
+  second reel saved: it will be posted at the next 'queued' slot
+Built out/reel.mp4 with free animated short (3/4 scenes, continuous) (19.5 MB)
