@@ -1,5 +1,67 @@
-run at 2026-12-07T09:50:14.103414+00:00 event=schedule
+run at 2026-12-07T13:42:43.595177+00:00 event=workflow_dispatch
 MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: free Pollinations
-THIS RUN: queued (slot 2026-12-07@7)
-No queued reel waiting (the last Kaggle run made only one, or it was already posted).
+THIS RUN: animated (slot 2026-12-07@11)
+Gemini gemini-3.8-flash busy (503), retrying
+Gemini gemini-3.8-flash busy (503), retrying
+Gemini gemini-3.8-flash busy (503), retrying
+Gemini gemini-3.8-flash failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini gemini-3.7-flash busy (503), retrying
+Gemini gemini-3.7-flash busy (503), retrying
+Gemini gemini-3.7-flash busy (503), retrying
+Gemini gemini-3.7-flash failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini gemini-3.6-flash error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=100)
+Gemini gemini-3.5-flash-lite busy (503), retrying
+Gemini gemini-3.5-flash-lite busy (503), retrying
+Story written by Gemini (gemini-3.5-flash-lite)
+Short concept attempt 1 failed: too similar to an earlier video
+Gemini gemini-3.5-flash-lite busy (503), retrying
+Story written by Gemini (gemini-3.5-flash-lite)
+  reel 1 opening picture via pollinations (the GPU redraws it in the cute style)
+Short idea 1: మామిడి తోటలో తీపి పండు | A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers. AND A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile.
+  Story: బుజ్జి చిలుక మామిడి పండును ముద్దుగా అందుకుంది. / చిన్ని ఉడుత మామిడి పండు కోసం పరిగెత్తింది. / ఇద్దరూ కలిసి పండును పంచుకుని తిన్నారు. / కలిసి తినడంలో వచ్చే ఆనందమే వేరు కదా. / నీతి: కలిసి పంచుకోవడంలోనే అసలైన ఆనందం ఉంది.
+Story written by Gemini (gemini-3.5-flash-lite)
+Short concept attempt 1 failed: Expecting ':' delimiter: line 11 column 51 (char 468)
+Gemini gemini-3.5-flash-lite busy (503), retrying
+Story written by Gemini (gemini-3.5-flash-lite)
+  waiting 6s for the free image tier
+  reel 2 opening picture via pollinations (the GPU redraws it in the cute style)
+Short idea 2: పాఠశాల తోటలో నిజాయితీ మెరుపు | A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf. AND A clever little green frog with wide curious eyes, wearing a tiny yellow cap.
+  Story: బుజ్జి కుందేలు తోటలో ఒక మెరిసే పెన్సిల్ చూసింది. / అది ఎవరిదో తెలియక కాస్త ఆలోచనలో పడింది. / వెంటనే ఉపాధ్యాయుడి దగ్గరికి వెళ్లి ఆ పెన్సిల్ ఇచ్చింది. / నిజాయితీగా పెన్సిల్ ఇచ్చిన కుందేలును అందరూ మెచ్చుకున్నారు. / నీతి: నిజాయితీ మనకు ఎప్పుడూ మంచి పేరును తెచ్చిపెడుతుంది.
+  Kaggle push: Kernel version 52 successfully pushed.  Please check progress at https://www.kaggle.com/code/saisrehan1/telugu-reel-video
+  Kaggle GPU working... 0 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 1 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 3 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 4 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 6 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 7 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 9 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 10 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 12 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 13 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 15 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 16 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 18 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 19 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 21 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 22 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 24 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 25 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 27 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 28 min (an1/telugu-reel-video has status "KernelWorkerStatus.QUEUED")
+  ::warning::Kaggle has kept the GPU job QUEUED for 30 min (no free GPU for this account: usually the weekly GPU hours are used up). Not waiting longer; a later run collects it once it runs.
+No reel got enough animated scenes (see the video lines above).
 Nothing made this run; the next scheduled run will try again.
