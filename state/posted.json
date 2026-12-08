@@ -649,85 +649,82 @@
   }
  ],
  "kaggle_pending": {
-  "kernel": "saisrehan1/telugu-reel-20261208-1202",
-  "pushed": "2026-12-08T12:02:56.001299+00:00",
+  "kernel": "saisrehan1/telugu-reel-20261208-1346",
+  "pushed": "2026-12-08T13:46:20.934798+00:00",
   "ideas": [
    {
-    "title": "కొండపైన దాగిన అందమైన మనసు",
+    "title": "బొమ్మల కోటలో చిన్ని ధైర్యం",
     "narration": [
-     "కొండ దారిలో చిట్టి ఉడుత బరువైన కొబ్బరికాయను మోస్తూ అలసిపోయింది.",
-     "కరుకుగా ఉన్న కప్ప ఎదురవగానే ఉడుత కొంచెం భయపడి వెనక్కి తగ్గింది.",
-     "జారిన కొబ్బరికాయను కప్ప చటుక్కున పట్టుకుని నవ్వుతూ ఉడుతకు తిరిగించింది.",
-     "కప్ప మంచి మనసు చూసి ఉడుత సంతోషంగా దానిని ఆత్మీయంగా కౌగిలించుకుంది."
+     "చీకటి మూలలో బంతిపడగానే బుజ్జి కరడి భయపడి వెనక్కి తగ్గింది.",
+     "వెంటనే రోబో స్నేహితుడు ముందుకు వచ్చి చిరునవ్వుతో చెయ్యి అందించాడు.",
+     "కరడి ధైర్యంగా చెయ్యి పట్టుకుని వెలుగులోకి మొదటి అడుగు వేసింది.",
+     "ఇద్దరూ హాయిగా బంతిని పట్టుకుని నవ్వుతూ సంతోషంగా కౌగిలించుకున్నారు."
     ],
-    "caption": "పైరూపాన్ని చూసి ఎవరినీ అంచనా వేయలేం, మంచి మనసే అసలైన అందం!",
-    "moral": "మనుషుల నిజమైన అందం వారి బాహ్య రూపంలో కాదు, మంచి మనసులోనే ఉంటుంది.",
-    "question": "రూపం కంటే మంచి మనసే గొప్పదని మీరు నమ్ముతారా?",
+    "caption": "మీకు భయం వేసినప్పుడు అండగా నిలిచే స్నేహితుడికి ఈ రీల్ షేర్ చేయండి! 🧸✨",
+    "moral": "మంచి నేస్తం తోడుగా ఉంటే ఎంతటి భయాన్నైనా సులభంగా దాటవచ్చు.",
+    "question": "మీ చిన్నతనంలో చీకటంటే భయపడేవారా? కామెంట్ చేయండి!",
     "characters": [
-     "A cute bright orange squirrel with big expressive eyes, wearing a tiny blue school cap.",
-     "A cute bumpy dark green toad with large gentle black eyes, wearing a small bright yellow scarf."
+     "A tiny fluffy light-brown plush teddy bear with big sparkling brown eyes, wearing a bright red scarf.",
+     "A cute sleek blue toy robot with round glowing turquoise eyes, wearing a sunny yellow baseball cap."
     ],
-    "opening_image": "Pixar-style 3D animation, close medium shot of a cute bright orange squirrel wearing a tiny blue cap sitting side by side with a dark green toad wearing a yellow scarf on a sunny cobblestone path leading up to a hilltop temple town, filling the frame with warm golden light.",
+    "opening_image": "Pixar-style cinematic close medium shot inside a warm, softly lit toy shop at night. On a polished wooden table, a light-brown teddy bear wearing a red scarf and a shiny blue robot wearing a yellow baseball cap stand side by side, large in frame, clearly visible, looking curious under warm glow.",
     "beats": [
-     "The orange squirrel tries hard to roll a heavy coconut up the steep cobblestone path, gasping for breath, while the dark green toad walks closer with a curious expression, making the squirrel recoil nervously.",
-     "The squirrel accidentally loses grip, causing the heavy coconut to roll fast down the hill, but the green toad swiftly leaps forward and skillfully stops it with its front paws.",
-     "The green toad gently rolls the coconut back up to the squirrel and offers a warm, friendly smile, making the squirrel's eyes widen in surprised gratitude.",
-     "The orange squirrel smiles happily, steps forward and gives the friendly green toad a loving hug as bright golden sunlight sparkles around them."
+     "The fluffy brown teddy bear steps backward nervously, pointing at a dark shadow under a shelf where a red toy cricket ball rolled, his eyes wide with fear.",
+     "The blue toy robot steps forward with a soft comforting smile, extending his metallic hand toward the frightened teddy bear.",
+     "The teddy bear smiles with relief, holds the robot hand, and bravely steps forward into the golden light, dispelling the shadow.",
+     "Both toy friends pick up the shiny red cricket ball together, jumping happily and sharing a warm tight hug with cheerful expressions."
     ],
-    "tag": "#kindness",
+    "tag": "#courage",
     "hashtags": [
-     "#telugustories",
      "#kidsstories",
-     "#moralstories"
+     "#moralstory"
     ],
-    "seed": 3575,
-    "looks": "A cute bright orange squirrel with big expressive eyes, wearing a tiny blue school cap. AND A cute bumpy dark green toad with large gentle black eyes, wearing a small bright yellow scarf.",
+    "seed": 518436,
+    "looks": "A tiny fluffy light-brown plush teddy bear with big sparkling brown eyes, wearing a bright red scarf. AND A cute sleek blue toy robot with round glowing turquoise eyes, wearing a sunny yellow baseball cap.",
     "motions": [
-     "The orange squirrel tries hard to roll a heavy coconut up the steep cobblestone path, gasping for breath, while the dark green toad walks closer with a curious expression, making the squirrel recoil nervously. The characters look exactly the same: A cute bright orange squirrel with big expressive eyes, wearing a tiny blue school cap. AND A cute bumpy dark green toad with large gentle black eyes, wearing a small bright yellow scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The squirrel accidentally loses grip, causing the heavy coconut to roll fast down the hill, but the green toad swiftly leaps forward and skillfully stops it with its front paws. The characters look exactly the same: A cute bright orange squirrel with big expressive eyes, wearing a tiny blue school cap. AND A cute bumpy dark green toad with large gentle black eyes, wearing a small bright yellow scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The green toad gently rolls the coconut back up to the squirrel and offers a warm, friendly smile, making the squirrel's eyes widen in surprised gratitude. The characters look exactly the same: A cute bright orange squirrel with big expressive eyes, wearing a tiny blue school cap. AND A cute bumpy dark green toad with large gentle black eyes, wearing a small bright yellow scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The orange squirrel smiles happily, steps forward and gives the friendly green toad a loving hug as bright golden sunlight sparkles around them. The characters look exactly the same: A cute bright orange squirrel with big expressive eyes, wearing a tiny blue school cap. AND A cute bumpy dark green toad with large gentle black eyes, wearing a small bright yellow scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+     "The fluffy brown teddy bear steps backward nervously, pointing at a dark shadow under a shelf where a red toy cricket ball rolled, his eyes wide with fear. The characters look exactly the same: A tiny fluffy light-brown plush teddy bear with big sparkling brown eyes, wearing a bright red scarf. AND A cute sleek blue toy robot with round glowing turquoise eyes, wearing a sunny yellow baseball cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The blue toy robot steps forward with a soft comforting smile, extending his metallic hand toward the frightened teddy bear. The characters look exactly the same: A tiny fluffy light-brown plush teddy bear with big sparkling brown eyes, wearing a bright red scarf. AND A cute sleek blue toy robot with round glowing turquoise eyes, wearing a sunny yellow baseball cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The teddy bear smiles with relief, holds the robot hand, and bravely steps forward into the golden light, dispelling the shadow. The characters look exactly the same: A tiny fluffy light-brown plush teddy bear with big sparkling brown eyes, wearing a bright red scarf. AND A cute sleek blue toy robot with round glowing turquoise eyes, wearing a sunny yellow baseball cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Both toy friends pick up the shiny red cricket ball together, jumping happily and sharing a warm tight hug with cheerful expressions. The characters look exactly the same: A tiny fluffy light-brown plush teddy bear with big sparkling brown eyes, wearing a bright red scarf. AND A cute sleek blue toy robot with round glowing turquoise eyes, wearing a sunny yellow baseball cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
     ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Pixar-style 3D animation, close medium shot of a cute bright orange squirrel wearing a tiny blue cap sitting side by side with a dark green toad wearing a yellow scarf on a sunny cobblestone path leading up to a hilltop temple town, filling the frame with warm golden light. The ONLY characters in the picture: A cute bright orange squirrel with big expressive eyes, wearing a tiny blue school cap. AND A cute bumpy dark green toad with large gentle black eyes, wearing a small bright yellow scarf.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Pixar-style cinematic close medium shot inside a warm, softly lit toy shop at night. On a polished wooden table, a light-brown teddy bear wearing a red scarf and a shiny blue robot wearing a yellow baseball cap stand side by side, large in frame, clearly visible, looking curious under warm glow. The ONLY characters in the picture: A tiny fluffy light-brown plush teddy bear with big sparkling brown eyes, wearing a bright red scarf. AND A cute sleek blue toy robot with round glowing turquoise eyes, wearing a sunny yellow baseball cap.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
    },
    {
-    "title": "కొలను నీటి చుక్కల జాడ",
+    "title": "మామిడి తోటలో చిట్టి నేర్చుకున్న తీపి పాఠం",
     "narration": [
-     "చిన్ని కప్ప కొలనులో నీరు తగ్గిపోవడం చూసి బెదిరిపోయింది.",
-     "బుజ్జి చేప నీటిని కాపాడుకోవడానికి ఒక అద్భుతమైన ఉపాయం ఆలోచించింది.",
-     "రెండు కలిసి ఆకులతో కాలువను అడ్డుకుని నీరు నిలిచేలా చేశాయి.",
-     "కొలను నిండా నీరు చేరి రెండు మిత్రులు ఆనందంగా నృత్యం చేశాయి."
+     "మామిడి తోటలో చిట్టి కోడిపిల్ల మామిడిపండు కోసం ఎగిరి గెంతుతోంది.",
+     "రాము రాచిలుక నవ్వి, చిట్టికి తొందర వద్దని సైగ చేసి చెప్పింది.",
+     "చిట్టి ఓపికగా విని, క్రింద పడిన తీపి మామిడిపండును చూసింది.",
+     "స్నేహితుడి మాట విన్న చిట్టి ఆనందంగా పండును పంచుకుని తిన్నది."
     ],
-    "caption": "ప్రతి నీటి బొట్టును కాపాడుకోవడం మన బాధ్యత మిత్రమా!",
-    "moral": "చిన్న ప్రయత్నంతోనే జీవధారను కాపాడుకోవచ్చు.",
-    "question": "మీరు నీటిని ఎలా ఆదా చేస్తారు?",
+    "caption": "ఎదుటివారి మాట శ్రద్ధగా వింటే ఎలాంటి సమస్యకైనా ముద్దుల పరిష్కారం దొరుకుతుంది! మీ స్నేహితులకు షేర్ చేయండి.",
+    "moral": "మౌనంగా ఎదుటివారి మాట వినడం వల్ల నిజమైన సంతోషం లభిస్తుంది.",
+    "question": "మీరు ఎప్పుడైనా మిత్రుడి మాట విని సంతోషపడ్డారా?",
     "characters": [
-     "A bright green little frog with big expressive eyes and a tiny red bow on its head.",
-     "A shiny golden little fish with big curious eyes and a cute blue scarf around its neck."
+     "Chitti: A tiny fluffy bright yellow chick with big round expressive eyes wearing a tiny blue baseball cap.",
+     "Ramu: A small vibrant green parrot with glossy black eyes wearing a neat red scarf."
     ],
-    "opening_image": "A close medium shot near a sunlit village pond where the green frog with a red bow and the golden fish with a blue scarf are sitting side by side on a smooth rock, large and fully visible, looking happily at each other in warm cinematic lighting.",
+    "opening_image": "A warm cinematic Pixar-style medium shot in a sunny mango orchard, featuring a cute yellow chick with a blue cap and a green parrot with a red scarf standing side by side, looking big in frame with cheery eyes.",
     "beats": [
-     "The green frog widens its big expressive eyes in surprise, points at the receding pond water with a tiny webbed hand, and lets out a soft worried gasp while tiny sparkling dust falls.",
-     "The golden fish wiggles its fins with excitement, nods energetically, and points toward a fallen green leaf nearby with a hopeful smile.",
-     "Both characters work together, gently pushing the large green leaf to block a tiny stream, their faces glowing with determination and soft magical light.",
-     "Clear water fills the pond basin, splashing gently, as the frog and fish high-five with their fins and laugh with joyful expressions under warm sunbeams."
+     "The yellow chick jumps excitedly up and down trying to reach high leaves, while the green parrot stands calmly beside it, pointing its wing downwards.",
+     "The green parrot gently puts its wing on the chick's shoulder, leaning down to whisper softly while smiling.",
+     "The yellow chick stops jumping, tilts its head to listen carefully, and turns its head to see a huge golden ripe mango resting on soft grass.",
+     "The yellow chick happily hugs the green parrot, and both flap their wings with joy as warm golden light glimmers around them."
     ],
-    "tag": "#savewater",
+    "tag": "#listening skills",
     "hashtags": [
      "#kidsstories",
-     "#telugureels",
-     "#animation",
-     "#watersaving"
+     "#moralstory"
     ],
-    "seed": 641085,
-    "looks": "A bright green little frog with big expressive eyes and a tiny red bow on its head. AND A shiny golden little fish with big curious eyes and a cute blue scarf around its neck.",
+    "seed": 315528,
+    "looks": "Chitti: A tiny fluffy bright yellow chick with big round expressive eyes wearing a tiny blue baseball cap. AND Ramu: A small vibrant green parrot with glossy black eyes wearing a neat red scarf.",
     "motions": [
-     "The green frog widens its big expressive eyes in surprise, points at the receding pond water with a tiny webbed hand, and lets out a soft worried gasp while tiny sparkling dust falls. The characters look exactly the same: A bright green little frog with big expressive eyes and a tiny red bow on its head. AND A shiny golden little fish with big curious eyes and a cute blue scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The golden fish wiggles its fins with excitement, nods energetically, and points toward a fallen green leaf nearby with a hopeful smile. The characters look exactly the same: A bright green little frog with big expressive eyes and a tiny red bow on its head. AND A shiny golden little fish with big curious eyes and a cute blue scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Both characters work together, gently pushing the large green leaf to block a tiny stream, their faces glowing with determination and soft magical light. The characters look exactly the same: A bright green little frog with big expressive eyes and a tiny red bow on its head. AND A shiny golden little fish with big curious eyes and a cute blue scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Clear water fills the pond basin, splashing gently, as the frog and fish high-five with their fins and laugh with joyful expressions under warm sunbeams. The characters look exactly the same: A bright green little frog with big expressive eyes and a tiny red bow on its head. AND A shiny golden little fish with big curious eyes and a cute blue scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+     "The yellow chick jumps excitedly up and down trying to reach high leaves, while the green parrot stands calmly beside it, pointing its wing downwards. The characters look exactly the same: Chitti: A tiny fluffy bright yellow chick with big round expressive eyes wearing a tiny blue baseball cap. AND Ramu: A small vibrant green parrot with glossy black eyes wearing a neat red scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The green parrot gently puts its wing on the chick's shoulder, leaning down to whisper softly while smiling. The characters look exactly the same: Chitti: A tiny fluffy bright yellow chick with big round expressive eyes wearing a tiny blue baseball cap. AND Ramu: A small vibrant green parrot with glossy black eyes wearing a neat red scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The yellow chick stops jumping, tilts its head to listen carefully, and turns its head to see a huge golden ripe mango resting on soft grass. The characters look exactly the same: Chitti: A tiny fluffy bright yellow chick with big round expressive eyes wearing a tiny blue baseball cap. AND Ramu: A small vibrant green parrot with glossy black eyes wearing a neat red scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The yellow chick happily hugs the green parrot, and both flap their wings with joy as warm golden light glimmers around them. The characters look exactly the same: Chitti: A tiny fluffy bright yellow chick with big round expressive eyes wearing a tiny blue baseball cap. AND Ramu: A small vibrant green parrot with glossy black eyes wearing a neat red scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
     ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A close medium shot near a sunlit village pond where the green frog with a red bow and the golden fish with a blue scarf are sitting side by side on a smooth rock, large and fully visible, looking happily at each other in warm cinematic lighting. The ONLY characters in the picture: A bright green little frog with big expressive eyes and a tiny red bow on its head. AND A shiny golden little fish with big curious eyes and a cute blue scarf around its neck.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A warm cinematic Pixar-style medium shot in a sunny mango orchard, featuring a cute yellow chick with a blue cap and a green parrot with a red scarf standing side by side, looking big in frame with cheery eyes. The ONLY characters in the picture: Chitti: A tiny fluffy bright yellow chick with big round expressive eyes wearing a tiny blue baseball cap. AND Ramu: A small vibrant green parrot with glossy black eyes wearing a neat red scarf.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
    }
   ]
  }
