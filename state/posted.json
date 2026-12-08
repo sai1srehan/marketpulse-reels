@@ -649,87 +649,85 @@
   }
  ],
  "kaggle_pending": {
-  "kernel": "saisrehan1/telugu-reel-20261208-0240",
-  "pushed": "2026-12-08T02:40:41.632229+00:00",
+  "kernel": "saisrehan1/telugu-reel-20261208-1202",
+  "pushed": "2026-12-08T12:02:56.001299+00:00",
   "ideas": [
    {
-    "title": "తోటలో తీపి పంపకం",
+    "title": "కొండపైన దాగిన అందమైన మనసు",
     "narration": [
-     "మామిడి తోటలో చిన్ని పులి చిన్ను పెద్ద పండును లాగలేక కింద పడింది.",
-     "అది చూసి రామచిలుక కిట్టీ వెనుక నుండి సహాయం చేస్తూ పండును తోసింది.",
-     "చిన్ను ఎంతో ఆనందంగా ఆ తియ్యని మామిడిపండును రెండు ముక్కలుగా చేసింది.",
-     "ఇద్దరు మిత్రులు ఆ తియ్యని పండును పంచుకుని ఎంతో సంతోషంగా తిన్నారు."
+     "కొండ దారిలో చిట్టి ఉడుత బరువైన కొబ్బరికాయను మోస్తూ అలసిపోయింది.",
+     "కరుకుగా ఉన్న కప్ప ఎదురవగానే ఉడుత కొంచెం భయపడి వెనక్కి తగ్గింది.",
+     "జారిన కొబ్బరికాయను కప్ప చటుక్కున పట్టుకుని నవ్వుతూ ఉడుతకు తిరిగించింది.",
+     "కప్ప మంచి మనసు చూసి ఉడుత సంతోషంగా దానిని ఆత్మీయంగా కౌగిలించుకుంది."
     ],
-    "caption": "తోబుట్టువులతో లేదా మంచి మిత్రులతో తియ్యని పదార్థాలు పంచుకోవడం ఎంతో అందమైన సంతోషం కదా!",
-    "moral": "ప్రేమగా పంచుకున్నప్పుడు ఆనందం రెట్టింపు అవుతుంది.",
-    "question": "మీరు మీ చిన్నతనంలో మిత్రులతో ఏ పండు ఎక్కువగా పంచుకునేవారు?",
+    "caption": "పైరూపాన్ని చూసి ఎవరినీ అంచనా వేయలేం, మంచి మనసే అసలైన అందం!",
+    "moral": "మనుషుల నిజమైన అందం వారి బాహ్య రూపంలో కాదు, మంచి మనసులోనే ఉంటుంది.",
+    "question": "రూపం కంటే మంచి మనసే గొప్పదని మీరు నమ్ముతారా?",
     "characters": [
-     "A tiny cute orange tiger cub with big expressive brown eyes, soft black stripes, wearing a bright green cap.",
-     "A small bright yellow parrot with big curious eyes, wearing a tiny red knitted scarf."
+     "A cute bright orange squirrel with big expressive eyes, wearing a tiny blue school cap.",
+     "A cute bumpy dark green toad with large gentle black eyes, wearing a small bright yellow scarf."
     ],
-    "opening_image": "A Pixar-style bright cinematic 3D close medium shot in a sunny mango orchard. On the lush green grass, a cute tiny orange tiger cub with a green cap and a small yellow parrot with a red scarf sit side-by-side next to a large ripe golden mango. Both characters fill most of the frame, smiling warmly at the camera.",
+    "opening_image": "Pixar-style 3D animation, close medium shot of a cute bright orange squirrel wearing a tiny blue cap sitting side by side with a dark green toad wearing a yellow scarf on a sunny cobblestone path leading up to a hilltop temple town, filling the frame with warm golden light.",
     "beats": [
-     "The tiny orange tiger cub tries to pull the large golden mango, but loses balance and rolls backward onto the soft grass playfully, making the yellow parrot flap its wings and giggle happily.",
-     "The yellow parrot steps behind the large mango and pushes it forward with its tiny feet, while the tiger cub pulls from the front, successfully moving the sweet fruit together.",
-     "The tiger cub carefully splits the ripe golden mango into two delicious juicy halves, gently offering the bigger sweet slice to the glowing yellow parrot with a sweet smile.",
-     "The parrot happily nuzzles the tiger cub's cheek in warm affection, and both cute friends munch on their sweet mango slices under glowing sunlight, surrounded by floating warm sparkles."
+     "The orange squirrel tries hard to roll a heavy coconut up the steep cobblestone path, gasping for breath, while the dark green toad walks closer with a curious expression, making the squirrel recoil nervously.",
+     "The squirrel accidentally loses grip, causing the heavy coconut to roll fast down the hill, but the green toad swiftly leaps forward and skillfully stops it with its front paws.",
+     "The green toad gently rolls the coconut back up to the squirrel and offers a warm, friendly smile, making the squirrel's eyes widen in surprised gratitude.",
+     "The orange squirrel smiles happily, steps forward and gives the friendly green toad a loving hug as bright golden sunlight sparkles around them."
     ],
-    "tag": "#sharing",
+    "tag": "#kindness",
     "hashtags": [
+     "#telugustories",
      "#kidsstories",
-     "#moralstory",
-     "#telugureels",
-     "#animation"
+     "#moralstories"
     ],
-    "seed": 980372,
-    "looks": "A tiny cute orange tiger cub with big expressive brown eyes, soft black stripes, wearing a bright green cap. AND A small bright yellow parrot with big curious eyes, wearing a tiny red knitted scarf.",
+    "seed": 3575,
+    "looks": "A cute bright orange squirrel with big expressive eyes, wearing a tiny blue school cap. AND A cute bumpy dark green toad with large gentle black eyes, wearing a small bright yellow scarf.",
     "motions": [
-     "The tiny orange tiger cub tries to pull the large golden mango, but loses balance and rolls backward onto the soft grass playfully, making the yellow parrot flap its wings and giggle happily. The characters look exactly the same: A tiny cute orange tiger cub with big expressive brown eyes, soft black stripes, wearing a bright green cap. AND A small bright yellow parrot with big curious eyes, wearing a tiny red knitted scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The yellow parrot steps behind the large mango and pushes it forward with its tiny feet, while the tiger cub pulls from the front, successfully moving the sweet fruit together. The characters look exactly the same: A tiny cute orange tiger cub with big expressive brown eyes, soft black stripes, wearing a bright green cap. AND A small bright yellow parrot with big curious eyes, wearing a tiny red knitted scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The tiger cub carefully splits the ripe golden mango into two delicious juicy halves, gently offering the bigger sweet slice to the glowing yellow parrot with a sweet smile. The characters look exactly the same: A tiny cute orange tiger cub with big expressive brown eyes, soft black stripes, wearing a bright green cap. AND A small bright yellow parrot with big curious eyes, wearing a tiny red knitted scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The parrot happily nuzzles the tiger cub's cheek in warm affection, and both cute friends munch on their sweet mango slices under glowing sunlight, surrounded by floating warm sparkles. The characters look exactly the same: A tiny cute orange tiger cub with big expressive brown eyes, soft black stripes, wearing a bright green cap. AND A small bright yellow parrot with big curious eyes, wearing a tiny red knitted scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+     "The orange squirrel tries hard to roll a heavy coconut up the steep cobblestone path, gasping for breath, while the dark green toad walks closer with a curious expression, making the squirrel recoil nervously. The characters look exactly the same: A cute bright orange squirrel with big expressive eyes, wearing a tiny blue school cap. AND A cute bumpy dark green toad with large gentle black eyes, wearing a small bright yellow scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The squirrel accidentally loses grip, causing the heavy coconut to roll fast down the hill, but the green toad swiftly leaps forward and skillfully stops it with its front paws. The characters look exactly the same: A cute bright orange squirrel with big expressive eyes, wearing a tiny blue school cap. AND A cute bumpy dark green toad with large gentle black eyes, wearing a small bright yellow scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The green toad gently rolls the coconut back up to the squirrel and offers a warm, friendly smile, making the squirrel's eyes widen in surprised gratitude. The characters look exactly the same: A cute bright orange squirrel with big expressive eyes, wearing a tiny blue school cap. AND A cute bumpy dark green toad with large gentle black eyes, wearing a small bright yellow scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The orange squirrel smiles happily, steps forward and gives the friendly green toad a loving hug as bright golden sunlight sparkles around them. The characters look exactly the same: A cute bright orange squirrel with big expressive eyes, wearing a tiny blue school cap. AND A cute bumpy dark green toad with large gentle black eyes, wearing a small bright yellow scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
     ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A Pixar-style bright cinematic 3D close medium shot in a sunny mango orchard. On the lush green grass, a cute tiny orange tiger cub with a green cap and a small yellow parrot with a red scarf sit side-by-side next to a large ripe golden mango. Both characters fill most of the frame, smiling warmly at the camera. The ONLY characters in the picture: A tiny cute orange tiger cub with big expressive brown eyes, soft black stripes, wearing a bright green cap. AND A small bright yellow parrot with big curious eyes, wearing a tiny red knitted scarf.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Pixar-style 3D animation, close medium shot of a cute bright orange squirrel wearing a tiny blue cap sitting side by side with a dark green toad wearing a yellow scarf on a sunny cobblestone path leading up to a hilltop temple town, filling the frame with warm golden light. The ONLY characters in the picture: A cute bright orange squirrel with big expressive eyes, wearing a tiny blue school cap. AND A cute bumpy dark green toad with large gentle black eyes, wearing a small bright yellow scarf.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
    },
    {
-    "title": "హైదరాబాద్ వీధిలో చిన్న నిజాయితీ",
+    "title": "కొలను నీటి చుక్కల జాడ",
     "narration": [
-     "రాత్రి పూట హైదరాబాదు వీధిలో చిన్న కి ఒక మెరిసే నాణెం దొరికింది.",
-     "బుజ్జి ఆ నాణెంతో తినుబండారాలు కొనాలని ఆశగా చూపించాడు.",
-     "కానీ చిన్న నిజాయితీగా ఆ నాణెమును యజమాని పెట్టెలో వేశాడు.",
-     "ఆ నిజాయితీ నచ్చి యజమాని వారికి తీపి బిస్కెట్లను బహుమతిగా ఇచ్చాడు."
+     "చిన్ని కప్ప కొలనులో నీరు తగ్గిపోవడం చూసి బెదిరిపోయింది.",
+     "బుజ్జి చేప నీటిని కాపాడుకోవడానికి ఒక అద్భుతమైన ఉపాయం ఆలోచించింది.",
+     "రెండు కలిసి ఆకులతో కాలువను అడ్డుకుని నీరు నిలిచేలా చేశాయి.",
+     "కొలను నిండా నీరు చేరి రెండు మిత్రులు ఆనందంగా నృత్యం చేశాయి."
     ],
-    "caption": "నిజాయితీగా ఉంటే దక్కే ఆనందం ఎంతో గొప్పది! మీ స్నేహితులకు ఈ అందమైన కథను షేర్ చేయండి.",
-    "moral": "మన నిజాయితీ ఎప్పుడూ మనకి అంతకంటే గొప్ప తీపి జ్ఞాపకాలను అందిస్తుంది.",
-    "question": "మీరు ఎప్పుడైనా దొరికిన వస్తువును యజమానికి తిరిగి ఇచ్చారా?",
+    "caption": "ప్రతి నీటి బొట్టును కాపాడుకోవడం మన బాధ్యత మిత్రమా!",
+    "moral": "చిన్న ప్రయత్నంతోనే జీవధారను కాపాడుకోవచ్చు.",
+    "question": "మీరు నీటిని ఎలా ఆదా చేస్తారు?",
     "characters": [
-     "Chinna, a tiny bright blue squirrel with big expressive glossy eyes, wearing a yellow baseball cap.",
-     "Bujji, a chubby orange kitten with large adorable eyes, wearing a bright red scarf around its neck."
+     "A bright green little frog with big expressive eyes and a tiny red bow on its head.",
+     "A shiny golden little fish with big curious eyes and a cute blue scarf around its neck."
     ],
-    "opening_image": "Close medium shot of Chinna, a tiny blue squirrel with a yellow cap, and Bujji, a chubby orange kitten with a red scarf, standing side-by-side filling the frame, on a brightly lit night street in Hyderabad with warm festive lights glowing in the blurred background.",
+    "opening_image": "A close medium shot near a sunlit village pond where the green frog with a red bow and the golden fish with a blue scarf are sitting side by side on a smooth rock, large and fully visible, looking happily at each other in warm cinematic lighting.",
     "beats": [
-     "Chinna points excitedly at a shiny golden coin glowing on the street, while Bujji gasps with wide eyes and rubs his stomach looking at a nearby sweet cart.",
-     "Bujji reaches out to grab the golden coin towards the sweets, but Chinna gently stops his hand, shakes his head smiling, and points to the stall drop box.",
-     "Chinna carefully drops the shiny coin into the wooden lost-and-found box, while Bujji smiles softly and gives Chinna a warm high-five.",
-     "A warm glowing hand presents two huge star-shaped golden biscuits into their paws, making both Chinna and Bujji jump in delight and hug happily."
+     "The green frog widens its big expressive eyes in surprise, points at the receding pond water with a tiny webbed hand, and lets out a soft worried gasp while tiny sparkling dust falls.",
+     "The golden fish wiggles its fins with excitement, nods energetically, and points toward a fallen green leaf nearby with a hopeful smile.",
+     "Both characters work together, gently pushing the large green leaf to block a tiny stream, their faces glowing with determination and soft magical light.",
+     "Clear water fills the pond basin, splashing gently, as the frog and fish high-five with their fins and laugh with joyful expressions under warm sunbeams."
     ],
-    "tag": "#honesty",
+    "tag": "#savewater",
     "hashtags": [
+     "#kidsstories",
      "#telugureels",
-     "#moralstory",
      "#animation",
-     "#hyderabad",
-     "#honesty"
+     "#watersaving"
     ],
-    "seed": 168592,
-    "looks": "Chinna, a tiny bright blue squirrel with big expressive glossy eyes, wearing a yellow baseball cap. AND Bujji, a chubby orange kitten with large adorable eyes, wearing a bright red scarf around its neck.",
+    "seed": 641085,
+    "looks": "A bright green little frog with big expressive eyes and a tiny red bow on its head. AND A shiny golden little fish with big curious eyes and a cute blue scarf around its neck.",
     "motions": [
-     "Chinna points excitedly at a shiny golden coin glowing on the street, while Bujji gasps with wide eyes and rubs his stomach looking at a nearby sweet cart. The characters look exactly the same: Chinna, a tiny bright blue squirrel with big expressive glossy eyes, wearing a yellow baseball cap. AND Bujji, a chubby orange kitten with large adorable eyes, wearing a bright red scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Bujji reaches out to grab the golden coin towards the sweets, but Chinna gently stops his hand, shakes his head smiling, and points to the stall drop box. The characters look exactly the same: Chinna, a tiny bright blue squirrel with big expressive glossy eyes, wearing a yellow baseball cap. AND Bujji, a chubby orange kitten with large adorable eyes, wearing a bright red scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Chinna carefully drops the shiny coin into the wooden lost-and-found box, while Bujji smiles softly and gives Chinna a warm high-five. The characters look exactly the same: Chinna, a tiny bright blue squirrel with big expressive glossy eyes, wearing a yellow baseball cap. AND Bujji, a chubby orange kitten with large adorable eyes, wearing a bright red scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "A warm glowing hand presents two huge star-shaped golden biscuits into their paws, making both Chinna and Bujji jump in delight and hug happily. The characters look exactly the same: Chinna, a tiny bright blue squirrel with big expressive glossy eyes, wearing a yellow baseball cap. AND Bujji, a chubby orange kitten with large adorable eyes, wearing a bright red scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+     "The green frog widens its big expressive eyes in surprise, points at the receding pond water with a tiny webbed hand, and lets out a soft worried gasp while tiny sparkling dust falls. The characters look exactly the same: A bright green little frog with big expressive eyes and a tiny red bow on its head. AND A shiny golden little fish with big curious eyes and a cute blue scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The golden fish wiggles its fins with excitement, nods energetically, and points toward a fallen green leaf nearby with a hopeful smile. The characters look exactly the same: A bright green little frog with big expressive eyes and a tiny red bow on its head. AND A shiny golden little fish with big curious eyes and a cute blue scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Both characters work together, gently pushing the large green leaf to block a tiny stream, their faces glowing with determination and soft magical light. The characters look exactly the same: A bright green little frog with big expressive eyes and a tiny red bow on its head. AND A shiny golden little fish with big curious eyes and a cute blue scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Clear water fills the pond basin, splashing gently, as the frog and fish high-five with their fins and laugh with joyful expressions under warm sunbeams. The characters look exactly the same: A bright green little frog with big expressive eyes and a tiny red bow on its head. AND A shiny golden little fish with big curious eyes and a cute blue scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
     ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Close medium shot of Chinna, a tiny blue squirrel with a yellow cap, and Bujji, a chubby orange kitten with a red scarf, standing side-by-side filling the frame, on a brightly lit night street in Hyderabad with warm festive lights glowing in the blurred background. The ONLY characters in the picture: Chinna, a tiny bright blue squirrel with big expressive glossy eyes, wearing a yellow baseball cap. AND Bujji, a chubby orange kitten with large adorable eyes, wearing a bright red scarf around its neck.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A close medium shot near a sunlit village pond where the green frog with a red bow and the golden fish with a blue scarf are sitting side by side on a smooth rock, large and fully visible, looking happily at each other in warm cinematic lighting. The ONLY characters in the picture: A bright green little frog with big expressive eyes and a tiny red bow on its head. AND A shiny golden little fish with big curious eyes and a cute blue scarf around its neck.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
    }
   ]
  }

@@ -1,10 +1,10 @@
-run at 2026-12-08T02:36:51.930819+00:00 event=schedule
+run at 2026-12-08T11:52:32.469530+00:00 event=schedule
 MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: free Pollinations
-THIS RUN: animated (slot 2026-12-08@1)
-Checking the Kaggle job started 2.0 h ago (2 reels: వర్షంలో చిరుతపులి వింత వెలుగు, వంటగదిలో తీపి స్నేహం)
+THIS RUN: animated (slot 2026-12-08@11)
+Checking the Kaggle job started 9.2 h ago (2 reels: తోటలో తీపి పంపకం, హైదరాబాద్ వీధిలో చిన్న నిజాయితీ)
   ::warning::Kaggle has kept the GPU job QUEUED for 0 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
-  The job is still QUEUED 2.0 h after it was started; stopping it and starting a fresh one.
-  Kaggle notebook telugu-reel-20261208-0035 deleted (stuck in Kaggle's queue)
+  The job is still QUEUED 9.2 h after it was started; stopping it and starting a fresh one.
+  Kaggle notebook telugu-reel-20261208-0240 deleted (stuck in Kaggle's queue)
 Gemini gemini-3.8-flash busy (503), retrying
 Gemini gemini-3.8-flash busy (503), retrying
 Gemini gemini-3.8-flash busy (503), retrying
@@ -16,46 +16,55 @@ Gemini gemini-3.8-flash failed: 503 {
   }
 }
 
-Gemini gemini-3.7-flash failed: 429 {
+Gemini gemini-3.7-flash busy (503), retrying
+Gemini gemini-3.7-flash error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=100)
+Story written by Gemini (gemini-3.6-flash)
+  reel 1 opening picture via pollinations (the GPU redraws it in the cute style)
+Short idea 1: కొండపైన దాగిన అందమైన మనసు | A cute bright orange squirrel with big expressive eyes, wearing a tiny blue school cap. AND A cute bumpy dark green toad with large gentle black eyes, wearing a small bright yellow scarf.
+  Story: కొండ దారిలో చిట్టి ఉడుత బరువైన కొబ్బరికాయను మోస్తూ అలసిపోయింది. / కరుకుగా ఉన్న కప్ప ఎదురవగానే ఉడుత కొంచెం భయపడి వెనక్కి తగ్గింది. / జారిన కొబ్బరికాయను కప్ప చటుక్కున పట్టుకుని నవ్వుతూ ఉడుతకు తిరిగించింది. / కప్ప మంచి మనసు చూసి ఉడుత సంతోషంగా దానిని ఆత్మీయంగా కౌగిలించుకుంది. / నీతి: మనుషుల నిజమైన అందం వారి బాహ్య రూపంలో కాదు, మంచి మనసులోనే ఉంటుంది.
+Gemini gemini-3.6-flash error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=100)
+Gemini gemini-3.8-flash error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=100)
+Gemini gemini-3.7-flash busy (503), retrying
+Gemini gemini-3.7-flash busy (503), retrying
+Gemini gemini-3.7-flash busy (503), retrying
+Gemini gemini-3.7-flash failed: 503 {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-Story written by Gemini (gemini-3.6-flash)
-Short concept attempt 1 failed: too similar to an earlier video
-Story written by Gemini (gemini-3.6-flash)
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini gemini-3.5-flash-lite busy (503), retrying
+Story written by Gemini (gemini-3.5-flash-lite)
   image attempt 1 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
   waiting 45s for the free image tier
-  reel 1 opening picture via pollinations (the GPU redraws it in the cute style)
-Short idea 1: తోటలో తీపి పంపకం | A tiny cute orange tiger cub with big expressive brown eyes, soft black stripes, wearing a bright green cap. AND A small bright yellow parrot with big curious eyes, wearing a tiny red knitted scarf.
-  Story: మామిడి తోటలో చిన్ని పులి చిన్ను పెద్ద పండును లాగలేక కింద పడింది. / అది చూసి రామచిలుక కిట్టీ వెనుక నుండి సహాయం చేస్తూ పండును తోసింది. / చిన్ను ఎంతో ఆనందంగా ఆ తియ్యని మామిడిపండును రెండు ముక్కలుగా చేసింది. / ఇద్దరు మిత్రులు ఆ తియ్యని పండును పంచుకుని ఎంతో సంతోషంగా తిన్నారు. / నీతి: ప్రేమగా పంచుకున్నప్పుడు ఆనందం రెట్టింపు అవుతుంది.
-Story written by Gemini (gemini-3.6-flash)
-Short concept attempt 1 failed: too similar to an earlier video
-Story written by Gemini (gemini-3.6-flash)
-  waiting 11s for the free image tier
+  image attempt 2 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
+  waiting 46s for the free image tier
   reel 2 opening picture via pollinations (the GPU redraws it in the cute style)
-Short idea 2: హైదరాబాద్ వీధిలో చిన్న నిజాయితీ | Chinna, a tiny bright blue squirrel with big expressive glossy eyes, wearing a yellow baseball cap. AND Bujji, a chubby orange kitten with large adorable eyes, wearing a bright red scarf around its neck.
-  Story: రాత్రి పూట హైదరాబాదు వీధిలో చిన్న కి ఒక మెరిసే నాణెం దొరికింది. / బుజ్జి ఆ నాణెంతో తినుబండారాలు కొనాలని ఆశగా చూపించాడు. / కానీ చిన్న నిజాయితీగా ఆ నాణెమును యజమాని పెట్టెలో వేశాడు. / ఆ నిజాయితీ నచ్చి యజమాని వారికి తీపి బిస్కెట్లను బహుమతిగా ఇచ్చాడు. / నీతి: మన నిజాయితీ ఎప్పుడూ మనకి అంతకంటే గొప్ప తీపి జ్ఞాపకాలను అందిస్తుంది.
-  Kaggle push: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/saisrehan1/telugu-reel-20261208-0240
-  Kaggle GPU working... 0 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 1 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 3 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 4 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 6 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 7 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 9 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 10 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 12 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 13 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 15 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 16 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 18 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 19 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 21 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 22 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 24 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 25 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 27 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 28 min (gu-reel-20261208-0240 has status "KernelWorkerStatus.QUEUED")
+Short idea 2: కొలను నీటి చుక్కల జాడ | A bright green little frog with big expressive eyes and a tiny red bow on its head. AND A shiny golden little fish with big curious eyes and a cute blue scarf around its neck.
+  Story: చిన్ని కప్ప కొలనులో నీరు తగ్గిపోవడం చూసి బెదిరిపోయింది. / బుజ్జి చేప నీటిని కాపాడుకోవడానికి ఒక అద్భుతమైన ఉపాయం ఆలోచించింది. / రెండు కలిసి ఆకులతో కాలువను అడ్డుకుని నీరు నిలిచేలా చేశాయి. / కొలను నిండా నీరు చేరి రెండు మిత్రులు ఆనందంగా నృత్యం చేశాయి. / నీతి: చిన్న ప్రయత్నంతోనే జీవధారను కాపాడుకోవచ్చు.
+  Kaggle push: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/saisrehan1/telugu-reel-20261208-1202
+  Kaggle GPU working... 0 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 1 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 3 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 4 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 6 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 7 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 9 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 10 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 12 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 13 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 15 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 16 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 18 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 19 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 21 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 22 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 24 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 25 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 27 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 28 min (gu-reel-20261208-1202 has status "KernelWorkerStatus.QUEUED")
   ::warning::Kaggle has kept the GPU job QUEUED for 30 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
 No reel got enough animated scenes (see the video lines above).
 Nothing made this run; the next scheduled run will try again.
