@@ -647,5 +647,87 @@
    "moral": "ఇచ్చిన మాటను నిలబెట్టినప్పుడు, నమ్మకం వెలుగులా ప్రకాశిస్తుంది.",
    "ts": "2026-12-07T19:03:26.197278+00:00"
   }
- ]
+ ],
+ "kaggle_pending": {
+  "kernel": "saisrehan1/telugu-reel-20261208-0035",
+  "pushed": "2026-12-08T00:35:53.255468+00:00",
+  "ideas": [
+   {
+    "title": "వర్షంలో చిరుతపులి వింత వెలుగు",
+    "narration": [
+     "వర్షంలో కుందేలు లాగా ఎగరబోయి చిన్న చిరుతపులి నీటిలో జారిపడింది.",
+     "బుజ్జి కుందేలు ఓదార్చి, తన స్వంత నడక గొప్పదని చూపించింది.",
+     "చిరుతపులి ధైర్యంగా తన వేగమైన పరుగుతో మెరుపులా ముందుకు దూకింది.",
+     "ఇద్దరూ ఆనందంగా ఒకరినొకరు కౌగలించుకుని గాల్లోకి సంతోషంగా ఎగిరారు."
+    ],
+    "caption": "ఎవరి శైలి వారికే అందం! వేరొకరిని అనుకరించకుండా మీ స్వంత ప్రతిభను నమ్ముకోండి.",
+    "moral": "ఇతరులను అనుకరించకుండా మన స్వంత శైలిని గౌరవించడమే నిజమైన గెలుపు.",
+    "question": "మీలోని ప్రత్యేకమైన ప్రతిభ ఏంటో కామెంట్స్‌లో చెప్పండి?",
+    "characters": [
+     "A tiny cute orange leopard cub named Chinnu with big expressive green eyes and a bright green baseball cap.",
+     "A small fluffy blue rabbit named Bunty with long drooping ears, big blue eyes, and a yellow wool scarf."
+    ],
+    "opening_image": "A vibrant cinematic 3D Pixar style shot at a cozy rainy railway station platform under a glowing warm lamp light. On a wooden bench, a tiny orange leopard cub with a green cap and a small blue rabbit with a yellow scarf sit side by side, looking big in the frame with cheerful happy expressions.",
+    "beats": [
+     "The blue rabbit jumps high with tiny energetic hops on the wet platform, while the leopard cub tries to imitate the jump, slips on a water puddle, and looks disappointed.",
+     "The rabbit gently sits beside the sad cub, softly pats its back, and points at the cub's sharp tiny paws to encourage him.",
+     "The leopard cub brightens up, dashes gracefully on all fours, and performs a playful agile slide across the wet reflection of the platform.",
+     "The rabbit cheers excitedly and clapping its paws, then both characters share a warm happy hug as golden raindrop sparkles glow around them."
+    ],
+    "tag": "#beYourself",
+    "hashtags": [
+     "#telugureels",
+     "#animation",
+     "#moralstories",
+     "#cuteanimation"
+    ],
+    "seed": 749276,
+    "looks": "A tiny cute orange leopard cub named Chinnu with big expressive green eyes and a bright green baseball cap. AND A small fluffy blue rabbit named Bunty with long drooping ears, big blue eyes, and a yellow wool scarf.",
+    "motions": [
+     "The blue rabbit jumps high with tiny energetic hops on the wet platform, while the leopard cub tries to imitate the jump, slips on a water puddle, and looks disappointed. The characters look exactly the same: A tiny cute orange leopard cub named Chinnu with big expressive green eyes and a bright green baseball cap. AND A small fluffy blue rabbit named Bunty with long drooping ears, big blue eyes, and a yellow wool scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The rabbit gently sits beside the sad cub, softly pats its back, and points at the cub's sharp tiny paws to encourage him. The characters look exactly the same: A tiny cute orange leopard cub named Chinnu with big expressive green eyes and a bright green baseball cap. AND A small fluffy blue rabbit named Bunty with long drooping ears, big blue eyes, and a yellow wool scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The leopard cub brightens up, dashes gracefully on all fours, and performs a playful agile slide across the wet reflection of the platform. The characters look exactly the same: A tiny cute orange leopard cub named Chinnu with big expressive green eyes and a bright green baseball cap. AND A small fluffy blue rabbit named Bunty with long drooping ears, big blue eyes, and a yellow wool scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The rabbit cheers excitedly and clapping its paws, then both characters share a warm happy hug as golden raindrop sparkles glow around them. The characters look exactly the same: A tiny cute orange leopard cub named Chinnu with big expressive green eyes and a bright green baseball cap. AND A small fluffy blue rabbit named Bunty with long drooping ears, big blue eyes, and a yellow wool scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+    ],
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A vibrant cinematic 3D Pixar style shot at a cozy rainy railway station platform under a glowing warm lamp light. On a wooden bench, a tiny orange leopard cub with a green cap and a small blue rabbit with a yellow scarf sit side by side, looking big in the frame with cheerful happy expressions. The ONLY characters in the picture: A tiny cute orange leopard cub named Chinnu with big expressive green eyes and a bright green baseball cap. AND A small fluffy blue rabbit named Bunty with long drooping ears, big blue eyes, and a yellow wool scarf.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+   },
+   {
+    "title": "వంటగదిలో తీపి స్నేహం",
+    "narration": [
+     "అమ్మమ్మ వంటగదిలో కకరకాయ పరుషమైన రూపాన్ని చూసి నిమ్మకాయ భయపడింది.",
+     "అంతలోనే పైనున్న తేనె సీసా జారి నిమ్మకాయ మీద పడబోయింది.",
+     "కకరకాయ వెంటనే ముందడుగు వేసి ఆ సీసాని పడకుండా కాపాడింది.",
+     "బాహ్య రూపాన్ని కాకుండా మంచి మనసుని చూసి నిమ్మకాయ హత్తుకుంది."
+    ],
+    "caption": "బయటి రూపాన్ని చూసి ఎవరినీ తక్కువగా అంచనా వేయకూడదు. మంచి మనసే అసలైన అందం!",
+    "moral": "రూపాన్ని బట్టి కాకుండా చేసే మంచి పనులను బట్టే మనుషులను గౌరవించాలి.",
+    "question": "మీ జీవితంలో ఎవరినైనా రూపాన్ని చూసి తప్పుగా అనుకున్నారా?",
+    "characters": [
+     "Chitti Kakara is a cute, bumpy green bitter gourd with big expressive glossy eyes, wearing a bright yellow scarf.",
+     "Bujji Nimma is a smooth, shiny yellow lemon with big bubbly eyes, wearing a tiny blue baseball cap."
+    ],
+    "opening_image": "A Pixar-style close medium shot inside a warm grandmother's kitchen, where Chitti Kakara, a bumpy green bitter gourd with a yellow scarf, and Bujji Nimma, a bright yellow lemon with a tiny blue cap, stand big and side by side on a rustic wooden table illuminated by cozy sunlight.",
+    "beats": [
+     "Bujji Nimma shrinks back nervously, looking wide-eyed at Kakara's rough bumpy skin, while Chitti Kakara offers a warm, gentle smile and waves his small green arm happily.",
+     "Suddenly, a heavy glass honey jar sitting on a nearby ledge tilts and slides down toward Nimma; Kakara bravely jumps in front, catching the jar with his sturdy back.",
+     "Kakara gently pushes the honey jar safely back onto the shelf as a sweet drop of honey trickles down his cheek; Nimma gasps in relief and gently wipes it off with an apologetic smile.",
+     "Nimma happily wraps his arms around Kakara in a tight, grateful hug, while Kakara blushes warmly and tiny golden sparkles glitter around them on the sunny kitchen counter."
+    ],
+    "tag": "#kindness",
+    "hashtags": [
+     "#telugustories",
+     "#moralstories"
+    ],
+    "seed": 682199,
+    "looks": "Chitti Kakara is a cute, bumpy green bitter gourd with big expressive glossy eyes, wearing a bright yellow scarf. AND Bujji Nimma is a smooth, shiny yellow lemon with big bubbly eyes, wearing a tiny blue baseball cap.",
+    "motions": [
+     "Bujji Nimma shrinks back nervously, looking wide-eyed at Kakara's rough bumpy skin, while Chitti Kakara offers a warm, gentle smile and waves his small green arm happily. The characters look exactly the same: Chitti Kakara is a cute, bumpy green bitter gourd with big expressive glossy eyes, wearing a bright yellow scarf. AND Bujji Nimma is a smooth, shiny yellow lemon with big bubbly eyes, wearing a tiny blue baseball cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Suddenly, a heavy glass honey jar sitting on a nearby ledge tilts and slides down toward Nimma; Kakara bravely jumps in front, catching the jar with his sturdy back. The characters look exactly the same: Chitti Kakara is a cute, bumpy green bitter gourd with big expressive glossy eyes, wearing a bright yellow scarf. AND Bujji Nimma is a smooth, shiny yellow lemon with big bubbly eyes, wearing a tiny blue baseball cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Kakara gently pushes the honey jar safely back onto the shelf as a sweet drop of honey trickles down his cheek; Nimma gasps in relief and gently wipes it off with an apologetic smile. The characters look exactly the same: Chitti Kakara is a cute, bumpy green bitter gourd with big expressive glossy eyes, wearing a bright yellow scarf. AND Bujji Nimma is a smooth, shiny yellow lemon with big bubbly eyes, wearing a tiny blue baseball cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Nimma happily wraps his arms around Kakara in a tight, grateful hug, while Kakara blushes warmly and tiny golden sparkles glitter around them on the sunny kitchen counter. The characters look exactly the same: Chitti Kakara is a cute, bumpy green bitter gourd with big expressive glossy eyes, wearing a bright yellow scarf. AND Bujji Nimma is a smooth, shiny yellow lemon with big bubbly eyes, wearing a tiny blue baseball cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+    ],
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A Pixar-style close medium shot inside a warm grandmother's kitchen, where Chitti Kakara, a bumpy green bitter gourd with a yellow scarf, and Bujji Nimma, a bright yellow lemon with a tiny blue cap, stand big and side by side on a rustic wooden table illuminated by cozy sunlight. The ONLY characters in the picture: Chitti Kakara is a cute, bumpy green bitter gourd with big expressive glossy eyes, wearing a bright yellow scarf. AND Bujji Nimma is a smooth, shiny yellow lemon with big bubbly eyes, wearing a tiny blue baseball cap.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+   }
+  ]
+ }
 }
