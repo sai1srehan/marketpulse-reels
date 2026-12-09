@@ -1,20 +1,7 @@
-run at 2026-12-09T01:51:59.838379+00:00 event=schedule
+run at 2026-12-09T02:55:36.482274+00:00 event=schedule
 MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: free Pollinations
 THIS RUN: animated (slot 2026-12-09@1)
-Checking the Kaggle job started 12.1 h ago (2 reels: బొమ్మల కోటలో చిన్ని ధైర్యం, మామిడి తోటలో చిట్టి నేర్చుకున్న తీపి పాఠం)
-  ::warning::Kaggle has kept the GPU job QUEUED for 0 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
-  The job is still QUEUED 12.1 h after it was started; stopping it and starting a fresh one.
-  Kaggle notebook telugu-reel-20261208-1346 deleted (stuck in Kaggle's queue)
-Story written by Gemini (gemini-3.8-flash)
-  reel 1 opening picture via pollinations (the GPU redraws it in the cute style)
-Short idea 1: స్టేషన్ వానలో బుజ్జి బాతు నాట్యం | Chintu, a plump bright yellow duckling wearing a snug red knitted beanie, with enormous sparkling black eyes and cute orange webbed feet. AND Pinku, a slender soft lavender pigeon wearing a little teal bow tie, with warm expressive amber eyes and nea
-  Story: రైల్వే స్టేషన్ వానలో చింటూ పావురంలా గంభీరంగా నడవాలని చూశాడు. / అలా నడుస్తూ అదుపు తప్పి కింద పడి బిక్కమొహం వేశాడు. / అది చూసి పింకూ నవ్వి, నీ నడకే అందం అని ప్రేమగా సైగ చేసింది. / తన ముద్దు ముద్దు నడకతో చింటూ చిందులేస్తూ ఆనందంగా నవ్వేశాడు. / నీతి: మన సహజత్వాన్ని దాచుకోకుండా స్వేచ్ఛగా ఉండటంలోనే అసలైన అందం మరియు ఆనందం దాగున్నాయి.
-Story written by Gemini (gemini-3.8-flash)
-  waiting 19s for the free image tier
-  reel 2 opening picture via pollinations (the GPU redraws it in the cute style)
-Short idea 2: సంక్రాంతి మేడపై బుజ్జి ఉడుత సాయం | A tiny, energetic turquoise-blue squirrel named Chitti with big sparkling brown eyes and a cozy miniature yellow beanie. AND A wise, gentle sage-green elderly tortoise named Ramu with wrinkled warm eyes, round spectacles perched on his nose, and a so
-  Story: సంక్రాంతి వేళ తాత తాబేలు గాలిపటం ఎగరేస్తూ బాగా అలసిపోయాడు. / గాలిపటం కిందకి జారుతుండటం చూసి బుజ్జి ఉడుత పరుగున వచ్చింది. / ఉడుత వేగంగా రాట్నం తిప్పుతూ గాలిపటాన్ని ఆకాశంలోకి ఎగిరేలా చేసింది. / మురిసిపోయిన తాతయ్య ఉడుతకు తియ్యని నువ్వుల లడ్డుని బహుమతిగా ఇచ్చాడు. / నీతి: పెద్దల అలసటను తీర్చే చిన్న చేతోడే పండుగ ఇచ్చే అత్యంత మధురమైన కానుక.
-  Kaggle push: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/saisrehan1/telugu-reel-20261209-0153
+Checking the Kaggle job started 1.0 h ago (2 reels: స్టేషన్ వానలో బుజ్జి బాతు నాట్యం, సంక్రాంతి మేడపై బుజ్జి ఉడుత సాయం)
   Kaggle GPU working... 0 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 1 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 3 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
@@ -36,5 +23,5 @@ Short idea 2: సంక్రాంతి మేడపై బుజ్జి ఉ
   Kaggle GPU working... 27 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 28 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
   ::warning::Kaggle has kept the GPU job QUEUED for 30 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
-No reel got enough animated scenes (see the video lines above).
+The earlier Kaggle job has not finished, so no new job is started this run.
 Nothing made this run; the next scheduled run will try again.
