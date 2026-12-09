@@ -1,27 +1,4 @@
-run at 2026-12-09T02:55:36.482274+00:00 event=schedule
+run at 2026-12-09T22:25:52.492402+00:00 event=schedule
 MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: free Pollinations
-THIS RUN: animated (slot 2026-12-09@1)
-Checking the Kaggle job started 1.0 h ago (2 reels: స్టేషన్ వానలో బుజ్జి బాతు నాట్యం, సంక్రాంతి మేడపై బుజ్జి ఉడుత సాయం)
-  Kaggle GPU working... 0 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 1 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 3 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 4 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 6 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 7 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 9 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 10 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 12 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 13 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 15 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 16 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 18 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 19 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 21 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 22 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 24 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 25 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 27 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 28 min (gu-reel-20261209-0153 has status "KernelWorkerStatus.QUEUED")
-  ::warning::Kaggle has kept the GPU job QUEUED for 30 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
-The earlier Kaggle job has not finished, so no new job is started this run.
+THIS RUN: none
 Nothing made this run; the next scheduled run will try again.
