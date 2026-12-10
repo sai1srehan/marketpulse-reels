@@ -640,89 +640,96 @@
    "title": "కొలను ఒడ్డున తీపి పండు పంపకం",
    "moral": "పదార్థం చిన్నదైనా మనస్ఫూర్తిగా పంచుకోవడంలోనే అసలైన ఆనందం దాగి ఉంటుంది.",
    "ts": "2026-12-04T17:17:40.838408+00:00"
+  },
+  {
+   "id": "short-92704f0a",
+   "title": "కొండదారి చిన్న మాట",
+   "moral": "ఇచ్చిన మాటను నిలబెట్టినప్పుడు, నమ్మకం వెలుగులా ప్రకాశిస్తుంది.",
+   "ts": "2026-12-07T19:03:26.197278+00:00"
   }
  ],
  "kaggle_pending": {
-  "kernel": "saisrehan1/telugu-reel-video",
-  "pushed": "2026-12-07T13:49:00.122829+00:00",
+  "kernel": "saisrehan1/telugu-reel-20261209-0153",
+  "pushed": "2026-12-09T01:53:25.887808+00:00",
   "ideas": [
    {
-    "title": "మామిడి తోటలో తీపి పండు",
+    "title": "స్టేషన్ వానలో బుజ్జి బాతు నాట్యం",
     "narration": [
-     "బుజ్జి చిలుక మామిడి పండును ముద్దుగా అందుకుంది.",
-     "చిన్ని ఉడుత మామిడి పండు కోసం పరిగెత్తింది.",
-     "ఇద్దరూ కలిసి పండును పంచుకుని తిన్నారు.",
-     "కలిసి తినడంలో వచ్చే ఆనందమే వేరు కదా."
+     "రైల్వే స్టేషన్ వానలో చింటూ పావురంలా గంభీరంగా నడవాలని చూశాడు.",
+     "అలా నడుస్తూ అదుపు తప్పి కింద పడి బిక్కమొహం వేశాడు.",
+     "అది చూసి పింకూ నవ్వి, నీ నడకే అందం అని ప్రేమగా సైగ చేసింది.",
+     "తన ముద్దు ముద్దు నడకతో చింటూ చిందులేస్తూ ఆనందంగా నవ్వేశాడు."
     ],
-    "caption": "నాకు నీతో ప్రతి క్షణం ఇలాగే పంచుకోవాలని ఉంది!",
-    "moral": "కలిసి పంచుకోవడంలోనే అసలైన ఆనందం ఉంది.",
-    "question": "మీకు ఎవరితో పంచుకోవడం ఇష్టం?",
+    "caption": "ఎవరిలాగో మారే ప్రయత్నం కంటే మీలా మీరు ఉన్నప్పుడే మీరు అందరికంటే అందంగా ఉంటారు! మీ స్నేహితులతో పంచుకోండి.",
+    "moral": "మన సహజత్వాన్ని దాచుకోకుండా స్వేచ్ఛగా ఉండటంలోనే అసలైన అందం మరియు ఆనందం దాగున్నాయి.",
+    "question": "మీకూ మీ సొంత శైలిలోనే హాయిగా జీవించడం ఇష్టమేనా?",
     "characters": [
-     "A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers.",
-     "A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile."
+     "Chintu, a plump bright yellow duckling wearing a snug red knitted beanie, with enormous sparkling black eyes and cute orange webbed feet.",
+     "Pinku, a slender soft lavender pigeon wearing a little teal bow tie, with warm expressive amber eyes and neat plumage."
     ],
-    "opening_image": "Close medium shot of a bright green parrot wearing a tiny blue cap and a fluffy brown squirrel wearing a yellow woolen scarf, sitting side by side on a thick mango tree branch, fully visible, filling the frame against a warm sunny mango orchard background.",
+    "opening_image": "A close medium shot showing Chintu the bright yellow duckling in a red beanie and Pinku the lavender pigeon in a teal bow tie, sitting side by side on a vintage wooden railway bench under a warm glowing platform lantern, sheltered from falling rain, brightly illuminated and filling the frame with cute wide-eyed expressions.",
     "beats": [
-     "The green parrot happily flaps its wings and gently rolls a ripe golden mango toward the brown squirrel with an excited smile.",
-     "The brown squirrel claps its paws in joy, leans forward, and inspects the big juicy mango with sparkling eyes.",
-     "Both characters use their tiny paws to carefully push the mango halves toward each other, laughing cheerfully.",
-     "The parrot and squirrel happily munch on the sweet mango together, surrounded by floating golden sparkle effects."
+     "Chintu stands up on the bench, puffs out his tiny chest, and attempts a stiff dignified pigeon strut with a hilariously strained expression while Pinku watches with wide tilted eyes.",
+     "Chintu suddenly loses balance on his orange feet, stumbles forward and plops down on his tummy, his red beanie slipping comicaly over his eyes as he blushes sheepishly.",
+     "Pinku gently hops closer, uses a soft wing-tip to nudge Chintu's red beanie back up, and chirps with a warm encouraging smile, shaking his head gently.",
+     "Chintu's face lights up with pure joy as he waddles rapidly in a cute bouncy circle, and both friends bounce and laugh merrily together under the lantern's golden glow."
     ],
-    "tag": "#sharing",
+    "tag": "#BeYourself",
     "hashtags": [
      "#kidsstories",
      "#moralstory",
-     "#telugureels",
-     "#telugu"
+     "#teluguanimation",
+     "#heartwarming",
+     "#animatedreels"
     ],
-    "seed": 203713,
-    "looks": "A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers. AND A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile.",
+    "seed": 158559,
+    "looks": "Chintu, a plump bright yellow duckling wearing a snug red knitted beanie, with enormous sparkling black eyes and cute orange webbed feet. AND Pinku, a slender soft lavender pigeon wearing a little teal bow tie, with warm expressive amber eyes and neat plumage.",
     "motions": [
-     "The green parrot happily flaps its wings and gently rolls a ripe golden mango toward the brown squirrel with an excited smile. The characters look exactly the same: A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers. AND A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The brown squirrel claps its paws in joy, leans forward, and inspects the big juicy mango with sparkling eyes. The characters look exactly the same: A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers. AND A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Both characters use their tiny paws to carefully push the mango halves toward each other, laughing cheerfully. The characters look exactly the same: A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers. AND A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The parrot and squirrel happily munch on the sweet mango together, surrounded by floating golden sparkle effects. The characters look exactly the same: A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers. AND A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+     "Chintu stands up on the bench, puffs out his tiny chest, and attempts a stiff dignified pigeon strut with a hilariously strained expression while Pinku watches with wide tilted eyes. The characters look exactly the same: Chintu, a plump bright yellow duckling wearing a snug red knitted beanie, with enormous sparkling black eyes and cute orange webbed feet. AND Pinku, a slender soft lavender pigeon wearing a little teal bow tie, with warm expressive amber eyes and neat plumage.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Chintu suddenly loses balance on his orange feet, stumbles forward and plops down on his tummy, his red beanie slipping comicaly over his eyes as he blushes sheepishly. The characters look exactly the same: Chintu, a plump bright yellow duckling wearing a snug red knitted beanie, with enormous sparkling black eyes and cute orange webbed feet. AND Pinku, a slender soft lavender pigeon wearing a little teal bow tie, with warm expressive amber eyes and neat plumage.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Pinku gently hops closer, uses a soft wing-tip to nudge Chintu's red beanie back up, and chirps with a warm encouraging smile, shaking his head gently. The characters look exactly the same: Chintu, a plump bright yellow duckling wearing a snug red knitted beanie, with enormous sparkling black eyes and cute orange webbed feet. AND Pinku, a slender soft lavender pigeon wearing a little teal bow tie, with warm expressive amber eyes and neat plumage.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Chintu's face lights up with pure joy as he waddles rapidly in a cute bouncy circle, and both friends bounce and laugh merrily together under the lantern's golden glow. The characters look exactly the same: Chintu, a plump bright yellow duckling wearing a snug red knitted beanie, with enormous sparkling black eyes and cute orange webbed feet. AND Pinku, a slender soft lavender pigeon wearing a little teal bow tie, with warm expressive amber eyes and neat plumage.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
     ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Close medium shot of a bright green parrot wearing a tiny blue cap and a fluffy brown squirrel wearing a yellow woolen scarf, sitting side by side on a thick mango tree branch, fully visible, filling the frame against a warm sunny mango orchard background. The ONLY characters in the picture: A bright green parrot with a red beak, wearing a tiny blue cap, with big expressive eyes and soft plump feathers. AND A fluffy brown squirrel with a bushy tail, wearing a yellow woolen scarf, with big curious eyes and a cheerful smile.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A close medium shot showing Chintu the bright yellow duckling in a red beanie and Pinku the lavender pigeon in a teal bow tie, sitting side by side on a vintage wooden railway bench under a warm glowing platform lantern, sheltered from falling rain, brightly illuminated and filling the frame with cute wide-eyed expressions. The ONLY characters in the picture: Chintu, a plump bright yellow duckling wearing a snug red knitted beanie, with enormous sparkling black eyes and cute orange webbed feet. AND Pinku, a slender soft lavender pigeon wearing a little teal bow tie, with warm expressive amber eyes and neat plumage.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
    },
    {
-    "title": "పాఠశాల తోటలో నిజాయితీ మెరుపు",
+    "title": "సంక్రాంతి మేడపై బుజ్జి ఉడుత సాయం",
     "narration": [
-     "బుజ్జి కుందేలు తోటలో ఒక మెరిసే పెన్సిల్ చూసింది.",
-     "అది ఎవరిదో తెలియక కాస్త ఆలోచనలో పడింది.",
-     "వెంటనే ఉపాధ్యాయుడి దగ్గరికి వెళ్లి ఆ పెన్సిల్ ఇచ్చింది.",
-     "నిజాయితీగా పెన్సిల్ ఇచ్చిన కుందేలును అందరూ మెచ్చుకున్నారు."
+     "సంక్రాంతి వేళ తాత తాబేలు గాలిపటం ఎగరేస్తూ బాగా అలసిపోయాడు.",
+     "గాలిపటం కిందకి జారుతుండటం చూసి బుజ్జి ఉడుత పరుగున వచ్చింది.",
+     "ఉడుత వేగంగా రాట్నం తిప్పుతూ గాలిపటాన్ని ఆకాశంలోకి ఎగిరేలా చేసింది.",
+     "మురిసిపోయిన తాతయ్య ఉడుతకు తియ్యని నువ్వుల లడ్డుని బహుమతిగా ఇచ్చాడు."
     ],
-    "caption": "నిజాయితీ ఎప్పుడూ అందమైన గుర్తింపును ఇస్తుంది, ఈ మాట నిజమే కదా!",
-    "moral": "నిజాయితీ మనకు ఎప్పుడూ మంచి పేరును తెచ్చిపెడుతుంది.",
-    "question": "మీరు ఎప్పుడైనా ఎవరిదైనా పోయిన వస్తువును తిరిగిచ్చారా?",
+    "caption": "సంక్రాంతి పండుగ వేళ పెద్దల మొహంలో ఆనందం చూడటమే కదా అసలైన వేడుక!",
+    "moral": "పెద్దల అలసటను తీర్చే చిన్న చేతోడే పండుగ ఇచ్చే అత్యంత మధురమైన కానుక.",
+    "question": "మీ ఇంట్లో తాతయ్య లేదా నానమ్మలతో కలిసి గాలిపటాలు ఎప్పుడైనా ఎగరేశారా?",
     "characters": [
-     "A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf.",
-     "A clever little green frog with wide curious eyes, wearing a tiny yellow cap."
+     "A tiny, energetic turquoise-blue squirrel named Chitti with big sparkling brown eyes and a cozy miniature yellow beanie.",
+     "A wise, gentle sage-green elderly tortoise named Ramu with wrinkled warm eyes, round spectacles perched on his nose, and a soft red scarf."
     ],
-    "opening_image": "Close medium shot of a fluffy white rabbit with a red scarf and a green frog with a yellow cap, standing side by side in a vibrant sunny school garden, both looking directly at the camera with wide expressive eyes, brightly lit cinematic style.",
+    "opening_image": "Pixar-style warm 3D animated close medium shot on a terracotta sunlit village rooftop during Sankranti festival, showing an elderly sage-green tortoise wearing round glasses and a tiny turquoise squirrel with a yellow beanie standing side by side; colorful kites dot the golden afternoon sky behind them.",
     "beats": [
-     "The white rabbit finds a shiny coloured pencil on the garden path, gasps with wide surprised eyes, and gently picks it up.",
-     "The green frog walks over, looks at the pencil with curious eyes, and points towards the nearby classroom with a friendly gesture.",
-     "The rabbit nods with a determined smile, tightly holds the pencil, and hops happily towards the teacher's desk.",
-     "The teacher smiles warmly, pats the rabbit on the head, and the rabbit blushes happily while small golden sparkles float around them."
+     "Elderly tortoise Ramu struggles to rotate a wooden kite spool with his slow, trembling hands as his colorful kite dips downward, his eyes looking worried and tired.",
+     "Little squirrel Chitti bounds forward with concern, swiftly hops onto the wooden spool frame, and flashes an encouraging smile at Ramu.",
+     "Chitti quickly scurries in place like a treadmill spinning the kite spool rapidly, while Ramu watches with wide happy eyes as the kite shoots high into the golden sky.",
+     "Ramu laughs warmly with crinkling eyes, gently patting Chitti's head, and hands the delighted squirrel a golden sesame laddu sweet while both look up at the soaring kite."
     ],
-    "tag": "#honesty",
+    "tag": "#kindness",
     "hashtags": [
-     "#telugureels",
-     "#telugu",
-     "#teluguanimation",
-     "#moralstory"
+     "#kidsstories",
+     "#moralstory",
+     "#sankranthi",
+     "#teluguanimation"
     ],
-    "seed": 747553,
-    "looks": "A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf. AND A clever little green frog with wide curious eyes, wearing a tiny yellow cap.",
+    "seed": 724545,
+    "looks": "A tiny, energetic turquoise-blue squirrel named Chitti with big sparkling brown eyes and a cozy miniature yellow beanie. AND A wise, gentle sage-green elderly tortoise named Ramu with wrinkled warm eyes, round spectacles perched on his nose, and a soft red scarf.",
     "motions": [
-     "The white rabbit finds a shiny coloured pencil on the garden path, gasps with wide surprised eyes, and gently picks it up. The characters look exactly the same: A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf. AND A clever little green frog with wide curious eyes, wearing a tiny yellow cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The green frog walks over, looks at the pencil with curious eyes, and points towards the nearby classroom with a friendly gesture. The characters look exactly the same: A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf. AND A clever little green frog with wide curious eyes, wearing a tiny yellow cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The rabbit nods with a determined smile, tightly holds the pencil, and hops happily towards the teacher's desk. The characters look exactly the same: A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf. AND A clever little green frog with wide curious eyes, wearing a tiny yellow cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The teacher smiles warmly, pats the rabbit on the head, and the rabbit blushes happily while small golden sparkles float around them. The characters look exactly the same: A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf. AND A clever little green frog with wide curious eyes, wearing a tiny yellow cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+     "Elderly tortoise Ramu struggles to rotate a wooden kite spool with his slow, trembling hands as his colorful kite dips downward, his eyes looking worried and tired. The characters look exactly the same: A tiny, energetic turquoise-blue squirrel named Chitti with big sparkling brown eyes and a cozy miniature yellow beanie. AND A wise, gentle sage-green elderly tortoise named Ramu with wrinkled warm eyes, round spectacles perched on his nose, and a soft red scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Little squirrel Chitti bounds forward with concern, swiftly hops onto the wooden spool frame, and flashes an encouraging smile at Ramu. The characters look exactly the same: A tiny, energetic turquoise-blue squirrel named Chitti with big sparkling brown eyes and a cozy miniature yellow beanie. AND A wise, gentle sage-green elderly tortoise named Ramu with wrinkled warm eyes, round spectacles perched on his nose, and a soft red scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Chitti quickly scurries in place like a treadmill spinning the kite spool rapidly, while Ramu watches with wide happy eyes as the kite shoots high into the golden sky. The characters look exactly the same: A tiny, energetic turquoise-blue squirrel named Chitti with big sparkling brown eyes and a cozy miniature yellow beanie. AND A wise, gentle sage-green elderly tortoise named Ramu with wrinkled warm eyes, round spectacles perched on his nose, and a soft red scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Ramu laughs warmly with crinkling eyes, gently patting Chitti's head, and hands the delighted squirrel a golden sesame laddu sweet while both look up at the soaring kite. The characters look exactly the same: A tiny, energetic turquoise-blue squirrel named Chitti with big sparkling brown eyes and a cozy miniature yellow beanie. AND A wise, gentle sage-green elderly tortoise named Ramu with wrinkled warm eyes, round spectacles perched on his nose, and a soft red scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
     ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Close medium shot of a fluffy white rabbit with a red scarf and a green frog with a yellow cap, standing side by side in a vibrant sunny school garden, both looking directly at the camera with wide expressive eyes, brightly lit cinematic style. The ONLY characters in the picture: A fluffy white rabbit with big expressive brown eyes, wearing a tiny red scarf. AND A clever little green frog with wide curious eyes, wearing a tiny yellow cap.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Pixar-style warm 3D animated close medium shot on a terracotta sunlit village rooftop during Sankranti festival, showing an elderly sage-green tortoise wearing round glasses and a tiny turquoise squirrel with a yellow beanie standing side by side; colorful kites dot the golden afternoon sky behind them. The ONLY characters in the picture: A tiny, energetic turquoise-blue squirrel named Chitti with big sparkling brown eyes and a cozy miniature yellow beanie. AND A wise, gentle sage-green elderly tortoise named Ramu with wrinkled warm eyes, round spectacles perched on his nose, and a soft red scarf.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
    }
   ]
  }
