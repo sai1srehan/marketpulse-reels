@@ -10,10 +10,9 @@ on:
     #   16:30 Kaggle makes 2 more  -> video 3 posts ~18:30 | 21:30 video 4 (saved, Telugu prime time)
     # 2 Kaggle sessions a day stay inside the free 30 GPU hours a week.
     # minute 17, not 0: runs queued at the top of the hour are delayed most by GitHub
-    - cron: "17 1,7,11,16 * * *"
-    # backup trigger ~1.5 h after each slot: GitHub sometimes skips scheduled runs (it skipped two on Dec 7).
-    # It does nothing when the slot's reel was already posted (state "slots_done").
-    - cron: "47 2,8,12,17 * * *"
+    # GitHub delays scheduled runs by hours and skips many (most of Dec 9's runs never started), so the bot runs
+    # EVERY hour: each run catches up the latest slot not posted yet and exits in ~1 minute when it is already done.
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -21,9 +20,9 @@ on:
         type: boolean
         default: true
       format:
-        description: "auto = by time slot; animated = make 2 story reels on Kaggle (posts 1, saves 1); queued = post the saved story reel"
+        description: "auto = by time slot; flow = post the next video from the flow folder now; animated = your next flow video, or 2 Kaggle reels when the folder is empty; queued = post the saved reel"
         type: choice
-        options: [auto, animated, queued]
+        options: [auto, flow, animated, queued]
         default: auto
 
 permissions:
@@ -180,5 +179,5 @@ jobs:
           git config user.name "reel-bot"
           git config user.email "reel-bot@users.noreply.github.com"
           git add -A state
-          for d in inbox ideas; do if [ -d $d ]; then git add -A $d; fi; done
+          for d in inbox ideas flow; do if [ -d $d ]; then git add -A $d; fi; done
           git diff --cached --quiet || (git commit -m "Update bot state" && git pull --rebase -X theirs -q && git push -q)   # -X theirs: on a clash keep THIS run's state (e.g. last_run.log)

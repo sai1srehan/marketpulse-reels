@@ -123,6 +123,11 @@ def save_state(meta):
     st["used"].append({"id": meta["story_id"], "title": meta["title"], "moral": meta.get("moral", ""),
                        "ts": dt.datetime.now(dt.timezone.utc).isoformat()})
     st["used"] = st["used"][-400:]
+    if meta.get("flow_file"):   # your Google Flow video is on Instagram now: take it out of the flow/ folder
+        f = pathlib.Path(meta["flow_file"])
+        shutil.rmtree(f, ignore_errors=True) if f.is_dir() else f.unlink(missing_ok=True)
+        f.with_suffix(".txt").unlink(missing_ok=True)
+        print(f"Removed {f} from the flow folder (posted).")
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -2234,7 +2239,9 @@ def build_caption(idea, post=False):
                           " ".join(tag_list[:limit])])[:2200]
     # Instagram now ranks reels by the WORDS in the caption (search + recommendations) more than by hashtags,
     # so the first line and a keyword line name the reel in Telugu and English.
-    return "\n".join([f"📖 {idea['title']} | తెలుగు నీతి కథ", "", idea["caption"], "", f"నీతి: {idea['moral']}", "",
+    return "\n".join([f"📖 {idea['title']} | తెలుగు నీతి కథ", "",
+                      *([idea["caption"], ""] if idea.get("caption") else []),
+                      *([f"నీతి: {idea['moral']}", ""] if idea.get("moral") else []),
                       "చివరి వరకు చూడండి, ఈ కథ మీ పిల్లలకు & ఫ్రెండ్స్‌కి షేర్ చేయండి 💌",
                       (idea.get("question") or "మీకు నచ్చిందా? కామెంట్‌లో చెప్పండి") + " 👇",
                       "రోజూ కొత్త కథల కోసం ఫాలో అవ్వండి ❤️", "",
@@ -2942,14 +2949,14 @@ def collect_pending(state, minutes):
     if not pend:
         return False
     age_h = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(pend["pushed"])).total_seconds() / 3600
-    if age_h > float(os.getenv("KAGGLE_PENDING_MAX_HOURS", "30")):
+    if age_h > float(os.getenv("KAGGLE_PENDING_MAX_HOURS", "48")):
         print(f"Forgetting the Kaggle job started {age_h:.0f} h ago (it never finished).")
         kaggle_delete(pend["kernel"], "it never finished")
         state.pop("kaggle_pending")
         save_state_dict(state)
         return False
     # a job Kaggle still has not even started after this long is stuck: stop it, so a fresh job can start this run
-    stale = age_h * 60 >= float(os.getenv("KAGGLE_STALE_QUEUE_MIN", "75"))
+    stale = age_h * 60 >= float(os.getenv("KAGGLE_STALE_QUEUE_MIN", "1440"))
     print(f"Checking the Kaggle job started {age_h:.1f} h ago ({len(pend['ideas'])} reels: "
           + ", ".join(i["title"] for i in pend["ideas"]) + ")")
     d = OUT / "short"
@@ -3083,7 +3090,7 @@ def generate_pixar_short(state, ig_titles):
 def post_queued(state, ig_titles):
     """Posts the saved reel; when there is none (an earlier run failed, was skipped or was delayed by GitHub), makes a
     fresh animated reel on Kaggle instead, so the slot is never empty. QUEUED_FALLBACK_ANIMATED=0 turns that off."""
-    if post_saved_reel(state, ig_titles):
+    if post_saved_reel(state, ig_titles) or post_flow(state, ig_titles):
         return True
     if os.getenv("QUEUED_FALLBACK_ANIMATED", "1") == "0":
         return False
@@ -3125,6 +3132,148 @@ def post_saved_reel(state, ig_titles):
         set_output("queue_used", "true")
     return True
 
+
+# ------------------------------------------ your own Google Flow videos: upload them to flow/, one is posted per slot
+# Put finished videos in the repo's flow/ folder (GitHub > flow > Add file > Upload files). Every scheduled slot posts the
+# next one (sorted by name: 01-..., 02-...), so a folder of 8 videos = 2 days of reels. A story made of several Flow
+# clips goes in its own sub-folder (flow/03-rabbit/1.mp4, 2.mp4 ...): the clips are joined in order.
+# Optional caption file with the same name (01-rabbit.txt, or caption.txt inside a sub-folder):
+#   line 1 = title, next lines = story caption, a line starting "నీతి:" or "moral:" = the moral.
+# Without it, Gemini watches the video and writes the Telugu title/caption. Posted videos are removed from flow/.
+FLOW_DIR = pathlib.Path(os.getenv("FLOW_DIR", "flow"))
+VIDEO_EXT = {".mp4", ".mov", ".m4v", ".webm"}
+
+
+def _natural(p):
+    return [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", p.name)]
+
+
+def flow_items():
+    if os.getenv("FLOW_VIDEOS", "1") == "0" or not FLOW_DIR.is_dir():
+        return []
+    items = []
+    for p in sorted(FLOW_DIR.iterdir(), key=_natural):
+        if p.is_file() and p.suffix.lower() in VIDEO_EXT:
+            items.append((p, [p], p.with_suffix(".txt")))
+        elif p.is_dir():
+            parts = sorted((q for q in p.iterdir() if q.is_file() and q.suffix.lower() in VIDEO_EXT), key=_natural)
+            txt = next(iter(sorted(p.glob("*.txt"))), p / "caption.txt")
+            if parts:
+                items.append((p, parts, txt))
+    return items
+
+
+def flow_normalize(parts, out):
+    """Each clip -> 1080x1920 30 fps (a wide clip sits on a blurred copy of itself), silent clips get a silent track,
+    then all clips are joined into out (H.264/AAC, what Instagram wants)."""
+    tmp = []
+    for k, part in enumerate(parts):
+        t = OUT / f"flow_part{k}.mp4"
+        vf = (f"[0:v]split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=20:2[bg];"
+              f"[b]scale={W}:{H}:force_original_aspect_ratio=decrease[fg];"
+              "[bg][fg]overlay=(W-w)/2:(H-h)/2,fps=30,format=yuv420p,setsar=1[v]")
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(part)]
+        if has_audio(part):
+            amap = "0:a:0"
+        else:
+            cmd += ["-f", "lavfi", "-i", f"anullsrc=r={SR}:cl=stereo"]
+            amap = "1:a"
+        run(cmd + ["-filter_complex", vf, "-map", "[v]", "-map", amap, "-shortest", "-c:v", "libx264", "-preset",
+                   "veryfast", "-crf", "19", "-c:a", "aac", "-b:a", "192k", "-ar", str(SR), "-ac", "2", str(t)])
+        tmp.append(t)
+    lst = OUT / "flow_parts.txt"
+    lst.write_text("".join(f"file '{t.resolve().as_posix()}'\n" for t in tmp), encoding="utf-8")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy",
+         "-movflags", "+faststart", str(out)])
+    for t in tmp:
+        t.unlink(missing_ok=True)
+
+
+def flow_text(txt):
+    if not txt.exists():
+        return None
+    lines = [x.strip() for x in txt.read_text(encoding="utf-8", errors="ignore").splitlines() if x.strip()]
+    if not lines:
+        return None
+    moral = next((re.sub(r"^(నీతి|moral)\s*[:：-]\s*", "", x, flags=re.I) for x in lines[1:]
+                  if re.match(r"^(నీతి|moral)\s*[:：-]", x, re.I)), "")
+    body = [x for x in lines[1:] if not re.match(r"^(నీతి|moral)\s*[:：-]", x, re.I)]
+    return {"title": lines[0], "caption": "\n".join(body), "moral": moral}
+
+
+def flow_describe(video):
+    """Gemini watches a small copy of the video and writes the Telugu title, caption, moral and question."""
+    if not gemini_key():
+        return None
+    small = OUT / "flow_small.mp4"
+    try:
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-vf", "scale=360:-2,fps=10", "-c:v", "libx264",
+             "-crf", "32", "-c:a", "aac", "-b:a", "48k", "-ac", "1", str(small)])
+        data = base64.b64encode(small.read_bytes()).decode()
+    except Exception as e:
+        print(f"  could not prepare the video for Gemini: {e}")
+        return None
+    prompt = ("This is a short animated video for a Telugu kids moral-story Instagram page. Watch it (and listen to any "
+              "speech) and reply with JSON only: {\"title\": short catchy Telugu title (max 6 words), \"caption\": 2-3 "
+              "short Telugu sentences telling the story, \"moral\": one Telugu sentence (the lesson), \"question\": one "
+              "short Telugu question asking viewers to comment}. Simple, warm Telugu that children understand.")
+    for model in gemini_models()[:4]:
+        try:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                              headers={"x-goog-api-key": gemini_key(), "Content-Type": "application/json"},
+                              json={"contents": [{"role": "user", "parts": [
+                                  {"inline_data": {"mime_type": "video/mp4", "data": data}}, {"text": prompt}]}],
+                                  "generationConfig": {"responseMimeType": "application/json", "temperature": 0.8}},
+                              timeout=180)
+            r.raise_for_status()
+            parts = r.json()["candidates"][0]["content"]["parts"]
+            raw = json.loads("".join(p.get("text", "") for p in parts if not p.get("thought")))
+            raw = raw[0] if isinstance(raw, list) else raw
+            if TELUGU_RE.search(str(raw.get("title", ""))):
+                print(f"  Gemini ({model}) watched the video and wrote the caption")
+                return {k: str(raw.get(k) or "").strip() for k in ("title", "caption", "moral", "question")}
+        except Exception as e:
+            print(f"  Gemini {model} could not describe the video: {str(e)[:200]}")
+    return None
+
+
+def post_flow(state, ig_titles):
+    """Posts the next video from flow/. Returns True if out/reel.mp4 is ready."""
+    items = flow_items()
+    if not items:
+        if FLOW_DIR.is_dir():
+            print("The flow folder is empty: upload more Google Flow videos to keep your own videos posting.")
+        return False
+    for path, parts, txt in items[:3]:   # a broken file is skipped (and reported), the next one is used
+        print(f"Your Google Flow video: {path.name}" + (f" ({len(parts)} clips joined)" if len(parts) > 1 else ""))
+        try:
+            OUT.mkdir(exist_ok=True)
+            flow_normalize(parts, OUT / "reel.mp4")
+        except Exception as e:
+            print(f"  ::warning::could not read {path.name} ({str(e)[:200]}); skipping it. Re-upload it as .mp4.")
+            continue
+        idea = flow_text(txt) or flow_describe(OUT / "reel.mp4") or {}
+        if not idea.get("title"):
+            idea["title"] = re.sub(r"^\d+[\s._-]*", "", path.stem if path.is_file() else path.name) \
+                .replace("_", " ").replace("-", " ").strip() or "తెలుగు కథ"
+        idea.setdefault("caption", "")
+        idea.setdefault("moral", "")
+        post_idea(idea, "flow-", f"your Google Flow video '{path.name}'")
+        meta_p = OUT / "meta.json"
+        meta = json.loads(meta_p.read_text(encoding="utf-8"))
+        meta["flow_file"] = path.as_posix()
+        meta_p.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+        left = len(items) - 1
+        print(f"Flow videos left after this one: {left}")
+        if left <= 2:
+            print(f"  ::warning::Only {left} Google Flow video(s) left in the flow folder -- upload more soon.")
+        return True
+    return False
+
+
+def post_flow_or_animated(state, ig_titles):
+    """Animated slots: your Google Flow video first; the free Kaggle animation only when the flow folder is empty."""
+    return post_flow(state, ig_titles) or generate_pixar_short(state, ig_titles)
 
 # ------------------------------------------- trending "మీకు తెలుసా?" fact reels (no GPU: AI pictures + camera moves)
 # What Telugu people search right now (free Google Trends feeds for Telangana / Andhra Pradesh) becomes the hook; the
@@ -3561,6 +3710,14 @@ def generate_devotional_post(state, ig_titles):
 SLOT_PLAN_DEFAULT = "1:animated,7:queued,11:animated,16:queued"
 
 
+def hours_since_last_post(state):
+    try:
+        last = max(dt.datetime.fromisoformat(u["ts"]) for u in state["used"] if u.get("ts"))
+        return (dt.datetime.now(dt.timezone.utc) - last).total_seconds() / 3600
+    except Exception:
+        return 1e9
+
+
 def slot_task():
     """What this run makes: REEL_FORMAT, or the 3-hour slot's task from SLOT_PLAN (UTC hour: task)."""
     global CURRENT_SLOT
@@ -3572,7 +3729,7 @@ def slot_task():
         h, _, task = item.partition(":")
         if h.strip().isdigit() and task.strip().lower() in ("animated", "queued"):   # story reels only, never posts
             plan[int(h)] = task.strip().lower()
-    if fmt in ("animated", "queued", "trending", "post", "factpost"):
+    if fmt in ("animated", "queued", "flow", "trending", "post", "factpost"):
         # a manual 'animated' run takes the place of the nearest animated slot (up to 2.5 h ahead or 3.5 h back),
         # so that slot's scheduled run does not start a second Kaggle job and overwrite the saved reel
         gap = {h: (h - hour) % 24 for h in plan if plan[h] == fmt == "animated"}
@@ -3584,11 +3741,12 @@ def slot_task():
         return fmt
     # GitHub often starts scheduled runs 1-2 hours LATE: a run belongs to the latest planned hour that started up to
     # 3.5 hours ago (or is at most 30 minutes ahead)
+    # The workflow also runs every hour: any run catches up the latest slot that is not done yet (state "slots_done"),
+    # so a skipped or hours-late GitHub run never leaves a slot empty.
     late = lambda h: (hour - h + 0.5) % 24 - 0.5
-    ok = [h for h in plan if late(h) <= 3.5]
-    if not ok:
+    if not plan:
         return "none"
-    best = min(ok, key=late)
+    best = min(plan, key=late)
     # e.g. "2026-12-07@11": lets a backup run see that this slot was already posted
     CURRENT_SLOT = f"{(now - dt.timedelta(hours=late(best))).date().isoformat()}@{best}"
     return plan[best]
@@ -3869,14 +4027,14 @@ def generate():
         # every 3 hours: animated story reels (Kaggle GPU) at the peak slots, devotional image posts in the others
         task = slot_task()
         print(f"THIS RUN: {task}" + (f" (slot {CURRENT_SLOT})" if CURRENT_SLOT else ""))
-        auto = os.getenv("REEL_FORMAT", "auto").strip().lower() not in ("animated", "queued", "trending", "post", "factpost")
+        auto = os.getenv("REEL_FORMAT", "auto").strip().lower() not in ("animated", "queued", "flow", "trending", "post", "factpost")
         if auto and CURRENT_SLOT and CURRENT_SLOT in state.get("slots_done", []):
             # the workflow has a backup trigger per slot (GitHub sometimes skips scheduled runs)
             print("This slot's reel was already posted by the earlier run; nothing to do.")
             set_output("has_post", "false")
             return
         made = {"post": generate_devotional_post, "factpost": generate_fact_post, "queued": post_queued,
-                "trending": generate_trend_reel, "animated": generate_pixar_short}.get(task, lambda s, i: False)(state, ig)
+                "trending": generate_trend_reel, "animated": post_flow_or_animated, "flow": post_flow}.get(task, lambda s, i: False)(state, ig)
         if made:
             if CURRENT_SLOT and os.getenv("DRY_RUN") != "1":
                 state["slots_done"] = (state.get("slots_done", []) + [CURRENT_SLOT])[-30:]
@@ -3887,9 +4045,19 @@ def generate():
             print(f"Nothing from '{task}' this slot: posting a devotional image post instead.")
             if generate_devotional_post(state, ig):
                 return
-        print("Nothing made this run; the next scheduled run will try again.")
-        set_output("has_post", "false")
-        return
+        quiet_h = hours_since_last_post(state)
+        limit_h = float(os.getenv("FALLBACK_STORY_HOURS", "20"))
+        if not (task in ("animated", "queued") and limit_h > 0 and quiet_h >= limit_h):
+            print("Nothing made this run; the next scheduled run will try again.")
+            set_output("has_post", "false")
+            return
+        # the free Kaggle GPU has not delivered for a long time: keep the page alive with a narrated picture story
+        # (AI pictures with camera moves + Telugu voice, no GPU needed). FALLBACK_STORY_HOURS=0 turns this off.
+        print(f"::warning::No reel posted for {quiet_h:.0f} h (Kaggle GPU not delivering). Posting a narrated "
+              "picture-story reel instead (no GPU needed).")
+        if CURRENT_SLOT and os.getenv("DRY_RUN") != "1":
+            state["slots_done"] = (state.get("slots_done", []) + [CURRENT_SLOT])[-30:]
+            save_state_dict(state)
     story = None
     if os.getenv("PIXAR_STORIES") == "1":   # PIXAR_FORMAT=story: longer narrated story over Pixar stills
         used_titles = [u.get("title", "") for u in state["used"]] + [x["title"] for x in STORIES] + [t.replace("📖", "").strip() for t in ig]
