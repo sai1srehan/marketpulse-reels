@@ -1,4 +1,59 @@
-run at 2026-12-09T23:43:45.821526+00:00 event=schedule
+run at 2026-12-11T03:25:12.914929+00:00 event=schedule
 MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: free Pollinations
-THIS RUN: none
-Nothing made this run; the next scheduled run will try again.
+THIS RUN: animated (slot 2026-12-11@1)
+The flow folder is empty: upload more Google Flow videos to keep your own videos posting.
+Forgetting the Kaggle job started 50 h ago (it never finished).
+  Kaggle notebook telugu-reel-20261209-0153 deleted (it never finished)
+Story written by Gemini (gemini-3.8-flash)
+  image attempt 1 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
+  waiting 45s for the free image tier
+  image attempt 2 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
+  waiting 46s for the free image tier
+  reel 1 opening picture via pollinations (the GPU redraws it in the cute style)
+Short idea 1: అమ్మమ్మ వంటగదిలో చిట్టి విజయం | Chitti is a tiny, fluffy golden-brown baby squirrel with enormous sparkling black eyes and a bright red knitted woolen scarf around its neck. AND Neelu is a round, plump teal-blue garden sparrow with big expressive dewy eyes, wearing a cheerful sunny
+  Story: అమ్మమ్మ పెట్టిన తీపి లడ్డూ కోసం చిట్టి ఉడుత ఎగిరి కిందపడింది. / స్నేహితుడు నీలు ఓదార్చి, మరోసారి దూకమని చిట్టికి ఎంతో ధైర్యం చెప్పాడు. / చిట్టి నిరాశ వీడి కసితో నడుం బిగించి, గాల్లోకి బలంగా మరో గెంతు వేసింది. / లడ్డూని అందుకోగానే ఇద్దరు మిత్రుల ముఖాల్లో మురిపెంగా నవ్వులు విరిశాయి. / నీతి: ఒకసారి పడిపోయినా నిరాశ చెందకుండా మళ్ళీ ప్రయత్నించినప్పుడే నిజమైన గెలుపు లభిస్తుంది.
+Story written by Gemini (gemini-3.8-flash)
+  reel 2 opening picture via pollinations (the GPU redraws it in the cute style)
+Short idea 2: సంక్రాంతి వేళ చిట్టి గాలిపటం సంబరం | Bujji, a tiny rustic-brown diamond kite character with huge glassy black eyes, rosy cheeks, and a bright red knitted bowtie. AND Chinni, a chubby turquoise baby sparrow with soft downy feathers, large expressive brown eyes, and a snug orange beanie c
+  Story: రంగుల పతంగులను చూసి చిట్టి గాలిపటం బాధతో కన్నీరు పెట్టుకుంది. / పిచ్చుక చిన్నీ నవ్వి, గాలిపటానికి ప్రేమగా దారం కట్టి ధైర్యం చెప్పింది. / వీచిన పైరగాలితో చిట్టి గాలిపటం హాయిగా ఆకాశంలోకి తేలి మురిసిపోయింది. / తన సహజ అందంతోనే గాలిపటం ఆకాశంలో చందమామలా హాయిగా మెరిసింది. / నీతి: ఇతరుల తళుకులు చూసి తగ్గించుకోకుండా మన నిరాడంబరమైన నిజాయితీని నమ్ముకోవడమే మన అసలైన గెలుపు.
+  Kaggle push: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/saisrehan1/telugu-reel-20261211-0328
+  Kaggle GPU working... 0 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 1 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 3 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 4 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 6 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 7 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 9 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 10 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 12 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 13 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 15 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 16 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 18 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 19 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 21 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 22 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 24 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 25 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 27 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 28 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+  ::warning::Kaggle has kept the GPU job QUEUED for 30 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
+No reel got enough animated scenes (see the video lines above).
+::warning::No reel posted for 81 h (Kaggle GPU not delivering). Posting a narrated picture-story reel instead (no GPU needed).
+Story written by Gemini (gemini-3.8-flash)
+AI Pixar story: డాబా అంచున చిరు చినుకు | piku_sparrow: A chubby, fluffy fledgling sparrow with warm brown feathers, yellow beak, and huge expressive round eyes. | banti_snail: A tiny mint-green cartoon snail with an amber spiral shell, friendly smile, and glossy little eyestalks.
+Clip files found per story: {"snake_friend": 0, "lion_mouse": 0, "tortoise_rabbit": 0, "crow_fox": 0, "clever_rabbit": 0}
+Story: డాబా అంచున చిరు చినుకు (px-15eb1320)
+Music: synthesized playful instrumental
+  shot 1/5 keyframe via pollinations
+  waiting 39s for the free image tier
+  shot 2/5 keyframe via pollinations
+  waiting 39s for the free image tier
+  shot 3/5 keyframe via pollinations
+  waiting 40s for the free image tier
+  shot 4/5 keyframe via pollinations
+  waiting 40s for the free image tier
+  shot 5/5 keyframe via pollinations
+Pixar clips ready in out/pixar/px-15eb1320/ (5 of 5 shots)
+Cinematic clip mode: 5 clips
+Built out/reel.mp4 (6.5 MB, 47s)
