@@ -1,30 +1,66 @@
-run at 2026-12-11T20:50:36.884260+00:00 event=schedule
+run at 2026-12-12T11:03:30.561065+00:00 event=schedule
 MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: free Pollinations
-THIS RUN: queued (slot 2026-12-11@16)
-Queued reel is 98 h old; dropping it.
+THIS RUN: animated (slot 2026-12-12@11)
 The flow folder is empty: upload more Google Flow videos to keep your own videos posting.
-No saved reel to post, so this run makes a new animated reel instead (posts 1, saves 1).
-Checking the Kaggle job started 17.4 h ago (2 reels: అమ్మమ్మ వంటగదిలో చిట్టి విజయం, సంక్రాంతి వేళ చిట్టి గాలిపటం సంబరం)
-  Kaggle GPU working... 0 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 1 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 3 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 4 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 6 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 7 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 9 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 10 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 12 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 13 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 15 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 16 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 18 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 19 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 21 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 22 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 24 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 25 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 27 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 28 min (gu-reel-20261211-0328 has status "KernelWorkerStatus.QUEUED")
+Checking the Kaggle job started 31.6 h ago (2 reels: అమ్మమ్మ వంటగదిలో చిట్టి విజయం, సంక్రాంతి వేళ చిట్టి గాలిపటం సంబరం)
+  ::warning::Kaggle has kept the GPU job QUEUED for 0 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
+  The job is still QUEUED 31.6 h after it was started; stopping it and starting a fresh one.
+  Kaggle notebook telugu-reel-20261211-0328 deleted (stuck in Kaggle's queue)
+Story written by Gemini (gemini-3.8-flash)
+  reel 1 opening picture via pollinations (the GPU redraws it in the cute style)
+Short idea 1: బడి తోటలో చిట్టి మాట | Chinnu: A tiny, plump bright yellow chick with huge curious amber eyes and a neat little red bow tie. AND Bujji: A chubby, velvety mint-green caterpillar with large expressive dark eyes, rosy cheeks, and round blue spectacles.
+  Story: బడి తోటలో చిన్ను గట్టి రాతిపై విత్తనాన్ని నాటబోయి ఇబ్బంది పడ్డాడు. / బుజ్జి చెప్పే మంచి మాటను చిన్ను ఆగి శ్రద్ధగా విన్నాడు. / చెప్పినట్లే ఇద్దరూ కలిసి మెత్తని నేలలో ఆ విత్తనాన్ని జాగ్రత్తగా నాటారు. / వెంటనే నేల నుండి అందమైన పచ్చని మొలక ఆనందంగా పైకి నవ్వింది. / నీతి: స్నేహితుడి మంచి మాటను శ్రద్ధతో వింటే చేసే ప్రతి పనిలో విజయం చిగురిస్తుంది.
+Story written by Gemini (gemini-3.8-flash)
+  reel 2 opening picture via pollinations (the GPU redraws it in the cute style)
+Short idea 2: ఆటబొమ్మల కొట్టులో చిరు గెలుపు | Tinku: A 6-inch tall retro turquoise tin robot with big round glowing black cartoon eyes and a cozy red knitted scarf around its neck. AND Chintu: A 4-inch tall fluffy sunshine-yellow plush chick with wide curious dark eyes and an oversized sky-blue 
+  Story: దుకాణం మూశాక చిట్టి రోబో నక్షత్ర బొమ్మ కోసం గాల్లోకి దూకింది. / కిందపడి దిగులుగా కూర్చున్న రోబోకి బుజ్జి పిట్ట ఆప్యాయంగా ధైర్యం చెప్పింది. / స్నేహితుడి మాటతో రోబో నవ్వుతూ మళ్లీ ఎగిరి దూకేందుకు సిద్ధమైంది. / రెండో ప్రయత్నంలో రోబో గమ్యం చేరి నక్షత్రపు గంటను సంతోషంగా మోగించింది. / నీతి: మొదటి వైఫల్యానికి కుంగిపోకుండా మళ్ళీ ఉత్సాహంగా అడుగు వేయడమే అసలైన గెలుపు.
+  Kaggle push: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/saisrehan1/telugu-reel-20261212-1104
+  Kaggle GPU working... 0 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 1 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 3 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 4 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 6 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 7 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 9 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 10 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 12 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 13 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 15 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 16 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 18 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 19 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 21 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 22 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 24 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 25 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 27 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 28 min (gu-reel-20261212-1104 has status "KernelWorkerStatus.QUEUED")
   ::warning::Kaggle has kept the GPU job QUEUED for 30 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
-The earlier Kaggle job has not finished, so no new job is started this run.
-Nothing made this run; the next scheduled run will try again.
+No reel got enough animated scenes (see the video lines above).
+::warning::No reel posted for 32 h (Kaggle GPU not delivering). Posting a narrated picture-story reel instead (no GPU needed).
+Gemini gemini-3.8-flash busy (503), retrying
+Story written by Gemini (gemini-3.8-flash)
+AI Pixar story: సముద్రపు తీరంలో మెరిసిన నిజాయితీ | chintu_crab: A tiny adorable orange hermit crab wearing a small polished teal spiral shell on his back, with huge sparkling black eyes. | munnu_squirrel: A fluffy golden-brown palm squirrel with cute striped fur, tiny paws, and large expressive hazel eyes.
+Clip files found per story: {"snake_friend": 0, "lion_mouse": 0, "tortoise_rabbit": 0, "crow_fox": 0, "clever_rabbit": 0}
+Story: సముద్రపు తీరంలో మెరిసిన నిజాయితీ (px-b5b15f53)
+Music: synthesized playful instrumental
+  image attempt 1 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
+  waiting 44s for the free image tier
+  shot 1/5 keyframe via pollinations
+  waiting 40s for the free image tier
+  image attempt 1 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
+  waiting 45s for the free image tier
+  image attempt 2 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
+  waiting 45s for the free image tier
+  shot 2/5 keyframe via pollinations
+  waiting 39s for the free image tier
+  shot 3/5 keyframe via pollinations
+  waiting 40s for the free image tier
+  shot 4/5 keyframe via pollinations
+  waiting 40s for the free image tier
+  image attempt 1 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
+  waiting 45s for the free image tier
+  shot 5/5 keyframe via pollinations
+Pixar clips ready in out/pixar/px-b5b15f53/ (5 of 5 shots)
+Cinematic clip mode: 5 clips
+Built out/reel.mp4 (7.0 MB, 49s)

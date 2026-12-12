@@ -652,91 +652,100 @@
    "title": "డాబా అంచున చిరు చినుకు",
    "moral": "కంగారు పడకుండా నిశ్శబ్దంగా వేచి చూస్తేనే అత్యంత మధురమైన ఫలితం దక్కుతుంది.",
    "ts": "2026-12-11T04:05:31.719313+00:00"
+  },
+  {
+   "id": "px-b5b15f53",
+   "title": "సముద్రపు తీరంలో మెరిసిన నిజాయితీ",
+   "moral": "దొరికిన వస్తువును నిజాయితీగా తిరిగి ఇవ్వడమే మనసుకు నిజమైన సంతోషాన్ని, గౌరవాన్ని ఇస్తుంది.",
+   "ts": "2026-12-12T11:45:55.387451+00:00"
   }
  ],
+ "slots_done": [
+  "2026-12-11@1",
+  "2026-12-12@11"
+ ],
  "kaggle_pending": {
-  "kernel": "saisrehan1/telugu-reel-20261211-0328",
-  "pushed": "2026-12-11T03:28:53.049529+00:00",
+  "kernel": "saisrehan1/telugu-reel-20261212-1104",
+  "pushed": "2026-12-12T11:05:02.073774+00:00",
   "ideas": [
    {
-    "title": "అమ్మమ్మ వంటగదిలో చిట్టి విజయం",
+    "title": "బడి తోటలో చిట్టి మాట",
     "narration": [
-     "అమ్మమ్మ పెట్టిన తీపి లడ్డూ కోసం చిట్టి ఉడుత ఎగిరి కిందపడింది.",
-     "స్నేహితుడు నీలు ఓదార్చి, మరోసారి దూకమని చిట్టికి ఎంతో ధైర్యం చెప్పాడు.",
-     "చిట్టి నిరాశ వీడి కసితో నడుం బిగించి, గాల్లోకి బలంగా మరో గెంతు వేసింది.",
-     "లడ్డూని అందుకోగానే ఇద్దరు మిత్రుల ముఖాల్లో మురిపెంగా నవ్వులు విరిశాయి."
+     "బడి తోటలో చిన్ను గట్టి రాతిపై విత్తనాన్ని నాటబోయి ఇబ్బంది పడ్డాడు.",
+     "బుజ్జి చెప్పే మంచి మాటను చిన్ను ఆగి శ్రద్ధగా విన్నాడు.",
+     "చెప్పినట్లే ఇద్దరూ కలిసి మెత్తని నేలలో ఆ విత్తనాన్ని జాగ్రత్తగా నాటారు.",
+     "వెంటనే నేల నుండి అందమైన పచ్చని మొలక ఆనందంగా పైకి నవ్వింది."
     ],
-    "caption": "ఓటమి ఎదురైనప్పుడు ఆగిపోకండి, మీ మిత్రుడి చేయి పట్టుకుని మరోసారి ప్రయత్నించి గెలవండి! ✨🐿️",
-    "moral": "ఒకసారి పడిపోయినా నిరాశ చెందకుండా మళ్ళీ ప్రయత్నించినప్పుడే నిజమైన గెలుపు లభిస్తుంది.",
-    "question": "మీరు ఎప్పుడైనా ఓడిపోయి కూడా మళ్ళీ ప్రయత్నించి గెలిచారా?",
+    "caption": "మంచి సలహాను శ్రద్ధగా వింటే కష్టమైన పని కూడా అందంగా నెరవేరుతుంది. మీ మంచి మిత్రుడికి షేర్ చేయండి!",
+    "moral": "స్నేహితుడి మంచి మాటను శ్రద్ధతో వింటే చేసే ప్రతి పనిలో విజయం చిగురిస్తుంది.",
+    "question": "మీ స్నేహితుడు ఇచ్చిన బెస్ట్ సలహా ఏంటో కామెంట్ చేయండి?",
     "characters": [
-     "Chitti is a tiny, fluffy golden-brown baby squirrel with enormous sparkling black eyes and a bright red knitted woolen scarf around its neck.",
-     "Neelu is a round, plump teal-blue garden sparrow with big expressive dewy eyes, wearing a cheerful sunny-yellow miniature knitted beanie."
+     "Chinnu: A tiny, plump bright yellow chick with huge curious amber eyes and a neat little red bow tie.",
+     "Bujji: A chubby, velvety mint-green caterpillar with large expressive dark eyes, rosy cheeks, and round blue spectacles."
     ],
-    "opening_image": "Close medium shot inside a sunlit rustic South Indian grandmother's kitchen veranda, showing Chitti the golden-brown baby squirrel and Neelu the teal-blue chubby sparrow large and side by side on a warm terracotta-tiled floor, looking up eagerly at a low brass stool glowing in warm morning light.",
+    "opening_image": "Pixar-style close medium shot inside a sunlit school garden; Chinnu, a fluffy bright yellow baby chick wearing a red bow tie, and Bujji, a cute mint-green caterpillar wearing round blue spectacles, stand side by side next to a large glossy sunflower seed, brightly illuminated with warm golden hour lighting.",
     "beats": [
-     "Chitti crouches and leaps energetically toward the brass stool, but misses the edge, tumbling backward onto a soft pile of kitchen towels, sitting up rubbing his nose with teary disappointed eyes.",
-     "Neelu hops over quickly, gently pats Chitti's drooping shoulder with his soft blue wing, and chirps animatedly while hopping up and down to demonstrate an encouraging high jump.",
-     "Wiping a tiny tear, Chitti nods firmly, wiggles his fluffy tail with fierce cute determination, and takes a powerful running leap upward as Neelu flaps alongside cheering him on.",
-     "Chitti lands safely right on top of the brass stool beside the sweet golden laddu, beaming with triumphant joy and high-fiving Neelu's wing as golden kitchen sunbeams sparkle around them."
+     "Chinnu frantically tries to jam the seed into a cracked pebble, stubbing his tiny beak and frowning in frustration, while Bujji gently taps Chinnu's wing and points towards soft dark soil.",
+     "Chinnu pauses, calms down, and leans in close with wide attentive eyes as Bujji happily whispers instructions and gestures with his tiny front legs.",
+     "Following the advice, Chinnu picks up the seed and gently places it into the fertile soil, and both friends joyfully pat the earth smooth together.",
+     "A tiny glowing green sprout suddenly pops out of the soil with golden dust sparkles, and Chinnu and Bujji cheerily embrace each other in celebration."
+    ],
+    "tag": "#listening",
+    "hashtags": [
+     "#kidsstories",
+     "#moralstory",
+     "#telugustories",
+     "#animation"
+    ],
+    "seed": 193263,
+    "looks": "Chinnu: A tiny, plump bright yellow chick with huge curious amber eyes and a neat little red bow tie. AND Bujji: A chubby, velvety mint-green caterpillar with large expressive dark eyes, rosy cheeks, and round blue spectacles.",
+    "motions": [
+     "Chinnu frantically tries to jam the seed into a cracked pebble, stubbing his tiny beak and frowning in frustration, while Bujji gently taps Chinnu's wing and points towards soft dark soil. The characters look exactly the same: Chinnu: A tiny, plump bright yellow chick with huge curious amber eyes and a neat little red bow tie. AND Bujji: A chubby, velvety mint-green caterpillar with large expressive dark eyes, rosy cheeks, and round blue spectacles.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Chinnu pauses, calms down, and leans in close with wide attentive eyes as Bujji happily whispers instructions and gestures with his tiny front legs. The characters look exactly the same: Chinnu: A tiny, plump bright yellow chick with huge curious amber eyes and a neat little red bow tie. AND Bujji: A chubby, velvety mint-green caterpillar with large expressive dark eyes, rosy cheeks, and round blue spectacles.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Following the advice, Chinnu picks up the seed and gently places it into the fertile soil, and both friends joyfully pat the earth smooth together. The characters look exactly the same: Chinnu: A tiny, plump bright yellow chick with huge curious amber eyes and a neat little red bow tie. AND Bujji: A chubby, velvety mint-green caterpillar with large expressive dark eyes, rosy cheeks, and round blue spectacles.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "A tiny glowing green sprout suddenly pops out of the soil with golden dust sparkles, and Chinnu and Bujji cheerily embrace each other in celebration. The characters look exactly the same: Chinnu: A tiny, plump bright yellow chick with huge curious amber eyes and a neat little red bow tie. AND Bujji: A chubby, velvety mint-green caterpillar with large expressive dark eyes, rosy cheeks, and round blue spectacles.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+    ],
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Pixar-style close medium shot inside a sunlit school garden; Chinnu, a fluffy bright yellow baby chick wearing a red bow tie, and Bujji, a cute mint-green caterpillar wearing round blue spectacles, stand side by side next to a large glossy sunflower seed, brightly illuminated with warm golden hour lighting. The ONLY characters in the picture: Chinnu: A tiny, plump bright yellow chick with huge curious amber eyes and a neat little red bow tie. AND Bujji: A chubby, velvety mint-green caterpillar with large expressive dark eyes, rosy cheeks, and round blue spectacles.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+   },
+   {
+    "title": "ఆటబొమ్మల కొట్టులో చిరు గెలుపు",
+    "narration": [
+     "దుకాణం మూశాక చిట్టి రోబో నక్షత్ర బొమ్మ కోసం గాల్లోకి దూకింది.",
+     "కిందపడి దిగులుగా కూర్చున్న రోబోకి బుజ్జి పిట్ట ఆప్యాయంగా ధైర్యం చెప్పింది.",
+     "స్నేహితుడి మాటతో రోబో నవ్వుతూ మళ్లీ ఎగిరి దూకేందుకు సిద్ధమైంది.",
+     "రెండో ప్రయత్నంలో రోబో గమ్యం చేరి నక్షత్రపు గంటను సంతోషంగా మోగించింది."
+    ],
+    "caption": "ఒక్కసారి ఓడిపోయినా ఆగిపోవద్దు, మన వెనుక నమ్మకమైన స్నేహితుడు ఉంటే గెలుపు ఖాయం!",
+    "moral": "మొదటి వైఫల్యానికి కుంగిపోకుండా మళ్ళీ ఉత్సాహంగా అడుగు వేయడమే అసలైన గెలుపు.",
+    "question": "మీరు ఎప్పుడైనా ఓడిపోయి మళ్లీ ప్రయత్నించి గెలిచారా? కామెంట్ చేయండి!",
+    "characters": [
+     "Tinku: A 6-inch tall retro turquoise tin robot with big round glowing black cartoon eyes and a cozy red knitted scarf around its neck.",
+     "Chintu: A 4-inch tall fluffy sunshine-yellow plush chick with wide curious dark eyes and an oversized sky-blue bow-tie."
+    ],
+    "opening_image": "Pixar-style 3D close medium shot in a cozy toy shop at night under soft fairy lights; Tinku, a turquoise tin robot with a red scarf, and Chintu, a fluffy yellow chick with a blue bow-tie, stand side by side on a polished wooden shelf, looking eagerly across a small gap toward a hanging brass star.",
+    "beats": [
+     "Tinku crouches down with wobbly determination and leaps forward across the gap, but slips mid-air and tumbles down landing safely on a fluffy velvet toy cushion with a puff of dust.",
+     "Sitting sadly on the cushion with head bowed, Tinku sighs, while Chintu quickly hops down, pats Tinku's arm lovingly, and gently winds up Tinku's back key until it clicks cheerfully.",
+     "Re-energized with glowing bright eyes, Tinku stands up, takes three confident little running steps along a toy block bridge, and springs high into the air with sparks fluttering around.",
+     "Tinku lands perfectly on both feet on the higher shelf beside the brass bell, and Chintu flutters up to high-five Tinku as they ring the shining bell together, laughing joyfully."
     ],
     "tag": "#perseverance",
     "hashtags": [
-     "#telugureels",
-     "#moralstories",
-     "#animatedshort",
-     "#nevergiveup"
-    ],
-    "seed": 115118,
-    "looks": "Chitti is a tiny, fluffy golden-brown baby squirrel with enormous sparkling black eyes and a bright red knitted woolen scarf around its neck. AND Neelu is a round, plump teal-blue garden sparrow with big expressive dewy eyes, wearing a cheerful sunny-yellow miniature knitted beanie.",
-    "motions": [
-     "Chitti crouches and leaps energetically toward the brass stool, but misses the edge, tumbling backward onto a soft pile of kitchen towels, sitting up rubbing his nose with teary disappointed eyes. The characters look exactly the same: Chitti is a tiny, fluffy golden-brown baby squirrel with enormous sparkling black eyes and a bright red knitted woolen scarf around its neck. AND Neelu is a round, plump teal-blue garden sparrow with big expressive dewy eyes, wearing a cheerful sunny-yellow miniature knitted beanie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Neelu hops over quickly, gently pats Chitti's drooping shoulder with his soft blue wing, and chirps animatedly while hopping up and down to demonstrate an encouraging high jump. The characters look exactly the same: Chitti is a tiny, fluffy golden-brown baby squirrel with enormous sparkling black eyes and a bright red knitted woolen scarf around its neck. AND Neelu is a round, plump teal-blue garden sparrow with big expressive dewy eyes, wearing a cheerful sunny-yellow miniature knitted beanie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Wiping a tiny tear, Chitti nods firmly, wiggles his fluffy tail with fierce cute determination, and takes a powerful running leap upward as Neelu flaps alongside cheering him on. The characters look exactly the same: Chitti is a tiny, fluffy golden-brown baby squirrel with enormous sparkling black eyes and a bright red knitted woolen scarf around its neck. AND Neelu is a round, plump teal-blue garden sparrow with big expressive dewy eyes, wearing a cheerful sunny-yellow miniature knitted beanie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Chitti lands safely right on top of the brass stool beside the sweet golden laddu, beaming with triumphant joy and high-fiving Neelu's wing as golden kitchen sunbeams sparkle around them. The characters look exactly the same: Chitti is a tiny, fluffy golden-brown baby squirrel with enormous sparkling black eyes and a bright red knitted woolen scarf around its neck. AND Neelu is a round, plump teal-blue garden sparrow with big expressive dewy eyes, wearing a cheerful sunny-yellow miniature knitted beanie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
-    ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Close medium shot inside a sunlit rustic South Indian grandmother's kitchen veranda, showing Chitti the golden-brown baby squirrel and Neelu the teal-blue chubby sparrow large and side by side on a warm terracotta-tiled floor, looking up eagerly at a low brass stool glowing in warm morning light. The ONLY characters in the picture: Chitti is a tiny, fluffy golden-brown baby squirrel with enormous sparkling black eyes and a bright red knitted woolen scarf around its neck. AND Neelu is a round, plump teal-blue garden sparrow with big expressive dewy eyes, wearing a cheerful sunny-yellow miniature knitted beanie.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
-   },
-   {
-    "title": "సంక్రాంతి వేళ చిట్టి గాలిపటం సంబరం",
-    "narration": [
-     "రంగుల పతంగులను చూసి చిట్టి గాలిపటం బాధతో కన్నీరు పెట్టుకుంది.",
-     "పిచ్చుక చిన్నీ నవ్వి, గాలిపటానికి ప్రేమగా దారం కట్టి ధైర్యం చెప్పింది.",
-     "వీచిన పైరగాలితో చిట్టి గాలిపటం హాయిగా ఆకాశంలోకి తేలి మురిసిపోయింది.",
-     "తన సహజ అందంతోనే గాలిపటం ఆకాశంలో చందమామలా హాయిగా మెరిసింది."
-    ],
-    "caption": "పక్కవారి ఆడంబరాలతో పోల్చుకోకుండా నీ సహజత్వాన్ని ప్రేమించు; నువ్వూ ఆకాశమంత ఎత్తుకు ఎదుగుతావు!",
-    "moral": "ఇతరుల తళుకులు చూసి తగ్గించుకోకుండా మన నిరాడంబరమైన నిజాయితీని నమ్ముకోవడమే మన అసలైన గెలుపు.",
-    "question": "మీరూ ఎప్పుడైనా ఇతరుల మెరుపులు చూసి ఇలా చిన్నబోయారా? కామెంట్ చేయండి!",
-    "characters": [
-     "Bujji, a tiny rustic-brown diamond kite character with huge glassy black eyes, rosy cheeks, and a bright red knitted bowtie.",
-     "Chinni, a chubby turquoise baby sparrow with soft downy feathers, large expressive brown eyes, and a snug orange beanie cap."
-    ],
-    "opening_image": "Close medium shot of Bujji the rustic-brown kite character and Chinni the fluffy turquoise baby sparrow, sitting side by side on a sun-drenched rooftop terrace, both large and filling the frame under a warm Sankranti festival sky filled with distant kites.",
-    "beats": [
-     "Bujji looks down at his plain brown paper texture and sniffs with watery eyes, while Chinni steps closer and tenderly rests a turquoise wing on Bujji's shoulder, smiling warmly.",
-     "Chinni picks up a bright yellow spool of thread, securely ties it to Bujji's center, and flaps her wings encouragingly, pointing towards the incoming gentle breeze.",
-     "A warm golden swirl of wind sweeps across the rooftop, catching Bujji and lifting him floating into the golden sky as his eyes widen with breathless wonder.",
-     "Bujji twirls joyfully high above the rooftop with effortless grace, while below on the terrace Chinni jumps up and down clapping her wings in pure celebration."
-    ],
-    "tag": "#selfworth",
-    "hashtags": [
      "#kidsstories",
-     "#moralstory"
+     "#teluguanimation",
+     "#tryagain",
+     "#motivationalstory"
     ],
-    "seed": 846580,
-    "looks": "Bujji, a tiny rustic-brown diamond kite character with huge glassy black eyes, rosy cheeks, and a bright red knitted bowtie. AND Chinni, a chubby turquoise baby sparrow with soft downy feathers, large expressive brown eyes, and a snug orange beanie cap.",
+    "seed": 854145,
+    "looks": "Tinku: A 6-inch tall retro turquoise tin robot with big round glowing black cartoon eyes and a cozy red knitted scarf around its neck. AND Chintu: A 4-inch tall fluffy sunshine-yellow plush chick with wide curious dark eyes and an oversized sky-blue bow-tie.",
     "motions": [
-     "Bujji looks down at his plain brown paper texture and sniffs with watery eyes, while Chinni steps closer and tenderly rests a turquoise wing on Bujji's shoulder, smiling warmly. The characters look exactly the same: Bujji, a tiny rustic-brown diamond kite character with huge glassy black eyes, rosy cheeks, and a bright red knitted bowtie. AND Chinni, a chubby turquoise baby sparrow with soft downy feathers, large expressive brown eyes, and a snug orange beanie cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Chinni picks up a bright yellow spool of thread, securely ties it to Bujji's center, and flaps her wings encouragingly, pointing towards the incoming gentle breeze. The characters look exactly the same: Bujji, a tiny rustic-brown diamond kite character with huge glassy black eyes, rosy cheeks, and a bright red knitted bowtie. AND Chinni, a chubby turquoise baby sparrow with soft downy feathers, large expressive brown eyes, and a snug orange beanie cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "A warm golden swirl of wind sweeps across the rooftop, catching Bujji and lifting him floating into the golden sky as his eyes widen with breathless wonder. The characters look exactly the same: Bujji, a tiny rustic-brown diamond kite character with huge glassy black eyes, rosy cheeks, and a bright red knitted bowtie. AND Chinni, a chubby turquoise baby sparrow with soft downy feathers, large expressive brown eyes, and a snug orange beanie cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Bujji twirls joyfully high above the rooftop with effortless grace, while below on the terrace Chinni jumps up and down clapping her wings in pure celebration. The characters look exactly the same: Bujji, a tiny rustic-brown diamond kite character with huge glassy black eyes, rosy cheeks, and a bright red knitted bowtie. AND Chinni, a chubby turquoise baby sparrow with soft downy feathers, large expressive brown eyes, and a snug orange beanie cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+     "Tinku crouches down with wobbly determination and leaps forward across the gap, but slips mid-air and tumbles down landing safely on a fluffy velvet toy cushion with a puff of dust. The characters look exactly the same: Tinku: A 6-inch tall retro turquoise tin robot with big round glowing black cartoon eyes and a cozy red knitted scarf around its neck. AND Chintu: A 4-inch tall fluffy sunshine-yellow plush chick with wide curious dark eyes and an oversized sky-blue bow-tie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Sitting sadly on the cushion with head bowed, Tinku sighs, while Chintu quickly hops down, pats Tinku's arm lovingly, and gently winds up Tinku's back key until it clicks cheerfully. The characters look exactly the same: Tinku: A 6-inch tall retro turquoise tin robot with big round glowing black cartoon eyes and a cozy red knitted scarf around its neck. AND Chintu: A 4-inch tall fluffy sunshine-yellow plush chick with wide curious dark eyes and an oversized sky-blue bow-tie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Re-energized with glowing bright eyes, Tinku stands up, takes three confident little running steps along a toy block bridge, and springs high into the air with sparks fluttering around. The characters look exactly the same: Tinku: A 6-inch tall retro turquoise tin robot with big round glowing black cartoon eyes and a cozy red knitted scarf around its neck. AND Chintu: A 4-inch tall fluffy sunshine-yellow plush chick with wide curious dark eyes and an oversized sky-blue bow-tie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Tinku lands perfectly on both feet on the higher shelf beside the brass bell, and Chintu flutters up to high-five Tinku as they ring the shining bell together, laughing joyfully. The characters look exactly the same: Tinku: A 6-inch tall retro turquoise tin robot with big round glowing black cartoon eyes and a cozy red knitted scarf around its neck. AND Chintu: A 4-inch tall fluffy sunshine-yellow plush chick with wide curious dark eyes and an oversized sky-blue bow-tie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
     ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Close medium shot of Bujji the rustic-brown kite character and Chinni the fluffy turquoise baby sparrow, sitting side by side on a sun-drenched rooftop terrace, both large and filling the frame under a warm Sankranti festival sky filled with distant kites. The ONLY characters in the picture: Bujji, a tiny rustic-brown diamond kite character with huge glassy black eyes, rosy cheeks, and a bright red knitted bowtie. AND Chinni, a chubby turquoise baby sparrow with soft downy feathers, large expressive brown eyes, and a snug orange beanie cap.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Pixar-style 3D close medium shot in a cozy toy shop at night under soft fairy lights; Tinku, a turquoise tin robot with a red scarf, and Chintu, a fluffy yellow chick with a blue bow-tie, stand side by side on a polished wooden shelf, looking eagerly across a small gap toward a hanging brass star. The ONLY characters in the picture: Tinku: A 6-inch tall retro turquoise tin robot with big round glowing black cartoon eyes and a cozy red knitted scarf around its neck. AND Chintu: A 4-inch tall fluffy sunshine-yellow plush chick with wide curious dark eyes and an oversized sky-blue bow-tie.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
    }
   ]
- },
- "slots_done": [
-  "2026-12-11@1"
- ]
+ }
 }
