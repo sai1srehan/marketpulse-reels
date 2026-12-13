@@ -658,93 +658,101 @@
    "title": "సముద్రపు తీరంలో మెరిసిన నిజాయితీ",
    "moral": "దొరికిన వస్తువును నిజాయితీగా తిరిగి ఇవ్వడమే మనసుకు నిజమైన సంతోషాన్ని, గౌరవాన్ని ఇస్తుంది.",
    "ts": "2026-12-12T11:45:55.387451+00:00"
+  },
+  {
+   "id": "px-96caa6f9",
+   "title": "దీపాల వీధిలో చిరు విందు",
+   "moral": "తోటివారికి ప్రేమగా ఇచ్చే చిన్న పంపకమే కొండంత సంతోషాన్ని తెస్తుంది.",
+   "ts": "2026-12-13T18:26:29.090668+00:00"
   }
  ],
  "slots_done": [
   "2026-12-11@1",
-  "2026-12-12@11"
+  "2026-12-12@11",
+  "2026-12-13@16"
  ],
  "kaggle_pending": {
-  "kernel": "saisrehan1/telugu-reel-20261212-1104",
-  "pushed": "2026-12-12T11:05:02.073774+00:00",
+  "kernel": "saisrehan1/telugu-reel-20261213-1738",
+  "pushed": "2026-12-13T17:38:28.543786+00:00",
   "ideas": [
    {
-    "title": "బడి తోటలో చిట్టి మాట",
+    "title": "వరి చేలో చిరు కానుక | తెలుగు నీతి కథ",
     "narration": [
-     "బడి తోటలో చిన్ను గట్టి రాతిపై విత్తనాన్ని నాటబోయి ఇబ్బంది పడ్డాడు.",
-     "బుజ్జి చెప్పే మంచి మాటను చిన్ను ఆగి శ్రద్ధగా విన్నాడు.",
-     "చెప్పినట్లే ఇద్దరూ కలిసి మెత్తని నేలలో ఆ విత్తనాన్ని జాగ్రత్తగా నాటారు.",
-     "వెంటనే నేల నుండి అందమైన పచ్చని మొలక ఆనందంగా పైకి నవ్వింది."
+     "కోతకొచ్చిన చేనులో చింటూకి ముద్దొచ్చే బంగారు వరికంకి దొరికింది.",
+     "ఆకలితో ఉన్న బంటీని చూసి చింటూ ఆ కంకిని సగంచేసి అందించాడు.",
+     "ఇద్దరూ కలిసి ఆ గింజలను ఎంతో ఇష్టంగా పంచుకుని తిన్నారు.",
+     "ఆకాశంలో చుక్కలు మెరుస్తుంటే ఇద్దరూ ప్రేమగా కౌగిలించుకుని మురిసిపోయారు."
     ],
-    "caption": "మంచి సలహాను శ్రద్ధగా వింటే కష్టమైన పని కూడా అందంగా నెరవేరుతుంది. మీ మంచి మిత్రుడికి షేర్ చేయండి!",
-    "moral": "స్నేహితుడి మంచి మాటను శ్రద్ధతో వింటే చేసే ప్రతి పనిలో విజయం చిగురిస్తుంది.",
-    "question": "మీ స్నేహితుడు ఇచ్చిన బెస్ట్ సలహా ఏంటో కామెంట్ చేయండి?",
+    "caption": "స్నేహితుడి ఆకలి తీరినప్పుడు మనసు పొందే తృప్తి నిజంగా వెలకట్టలేనిది కదా! మీ స్నేహితుడికి పంపండి.",
+    "moral": "తోటివారి ఆకలిని గుర్తించి ప్రేమతో పంచుకోవడమే మనసుకు పరిపూర్ణ తృప్తిని ఇస్తుంది.",
+    "question": "మీ చిన్నప్పుడు స్నేహితులతో లంచ్ బాక్స్ పంచుకున్న మధుర జ్ఞాపకం గుర్తొచ్చిందా?",
     "characters": [
-     "Chinnu: A tiny, plump bright yellow chick with huge curious amber eyes and a neat little red bow tie.",
-     "Bujji: A chubby, velvety mint-green caterpillar with large expressive dark eyes, rosy cheeks, and round blue spectacles."
+     "Chintu is a plump, chubby golden-brown field mouse with huge black expressive eyes, velvety round ears, and a tiny red bandana tied neatly around his neck.",
+     "Banti is a tiny, round baby sparrow with fluffy sky-blue feathers, big glossy amber eyes, and a cute yellow acorn-top beanie cap."
     ],
-    "opening_image": "Pixar-style close medium shot inside a sunlit school garden; Chinnu, a fluffy bright yellow baby chick wearing a red bow tie, and Bujji, a cute mint-green caterpillar wearing round blue spectacles, stand side by side next to a large glossy sunflower seed, brightly illuminated with warm golden hour lighting.",
+    "opening_image": "Cinematic 3D Pixar style close medium shot. In a warm harvested paddy field under golden hour light, Chintu the plump brown field mouse wearing a red bandana sits beside Banti the fluffy blue baby sparrow with a yellow cap. Chintu happily clutches a heavy, shimmering golden ear of ripe paddy rice, while Banti gazes at it with big longing, hungry eyes. Both characters are large, well-lit, and positioned clearly side by side against a backdrop of golden rice straw.",
     "beats": [
-     "Chinnu frantically tries to jam the seed into a cracked pebble, stubbing his tiny beak and frowning in frustration, while Bujji gently taps Chinnu's wing and points towards soft dark soil.",
-     "Chinnu pauses, calms down, and leans in close with wide attentive eyes as Bujji happily whispers instructions and gestures with his tiny front legs.",
-     "Following the advice, Chinnu picks up the seed and gently places it into the fertile soil, and both friends joyfully pat the earth smooth together.",
-     "A tiny glowing green sprout suddenly pops out of the soil with golden dust sparkles, and Chinnu and Bujji cheerily embrace each other in celebration."
+     "Chintu beams proudly, raising the golden rice stalk high, while Banti slumps his wings softly, his tummy making a tiny rumble and his head drooping in polite sadness.",
+     "Noticing Banti's droopy eyes, Chintu's expression softens warmly; he snaps the golden paddy stalk gently in half and extends the larger portion forward to Banti with a wide, generous smile.",
+     "Banti flaps his tiny wings in sheer surprise and joyful delight, eagerly pecking and nibbling the golden rice grains alongside Chintu as tiny golden chaff sparkles swirl around them.",
+     "Their bellies full and cheeks rounded, Banti leans in and gives Chintu a snug, warm wing-hug while shooting stars and meteors softly streak across the twilight sky above them."
     ],
-    "tag": "#listening",
+    "tag": "#sharing",
     "hashtags": [
      "#kidsstories",
      "#moralstory",
-     "#telugustories",
+     "#telugureels",
+     "#friendship",
      "#animation"
     ],
-    "seed": 193263,
-    "looks": "Chinnu: A tiny, plump bright yellow chick with huge curious amber eyes and a neat little red bow tie. AND Bujji: A chubby, velvety mint-green caterpillar with large expressive dark eyes, rosy cheeks, and round blue spectacles.",
+    "seed": 391825,
+    "looks": "Chintu is a plump, chubby golden-brown field mouse with huge black expressive eyes, velvety round ears, and a tiny red bandana tied neatly around his neck. AND Banti is a tiny, round baby sparrow with fluffy sky-blue feathers, big glossy amber eyes, and a cute yellow acorn-top beanie cap.",
     "motions": [
-     "Chinnu frantically tries to jam the seed into a cracked pebble, stubbing his tiny beak and frowning in frustration, while Bujji gently taps Chinnu's wing and points towards soft dark soil. The characters look exactly the same: Chinnu: A tiny, plump bright yellow chick with huge curious amber eyes and a neat little red bow tie. AND Bujji: A chubby, velvety mint-green caterpillar with large expressive dark eyes, rosy cheeks, and round blue spectacles.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Chinnu pauses, calms down, and leans in close with wide attentive eyes as Bujji happily whispers instructions and gestures with his tiny front legs. The characters look exactly the same: Chinnu: A tiny, plump bright yellow chick with huge curious amber eyes and a neat little red bow tie. AND Bujji: A chubby, velvety mint-green caterpillar with large expressive dark eyes, rosy cheeks, and round blue spectacles.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Following the advice, Chinnu picks up the seed and gently places it into the fertile soil, and both friends joyfully pat the earth smooth together. The characters look exactly the same: Chinnu: A tiny, plump bright yellow chick with huge curious amber eyes and a neat little red bow tie. AND Bujji: A chubby, velvety mint-green caterpillar with large expressive dark eyes, rosy cheeks, and round blue spectacles.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "A tiny glowing green sprout suddenly pops out of the soil with golden dust sparkles, and Chinnu and Bujji cheerily embrace each other in celebration. The characters look exactly the same: Chinnu: A tiny, plump bright yellow chick with huge curious amber eyes and a neat little red bow tie. AND Bujji: A chubby, velvety mint-green caterpillar with large expressive dark eyes, rosy cheeks, and round blue spectacles.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+     "Chintu beams proudly, raising the golden rice stalk high, while Banti slumps his wings softly, his tummy making a tiny rumble and his head drooping in polite sadness. The characters look exactly the same: Chintu is a plump, chubby golden-brown field mouse with huge black expressive eyes, velvety round ears, and a tiny red bandana tied neatly around his neck. AND Banti is a tiny, round baby sparrow with fluffy sky-blue feathers, big glossy amber eyes, and a cute yellow acorn-top beanie cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Noticing Banti's droopy eyes, Chintu's expression softens warmly; he snaps the golden paddy stalk gently in half and extends the larger portion forward to Banti with a wide, generous smile. The characters look exactly the same: Chintu is a plump, chubby golden-brown field mouse with huge black expressive eyes, velvety round ears, and a tiny red bandana tied neatly around his neck. AND Banti is a tiny, round baby sparrow with fluffy sky-blue feathers, big glossy amber eyes, and a cute yellow acorn-top beanie cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Banti flaps his tiny wings in sheer surprise and joyful delight, eagerly pecking and nibbling the golden rice grains alongside Chintu as tiny golden chaff sparkles swirl around them. The characters look exactly the same: Chintu is a plump, chubby golden-brown field mouse with huge black expressive eyes, velvety round ears, and a tiny red bandana tied neatly around his neck. AND Banti is a tiny, round baby sparrow with fluffy sky-blue feathers, big glossy amber eyes, and a cute yellow acorn-top beanie cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Their bellies full and cheeks rounded, Banti leans in and gives Chintu a snug, warm wing-hug while shooting stars and meteors softly streak across the twilight sky above them. The characters look exactly the same: Chintu is a plump, chubby golden-brown field mouse with huge black expressive eyes, velvety round ears, and a tiny red bandana tied neatly around his neck. AND Banti is a tiny, round baby sparrow with fluffy sky-blue feathers, big glossy amber eyes, and a cute yellow acorn-top beanie cap.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
     ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Pixar-style close medium shot inside a sunlit school garden; Chinnu, a fluffy bright yellow baby chick wearing a red bow tie, and Bujji, a cute mint-green caterpillar wearing round blue spectacles, stand side by side next to a large glossy sunflower seed, brightly illuminated with warm golden hour lighting. The ONLY characters in the picture: Chinnu: A tiny, plump bright yellow chick with huge curious amber eyes and a neat little red bow tie. AND Bujji: A chubby, velvety mint-green caterpillar with large expressive dark eyes, rosy cheeks, and round blue spectacles.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Cinematic 3D Pixar style close medium shot. In a warm harvested paddy field under golden hour light, Chintu the plump brown field mouse wearing a red bandana sits beside Banti the fluffy blue baby sparrow with a yellow cap. Chintu happily clutches a heavy, shimmering golden ear of ripe paddy rice, while Banti gazes at it with big longing, hungry eyes. Both characters are large, well-lit, and positioned clearly side by side against a backdrop of golden rice straw. The ONLY characters in the picture: Chintu is a plump, chubby golden-brown field mouse with huge black expressive eyes, velvety round ears, and a tiny red bandana tied neatly around his neck. AND Banti is a tiny, round baby sparrow with fluffy sky-blue feathers, big glossy amber eyes, and a cute yellow acorn-top beanie cap.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
    },
    {
-    "title": "ఆటబొమ్మల కొట్టులో చిరు గెలుపు",
+    "title": "మేడపై మురిసిన వాన సాయం | తెలుగు నీతి కథ",
     "narration": [
-     "దుకాణం మూశాక చిట్టి రోబో నక్షత్ర బొమ్మ కోసం గాల్లోకి దూకింది.",
-     "కిందపడి దిగులుగా కూర్చున్న రోబోకి బుజ్జి పిట్ట ఆప్యాయంగా ధైర్యం చెప్పింది.",
-     "స్నేహితుడి మాటతో రోబో నవ్వుతూ మళ్లీ ఎగిరి దూకేందుకు సిద్ధమైంది.",
-     "రెండో ప్రయత్నంలో రోబో గమ్యం చేరి నక్షత్రపు గంటను సంతోషంగా మోగించింది."
+     "డాబాపై వర్షం మొదలవగానే ముసలి పావురం తాత జారిపడబోయాడు.",
+     "అది చూసిన బుజ్జి ఉడుత వెంటనే పచ్చని ఆకు గొడుగు తెచ్చింది.",
+     "తాత తడవకుండా జాగ్రత్తగా ఆకు పట్టి పొడి నీడలోకి నడిపించింది.",
+     "వర్షం వెలిసేవరకు ఇద్దరూ హాయిగా నవ్వుతూ కబుర్లు చెప్పుకున్నారు."
     ],
-    "caption": "ఒక్కసారి ఓడిపోయినా ఆగిపోవద్దు, మన వెనుక నమ్మకమైన స్నేహితుడు ఉంటే గెలుపు ఖాయం!",
-    "moral": "మొదటి వైఫల్యానికి కుంగిపోకుండా మళ్ళీ ఉత్సాహంగా అడుగు వేయడమే అసలైన గెలుపు.",
-    "question": "మీరు ఎప్పుడైనా ఓడిపోయి మళ్లీ ప్రయత్నించి గెలిచారా? కామెంట్ చేయండి!",
+    "caption": "మన చుట్టూ ఉన్న పెద్దవారిని కంటికి రెప్పలా చూసుకోవడం ఎంతో పుణ్యం! మీ తాతయ్యను ప్రేమగా గుర్తుచేసుకోండి.",
+    "moral": "పెద్దవారికి మనం అందించే ప్రేమపూర్వక ఆసరా వారి మోములో కొండంత ధైర్యాన్ని నింపుతుంది.",
+    "question": "మీ ఇంట్లో తాతయ్య లేదా నానమ్మతో మీకు బాగా నచ్చిన జ్ఞాపకం ఏమిటి?",
     "characters": [
-     "Tinku: A 6-inch tall retro turquoise tin robot with big round glowing black cartoon eyes and a cozy red knitted scarf around its neck.",
-     "Chintu: A 4-inch tall fluffy sunshine-yellow plush chick with wide curious dark eyes and an oversized sky-blue bow-tie."
+     "A cute, energetic little orange chipmunk with large sparkling black eyes and a bright sky-blue neckerchief around his neck.",
+     "A plump, gentle elderly grey pigeon with kind wrinkled eyes, wearing tiny wire-rim round spectacles and a warm red wool beanie."
     ],
-    "opening_image": "Pixar-style 3D close medium shot in a cozy toy shop at night under soft fairy lights; Tinku, a turquoise tin robot with a red scarf, and Chintu, a fluffy yellow chick with a blue bow-tie, stand side by side on a polished wooden shelf, looking eagerly across a small gap toward a hanging brass star.",
+    "opening_image": "A vibrant Pixar-style 3D close medium shot on a traditional Indian monsoon terrace roof with red terracotta tiles glistening with fresh raindrops, featuring a cute bright orange chipmunk wearing a blue neckerchief standing right next to a gentle elderly grey pigeon wearing round wire spectacles and a red beanie, both characters large and filling most of the frame, lit by warm lantern light against misty rain.",
     "beats": [
-     "Tinku crouches down with wobbly determination and leaps forward across the gap, but slips mid-air and tumbles down landing safely on a fluffy velvet toy cushion with a puff of dust.",
-     "Sitting sadly on the cushion with head bowed, Tinku sighs, while Chintu quickly hops down, pats Tinku's arm lovingly, and gently winds up Tinku's back key until it clicks cheerfully.",
-     "Re-energized with glowing bright eyes, Tinku stands up, takes three confident little running steps along a toy block bridge, and springs high into the air with sparks fluttering around.",
-     "Tinku lands perfectly on both feet on the higher shelf beside the brass bell, and Chintu flutters up to high-five Tinku as they ring the shining bell together, laughing joyfully."
+     "Raindrops suddenly splash onto the wet tiles as the elderly pigeon wobbles unsteadily, clutching his wing to balance, while the little orange chipmunk gasps with wide eyes.",
+     "The chipmunk quickly grabs a broad, sturdy green leaf lying nearby and leaps forward, holding it up like an umbrella directly over the elderly pigeon's head.",
+     "The elderly pigeon adjusts his fogged glasses with a warm, relieved smile, while the chipmunk gently supports the pigeon's wing, guiding him toward the dry sheltered alcove.",
+     "Now safe beneath the warm dry roof overhang, the elderly pigeon tenderly pats the chipmunk's head, and both beam with joyful smiles, watching the rainfall together."
     ],
-    "tag": "#perseverance",
+    "tag": "#respectelders",
     "hashtags": [
      "#kidsstories",
-     "#teluguanimation",
-     "#tryagain",
-     "#motivationalstory"
+     "#moralstory",
+     "#telugureels",
+     "#kindnessmatters"
     ],
-    "seed": 854145,
-    "looks": "Tinku: A 6-inch tall retro turquoise tin robot with big round glowing black cartoon eyes and a cozy red knitted scarf around its neck. AND Chintu: A 4-inch tall fluffy sunshine-yellow plush chick with wide curious dark eyes and an oversized sky-blue bow-tie.",
+    "seed": 313129,
+    "looks": "A cute, energetic little orange chipmunk with large sparkling black eyes and a bright sky-blue neckerchief around his neck. AND A plump, gentle elderly grey pigeon with kind wrinkled eyes, wearing tiny wire-rim round spectacles and a warm red wool beanie.",
     "motions": [
-     "Tinku crouches down with wobbly determination and leaps forward across the gap, but slips mid-air and tumbles down landing safely on a fluffy velvet toy cushion with a puff of dust. The characters look exactly the same: Tinku: A 6-inch tall retro turquoise tin robot with big round glowing black cartoon eyes and a cozy red knitted scarf around its neck. AND Chintu: A 4-inch tall fluffy sunshine-yellow plush chick with wide curious dark eyes and an oversized sky-blue bow-tie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Sitting sadly on the cushion with head bowed, Tinku sighs, while Chintu quickly hops down, pats Tinku's arm lovingly, and gently winds up Tinku's back key until it clicks cheerfully. The characters look exactly the same: Tinku: A 6-inch tall retro turquoise tin robot with big round glowing black cartoon eyes and a cozy red knitted scarf around its neck. AND Chintu: A 4-inch tall fluffy sunshine-yellow plush chick with wide curious dark eyes and an oversized sky-blue bow-tie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Re-energized with glowing bright eyes, Tinku stands up, takes three confident little running steps along a toy block bridge, and springs high into the air with sparks fluttering around. The characters look exactly the same: Tinku: A 6-inch tall retro turquoise tin robot with big round glowing black cartoon eyes and a cozy red knitted scarf around its neck. AND Chintu: A 4-inch tall fluffy sunshine-yellow plush chick with wide curious dark eyes and an oversized sky-blue bow-tie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Tinku lands perfectly on both feet on the higher shelf beside the brass bell, and Chintu flutters up to high-five Tinku as they ring the shining bell together, laughing joyfully. The characters look exactly the same: Tinku: A 6-inch tall retro turquoise tin robot with big round glowing black cartoon eyes and a cozy red knitted scarf around its neck. AND Chintu: A 4-inch tall fluffy sunshine-yellow plush chick with wide curious dark eyes and an oversized sky-blue bow-tie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+     "Raindrops suddenly splash onto the wet tiles as the elderly pigeon wobbles unsteadily, clutching his wing to balance, while the little orange chipmunk gasps with wide eyes. The characters look exactly the same: A cute, energetic little orange chipmunk with large sparkling black eyes and a bright sky-blue neckerchief around his neck. AND A plump, gentle elderly grey pigeon with kind wrinkled eyes, wearing tiny wire-rim round spectacles and a warm red wool beanie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The chipmunk quickly grabs a broad, sturdy green leaf lying nearby and leaps forward, holding it up like an umbrella directly over the elderly pigeon's head. The characters look exactly the same: A cute, energetic little orange chipmunk with large sparkling black eyes and a bright sky-blue neckerchief around his neck. AND A plump, gentle elderly grey pigeon with kind wrinkled eyes, wearing tiny wire-rim round spectacles and a warm red wool beanie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The elderly pigeon adjusts his fogged glasses with a warm, relieved smile, while the chipmunk gently supports the pigeon's wing, guiding him toward the dry sheltered alcove. The characters look exactly the same: A cute, energetic little orange chipmunk with large sparkling black eyes and a bright sky-blue neckerchief around his neck. AND A plump, gentle elderly grey pigeon with kind wrinkled eyes, wearing tiny wire-rim round spectacles and a warm red wool beanie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Now safe beneath the warm dry roof overhang, the elderly pigeon tenderly pats the chipmunk's head, and both beam with joyful smiles, watching the rainfall together. The characters look exactly the same: A cute, energetic little orange chipmunk with large sparkling black eyes and a bright sky-blue neckerchief around his neck. AND A plump, gentle elderly grey pigeon with kind wrinkled eyes, wearing tiny wire-rim round spectacles and a warm red wool beanie.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
     ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Pixar-style 3D close medium shot in a cozy toy shop at night under soft fairy lights; Tinku, a turquoise tin robot with a red scarf, and Chintu, a fluffy yellow chick with a blue bow-tie, stand side by side on a polished wooden shelf, looking eagerly across a small gap toward a hanging brass star. The ONLY characters in the picture: Tinku: A 6-inch tall retro turquoise tin robot with big round glowing black cartoon eyes and a cozy red knitted scarf around its neck. AND Chintu: A 4-inch tall fluffy sunshine-yellow plush chick with wide curious dark eyes and an oversized sky-blue bow-tie.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A vibrant Pixar-style 3D close medium shot on a traditional Indian monsoon terrace roof with red terracotta tiles glistening with fresh raindrops, featuring a cute bright orange chipmunk wearing a blue neckerchief standing right next to a gentle elderly grey pigeon wearing round wire spectacles and a red beanie, both characters large and filling most of the frame, lit by warm lantern light against misty rain. The ONLY characters in the picture: A cute, energetic little orange chipmunk with large sparkling black eyes and a bright sky-blue neckerchief around his neck. AND A plump, gentle elderly grey pigeon with kind wrinkled eyes, wearing tiny wire-rim round spectacles and a warm red wool beanie.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
    }
   ]
  }
