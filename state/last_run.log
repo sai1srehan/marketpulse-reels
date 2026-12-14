@@ -1,23 +1,10 @@
-run at 2026-12-13T17:36:50.141027+00:00 event=schedule
+run at 2026-12-14T07:51:47.595037+00:00 event=schedule
 MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: free Pollinations
-THIS RUN: queued (slot 2026-12-13@16)
+THIS RUN: queued (slot 2026-12-14@7)
 No queued reel waiting (the last Kaggle run made only one, or it was already posted).
 The flow folder is empty: upload more Google Flow videos to keep your own videos posting.
 No saved reel to post, so this run makes a new animated reel instead (posts 1, saves 1).
-Checking the Kaggle job started 30.5 h ago (2 reels: బడి తోటలో చిట్టి మాట, ఆటబొమ్మల కొట్టులో చిరు గెలుపు)
-  ::warning::Kaggle has kept the GPU job QUEUED for 0 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
-  The job is still QUEUED 30.5 h after it was started; stopping it and starting a fresh one.
-  Kaggle notebook telugu-reel-20261212-1104 deleted (stuck in Kaggle's queue)
-Story written by Gemini (gemini-3.8-flash)
-  reel 1 opening picture via pollinations (the GPU redraws it in the cute style)
-Short idea 1: వరి చేలో చిరు కానుక | తెలుగు నీతి కథ | Chintu is a plump, chubby golden-brown field mouse with huge black expressive eyes, velvety round ears, and a tiny red bandana tied neatly around his neck. AND Banti is a tiny, round baby sparrow with fluffy sky-blue feathers, big glossy amber eyes, 
-  Story: కోతకొచ్చిన చేనులో చింటూకి ముద్దొచ్చే బంగారు వరికంకి దొరికింది. / ఆకలితో ఉన్న బంటీని చూసి చింటూ ఆ కంకిని సగంచేసి అందించాడు. / ఇద్దరూ కలిసి ఆ గింజలను ఎంతో ఇష్టంగా పంచుకుని తిన్నారు. / ఆకాశంలో చుక్కలు మెరుస్తుంటే ఇద్దరూ ప్రేమగా కౌగిలించుకుని మురిసిపోయారు. / నీతి: తోటివారి ఆకలిని గుర్తించి ప్రేమతో పంచుకోవడమే మనసుకు పరిపూర్ణ తృప్తిని ఇస్తుంది.
-Story written by Gemini (gemini-3.8-flash)
-  waiting 3s for the free image tier
-  reel 2 opening picture via pollinations (the GPU redraws it in the cute style)
-Short idea 2: మేడపై మురిసిన వాన సాయం | తెలుగు నీతి కథ | A cute, energetic little orange chipmunk with large sparkling black eyes and a bright sky-blue neckerchief around his neck. AND A plump, gentle elderly grey pigeon with kind wrinkled eyes, wearing tiny wire-rim round spectacles and a warm red wool be
-  Story: డాబాపై వర్షం మొదలవగానే ముసలి పావురం తాత జారిపడబోయాడు. / అది చూసిన బుజ్జి ఉడుత వెంటనే పచ్చని ఆకు గొడుగు తెచ్చింది. / తాత తడవకుండా జాగ్రత్తగా ఆకు పట్టి పొడి నీడలోకి నడిపించింది. / వర్షం వెలిసేవరకు ఇద్దరూ హాయిగా నవ్వుతూ కబుర్లు చెప్పుకున్నారు. / నీతి: పెద్దవారికి మనం అందించే ప్రేమపూర్వక ఆసరా వారి మోములో కొండంత ధైర్యాన్ని నింపుతుంది.
-  Kaggle push: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/saisrehan1/telugu-reel-20261213-1738
+Checking the Kaggle job started 14.2 h ago (2 reels: వరి చేలో చిరు కానుక | తెలుగు నీతి కథ, మేడపై మురిసిన వాన సాయం | తెలుగు నీతి కథ)
   Kaggle GPU working... 0 min (gu-reel-20261213-1738 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 1 min (gu-reel-20261213-1738 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 3 min (gu-reel-20261213-1738 has status "KernelWorkerStatus.QUEUED")
@@ -39,44 +26,5 @@ Short idea 2: మేడపై మురిసిన వాన సాయం | త
   Kaggle GPU working... 27 min (gu-reel-20261213-1738 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 28 min (gu-reel-20261213-1738 has status "KernelWorkerStatus.QUEUED")
   ::warning::Kaggle has kept the GPU job QUEUED for 30 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
-No reel got enough animated scenes (see the video lines above).
-::warning::No reel posted for 30 h (Kaggle GPU not delivering). Posting a narrated picture-story reel instead (no GPU needed).
-Gemini gemini-3.8-flash busy (503), retrying
-Gemini gemini-3.8-flash busy (503), retrying
-Story written by Gemini (gemini-3.8-flash)
-AI Pixar story: దీపాల వీధిలో చిరు విందు | pintu_bird: A tiny cute chubby sparrow with soft brown feathers, sparkling black eyes, wearing a tiny red woollen muffler. | bannu_squirrel: An adorable chubby Indian palm squirrel with three white stripes, bushy tail, wearing a tiny leaf satchel.
-Clip files found per story: {"snake_friend": 0, "lion_mouse": 0, "tortoise_rabbit": 0, "crow_fox": 0, "clever_rabbit": 0}
-Story: దీపాల వీధిలో చిరు విందు (px-96caa6f9)
-Music: synthesized playful instrumental
-  image attempt 1 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
-  waiting 45s for the free image tier
-  image attempt 2 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
-  waiting 45s for the free image tier
-  image attempt 3 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
-  waiting 46s for the free image tier
-  shot 1/6 keyframe via pollinations
-  waiting 40s for the free image tier
-  image attempt 1 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
-  waiting 45s for the free image tier
-  shot 2/6 keyframe via pollinations
-  waiting 38s for the free image tier
-  shot 3/6 keyframe via pollinations
-  waiting 39s for the free image tier
-  shot 4/6 keyframe via pollinations
-  waiting 38s for the free image tier
-  image attempt 1 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
-  waiting 45s for the free image tier
-  image attempt 2 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
-  waiting 46s for the free image tier
-  shot 5/6 keyframe via pollinations
-  waiting 39s for the free image tier
-  image attempt 1 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
-  waiting 45s for the free image tier
-  image attempt 2 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
-  waiting 45s for the free image tier
-  image attempt 3 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
-  waiting 45s for the free image tier
-  shot 6/6 keyframe via pollinations
-Pixar clips ready in out/pixar/px-96caa6f9/ (6 of 6 shots)
-Cinematic clip mode: 6 clips
-Built out/reel.mp4 (7.6 MB, 52s)
+The earlier Kaggle job has not finished, so no new job is started this run.
+Nothing made this run; the next scheduled run will try again.
