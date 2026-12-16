@@ -670,93 +670,19 @@
    "title": "వానలో మెరిసిన నీలి గోలీ",
    "moral": "మనం ఒకరికొకరు తోడుగా నిలిస్తే ఏ కష్టమైన పనైనా సులభంగా మారుతుంది.",
    "ts": "2026-12-15T05:47:40.764575+00:00"
+  },
+  {
+   "id": "short-fdc4346f",
+   "title": "గాలిపటాల పండుగలో నిజాయితీ తీపి",
+   "moral": "నిజాయితీగా ఉన్నప్పుడు మనసుకు లభించే ప్రశాంతత, సంతోషం అమూల్యమైనవి.",
+   "ts": "2026-12-16T14:24:48.028176+00:00"
   }
  ],
  "slots_done": [
   "2026-12-11@1",
   "2026-12-12@11",
   "2026-12-13@16",
-  "2026-12-15@1"
- ],
- "kaggle_pending": {
-  "kernel": "saisrehan1/telugu-reel-20261215-0508",
-  "pushed": "2026-12-15T05:08:09.577787+00:00",
-  "ideas": [
-   {
-    "title": "వర్షపు స్టేషన్‌లో నిజాయితీ మెరుపు",
-    "narration": [
-     "వర్షం పడుతున్న స్టేషన్‌లో చిట్టికి బుజ్జికి ఒక తళతళ మెరిసే నాణెం దొరికింది.",
-     "ఆ నాణెం కోసం ఒక పెద్ద పక్షి బాధగా వెతకడం చిట్టి గమనించింది.",
-     "బుజ్జి వెంటనే పరుగెత్తి ఆ నాణెం పక్షి చేతికి నిజాయితీగా ఇచ్చేశాడు.",
-     "పక్షి ప్రేమగా హత్తుకోవడంతో, చిట్టి బుజ్జిలు సంతోషంతో ఎగిరి గంతేశారు."
-    ],
-    "caption": "నిజాయితీతో బ్రతకడంలో ఉన్న ఆనందం ఎంతో గొప్పది! ఈ చిన్న కథను మీ స్నేహితులతో పంచుకోండి.",
-    "moral": "మన నిజాయితీ ఇచ్చే ఆత్మసంతృప్తి జీవితంలో అన్నింటికంటే గొప్ప సంతోషాన్ని ఇస్తుంది.",
-    "question": "మీకు ఎప్పుడైనా దొరికిన వస్తువును యజమానికి తిరిగి ఇచ్చిన సందర్భం గుర్తుందా?",
-    "characters": [
-     "A cute tiny yellow chick named Chitti with big blue eyes, wearing a red rain cap.",
-     "A fluffy brown puppy named Bujji with wide expressive brown eyes, wearing a bright green scarf."
-    ],
-    "opening_image": "A close medium shot in vibrant 3D Pixar style featuring a tiny yellow chick with a red rain cap and a brown puppy with a green scarf sitting side-by-side on a wet wooden bench inside a warm rainy railway station with softly glowing lantern lights.",
-    "beats": [
-     "The chick and the puppy lean down together on the bench, looking with wide eyes at a bright golden coin sparkling in a rainwater puddle.",
-     "The puppy gasps excitedly at the coin, but the chick points its small wing toward an anxious old bluebird searching frantically nearby.",
-     "The puppy smiles warmly, picks up the golden coin carefully with its mouth, and trots directly to the old bird, offering it back.",
-     "The old bird smiles tenderly and gives the puppy a gentle hug, while both the chick and puppy jump up and down joyfully under the dry shelter."
-    ],
-    "tag": "#honesty",
-    "hashtags": [
-     "#telugureels",
-     "#moralstories",
-     "#animation"
-    ],
-    "seed": 491335,
-    "looks": "A cute tiny yellow chick named Chitti with big blue eyes, wearing a red rain cap. AND A fluffy brown puppy named Bujji with wide expressive brown eyes, wearing a bright green scarf.",
-    "motions": [
-     "The chick and the puppy lean down together on the bench, looking with wide eyes at a bright golden coin sparkling in a rainwater puddle. The characters look exactly the same: A cute tiny yellow chick named Chitti with big blue eyes, wearing a red rain cap. AND A fluffy brown puppy named Bujji with wide expressive brown eyes, wearing a bright green scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The puppy gasps excitedly at the coin, but the chick points its small wing toward an anxious old bluebird searching frantically nearby. The characters look exactly the same: A cute tiny yellow chick named Chitti with big blue eyes, wearing a red rain cap. AND A fluffy brown puppy named Bujji with wide expressive brown eyes, wearing a bright green scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The puppy smiles warmly, picks up the golden coin carefully with its mouth, and trots directly to the old bird, offering it back. The characters look exactly the same: A cute tiny yellow chick named Chitti with big blue eyes, wearing a red rain cap. AND A fluffy brown puppy named Bujji with wide expressive brown eyes, wearing a bright green scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The old bird smiles tenderly and gives the puppy a gentle hug, while both the chick and puppy jump up and down joyfully under the dry shelter. The characters look exactly the same: A cute tiny yellow chick named Chitti with big blue eyes, wearing a red rain cap. AND A fluffy brown puppy named Bujji with wide expressive brown eyes, wearing a bright green scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
-    ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A close medium shot in vibrant 3D Pixar style featuring a tiny yellow chick with a red rain cap and a brown puppy with a green scarf sitting side-by-side on a wet wooden bench inside a warm rainy railway station with softly glowing lantern lights. The ONLY characters in the picture: A cute tiny yellow chick named Chitti with big blue eyes, wearing a red rain cap. AND A fluffy brown puppy named Bujji with wide expressive brown eyes, wearing a bright green scarf.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
-   },
-   {
-    "title": "కొలను అంచున మెరిసిన మైత్రి",
-    "narration": [
-     "కొలను ఒడ్డున చిన్ని బాతు వింత కప్పను చూసి భయపడింది.",
-     "అంతలో ఒక పెద్ద ఆకు పడి బాతు కళ్ళు మూసుకుపోయాయి.",
-     "బుజ్జి కప్ప వెంటనే గెంతి బాతును నీటిలో పడకుండా కాపాడింది.",
-     "రూపం చూసి అంచనా వేయకూడదని గ్రహించి బాతు కప్పను హత్తుకుంది."
-    ],
-    "caption": "బయటి రూపాన్ని కాకుండా మంచి మనసును చూడడమే నిజమైన స్నేహం. మీ శ్రేయోభిలాషికి షేర్ చేయండి!",
-    "moral": "రూపాన్ని బట్టి ఎవరినీ తక్కువగా అంచనా వేయకూడదు, మనసే అసలైన అందం.",
-    "question": "మీ జీవితంలో ఇలాంటి మంచి స్నేహితుడు ఉన్నారా?",
-    "characters": [
-     "A tiny fluffy bright yellow duckling with big shiny blue eyes, wearing a red baseball cap.",
-     "A small dark-blue frog with big gentle brown eyes, wearing a vibrant yellow scarf."
-    ],
-    "opening_image": "A bright warm cinematic close-medium shot at a bird sanctuary lake with water lilies, showing a fluffy yellow duckling wearing a red cap sitting on the green bank next to a small dark-blue frog wearing a yellow scarf, both characters filling the frame side by side with clear friendly expressions.",
-    "beats": [
-     "The yellow duckling hesitates and steps back, looking nervously at the dark-blue frog who tilts its head with a gentle smile.",
-     "A large green lily leaf suddenly falls from above, landing over the duckling's eyes, causing the duckling to stumble blindly toward the lake.",
-     "The dark-blue frog leaps forward swiftly, catches the duckling safely before it hits the water, and softly removes the leaf from the duckling's head.",
-     "The duckling beams with happiness, wraps its little wings around the frog in a warm cozy hug, as colorful sparkles glow around them near the sunny lake."
-    ],
-    "tag": "#friendship",
-    "hashtags": [
-     "#kidsstories",
-     "#moralstory"
-    ],
-    "seed": 987306,
-    "looks": "A tiny fluffy bright yellow duckling with big shiny blue eyes, wearing a red baseball cap. AND A small dark-blue frog with big gentle brown eyes, wearing a vibrant yellow scarf.",
-    "motions": [
-     "The yellow duckling hesitates and steps back, looking nervously at the dark-blue frog who tilts its head with a gentle smile. The characters look exactly the same: A tiny fluffy bright yellow duckling with big shiny blue eyes, wearing a red baseball cap. AND A small dark-blue frog with big gentle brown eyes, wearing a vibrant yellow scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "A large green lily leaf suddenly falls from above, landing over the duckling's eyes, causing the duckling to stumble blindly toward the lake. The characters look exactly the same: A tiny fluffy bright yellow duckling with big shiny blue eyes, wearing a red baseball cap. AND A small dark-blue frog with big gentle brown eyes, wearing a vibrant yellow scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The dark-blue frog leaps forward swiftly, catches the duckling safely before it hits the water, and softly removes the leaf from the duckling's head. The characters look exactly the same: A tiny fluffy bright yellow duckling with big shiny blue eyes, wearing a red baseball cap. AND A small dark-blue frog with big gentle brown eyes, wearing a vibrant yellow scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The duckling beams with happiness, wraps its little wings around the frog in a warm cozy hug, as colorful sparkles glow around them near the sunny lake. The characters look exactly the same: A tiny fluffy bright yellow duckling with big shiny blue eyes, wearing a red baseball cap. AND A small dark-blue frog with big gentle brown eyes, wearing a vibrant yellow scarf.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
-    ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A bright warm cinematic close-medium shot at a bird sanctuary lake with water lilies, showing a fluffy yellow duckling wearing a red cap sitting on the green bank next to a small dark-blue frog wearing a yellow scarf, both characters filling the frame side by side with clear friendly expressions. The ONLY characters in the picture: A tiny fluffy bright yellow duckling with big shiny blue eyes, wearing a red baseball cap. AND A small dark-blue frog with big gentle brown eyes, wearing a vibrant yellow scarf.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
-   }
-  ]
- }
+  "2026-12-15@1",
+  "2026-12-16@11"
+ ]
 }
