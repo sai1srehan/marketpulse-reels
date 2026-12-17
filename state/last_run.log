@@ -1,26 +1,10 @@
-run at 2026-12-17T16:33:02.480557+00:00 event=schedule
+run at 2026-12-17T21:12:33.995254+00:00 event=schedule
 MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: free Pollinations
 THIS RUN: queued (slot 2026-12-17@16)
 No queued reel waiting (the last Kaggle run made only one, or it was already posted).
 The flow folder is empty: upload more Google Flow videos to keep your own videos posting.
 No saved reel to post, so this run makes a new animated reel instead (posts 1, saves 1).
-Gemini gemini-3.8-flash error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=100)
-Gemini gemini-3.7-flash error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=100)
-Story written by Gemini (gemini-3.6-flash)
-  reel 1 opening picture via pollinations (the GPU redraws it in the cute style)
-Short idea 1: అమ్మమ్మ వంటగదిలోని తియ్యని స్నేహం | A tiny fluffy brown squirrel wearing a bright red wool scarf, with big expressive black eyes. AND A small cute grey mouse wearing a yellow sun cap, with big curious eyes and round pink ears.
-  Story: అమ్మమ్మ చేసిన వెచ్చని లడ్డూను బుజ్జి ఉడుత ఒక్కటే తీసేసుకుంది. / బాధపడుతున్న చిన్న ఎలుకను చూసి బుజ్జి మనసు వెంటనే కరిగింది. / తన చేతులతో లడ్డూ సగాన్ని చింటూకి ప్రేమగా అందించింది ఉడుత. / ఇద్దరూ కలిసి నవ్వుతూ లడ్డూ తింటూ ఎంతో సంతోషంగా గడిపారు. / నీతి: స్నేహంతో కలిసి పంచుకునే ప్రతి చిన్న తినుబండారం మనసుకు అమూల్యమైన తీపిని ఇస్తుంది.
-Gemini gemini-3.6-flash error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=100)
-Gemini gemini-3.8-flash error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=100)
-Gemini gemini-3.7-flash error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=100)
-Story written by Gemini (gemini-3.5-flash-lite)
-Short concept attempt 1 failed: too similar to an earlier video
-Story written by Gemini (gemini-3.5-flash-lite)
-Short concept attempt 2 failed: too similar to an earlier video
-Gemini gemini-3.5-flash-lite busy (503), retrying
-Story written by Gemini (gemini-3.5-flash-lite)
-Short concept attempt 3 failed: too similar to an earlier video
-  Kaggle push: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/saisrehan1/telugu-reel-20261217-1643
+Checking the Kaggle job started 4.5 h ago (1 reels: అమ్మమ్మ వంటగదిలోని తియ్యని స్నేహం)
   Kaggle GPU working... 0 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 1 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 3 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
@@ -42,5 +26,5 @@ Short concept attempt 3 failed: too similar to an earlier video
   Kaggle GPU working... 27 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 28 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
   ::warning::Kaggle has kept the GPU job QUEUED for 30 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
-No reel got enough animated scenes (see the video lines above).
+The earlier Kaggle job has not finished, so no new job is started this run.
 Nothing made this run; the next scheduled run will try again.
