@@ -705,5 +705,49 @@
   "2026-12-16@16",
   "2026-12-17@1",
   "2026-12-17@7"
- ]
+ ],
+ "kaggle_pending": {
+  "kernel": "saisrehan1/telugu-reel-20261217-1643",
+  "pushed": "2026-12-17T16:43:16.378788+00:00",
+  "ideas": [
+   {
+    "title": "అమ్మమ్మ వంటగదిలోని తియ్యని స్నేహం",
+    "narration": [
+     "అమ్మమ్మ చేసిన వెచ్చని లడ్డూను బుజ్జి ఉడుత ఒక్కటే తీసేసుకుంది.",
+     "బాధపడుతున్న చిన్న ఎలుకను చూసి బుజ్జి మనసు వెంటనే కరిగింది.",
+     "తన చేతులతో లడ్డూ సగాన్ని చింటూకి ప్రేమగా అందించింది ఉడుత.",
+     "ఇద్దరూ కలిసి నవ్వుతూ లడ్డూ తింటూ ఎంతో సంతోషంగా గడిపారు."
+    ],
+    "caption": "కలిసి పంచుకుంటే ఏ తినుబండారమైనా మరింత తియ్యగా మారుతుంది. ఈ చిన్న నవ్వును మీ స్నేహితులకు పంపండి!",
+    "moral": "స్నేహంతో కలిసి పంచుకునే ప్రతి చిన్న తినుబండారం మనసుకు అమూల్యమైన తీపిని ఇస్తుంది.",
+    "question": "మీరు మీ స్నేహితులతో ఎక్కువగా పంచుకునే తినుబండారం ఏమిటి?",
+    "characters": [
+     "A tiny fluffy brown squirrel wearing a bright red wool scarf, with big expressive black eyes.",
+     "A small cute grey mouse wearing a yellow sun cap, with big curious eyes and round pink ears."
+    ],
+    "opening_image": "A cozy Pixar-style warm shot on a wooden table near a sunny kitchen window, where a tiny brown squirrel wearing a red scarf and a grey mouse wearing a yellow cap stand side by side, admiring a single golden jaggery laddu sweet.",
+    "beats": [
+     "The brown squirrel leaps forward happily and grabs the golden laddu, while the grey mouse droops its ears and looks down sadly with big teary eyes.",
+     "The squirrel stops, sees the sad mouse, melts emotionally, and carefully snaps the golden laddu into two equal pieces with a warm smile.",
+     "The squirrel gently extends its tiny paws to hand one half of the sweet laddu to the mouse, who brightens up with wide surprised eyes and joyful gasps.",
+     "Both characters sit together under the warm sunlight, munching their laddu pieces with happy expressions, giggling and giving each other a sweet side hug."
+    ],
+    "tag": "#sharing",
+    "hashtags": [
+     "#telugureels",
+     "#moralstories",
+     "#animation"
+    ],
+    "seed": 766716,
+    "looks": "A tiny fluffy brown squirrel wearing a bright red wool scarf, with big expressive black eyes. AND A small cute grey mouse wearing a yellow sun cap, with big curious eyes and round pink ears.",
+    "motions": [
+     "The brown squirrel leaps forward happily and grabs the golden laddu, while the grey mouse droops its ears and looks down sadly with big teary eyes. The characters look exactly the same: A tiny fluffy brown squirrel wearing a bright red wool scarf, with big expressive black eyes. AND A small cute grey mouse wearing a yellow sun cap, with big curious eyes and round pink ears.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The squirrel stops, sees the sad mouse, melts emotionally, and carefully snaps the golden laddu into two equal pieces with a warm smile. The characters look exactly the same: A tiny fluffy brown squirrel wearing a bright red wool scarf, with big expressive black eyes. AND A small cute grey mouse wearing a yellow sun cap, with big curious eyes and round pink ears.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The squirrel gently extends its tiny paws to hand one half of the sweet laddu to the mouse, who brightens up with wide surprised eyes and joyful gasps. The characters look exactly the same: A tiny fluffy brown squirrel wearing a bright red wool scarf, with big expressive black eyes. AND A small cute grey mouse wearing a yellow sun cap, with big curious eyes and round pink ears.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Both characters sit together under the warm sunlight, munching their laddu pieces with happy expressions, giggling and giving each other a sweet side hug. The characters look exactly the same: A tiny fluffy brown squirrel wearing a bright red wool scarf, with big expressive black eyes. AND A small cute grey mouse wearing a yellow sun cap, with big curious eyes and round pink ears.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+    ],
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A cozy Pixar-style warm shot on a wooden table near a sunny kitchen window, where a tiny brown squirrel wearing a red scarf and a grey mouse wearing a yellow cap stand side by side, admiring a single golden jaggery laddu sweet. The ONLY characters in the picture: A tiny fluffy brown squirrel wearing a bright red wool scarf, with big expressive black eyes. AND A small cute grey mouse wearing a yellow sun cap, with big curious eyes and round pink ears.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+   }
+  ]
+ }
 }
