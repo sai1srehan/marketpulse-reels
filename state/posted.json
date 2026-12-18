@@ -714,46 +714,86 @@
   "2026-12-18@11"
  ],
  "kaggle_pending": {
-  "kernel": "saisrehan1/telugu-reel-20261217-1643",
-  "pushed": "2026-12-17T16:43:16.378788+00:00",
+  "kernel": "saisrehan1/telugu-reel-20261218-1855",
+  "pushed": "2026-12-18T18:56:00.147983+00:00",
   "ideas": [
    {
-    "title": "అమ్మమ్మ వంటగదిలోని తియ్యని స్నేహం",
+    "title": "బడి పూలతోటలో చిరు మొగ్గ చిరునవ్వు",
     "narration": [
-     "అమ్మమ్మ చేసిన వెచ్చని లడ్డూను బుజ్జి ఉడుత ఒక్కటే తీసేసుకుంది.",
-     "బాధపడుతున్న చిన్న ఎలుకను చూసి బుజ్జి మనసు వెంటనే కరిగింది.",
-     "తన చేతులతో లడ్డూ సగాన్ని చింటూకి ప్రేమగా అందించింది ఉడుత.",
-     "ఇద్దరూ కలిసి నవ్వుతూ లడ్డూ తింటూ ఎంతో సంతోషంగా గడిపారు."
+     "బడి తోటలో ఎండకి వాడిపోయిన చిన్ని మొగ్గను చూసి నేస్తాలు కలవరపడ్డాయి.",
+     "చింటూ ఆకుతో ఎండ తగలకుండా నీడ పడితే, బుజ్జి మంచు బొట్టు తెచ్చింది.",
+     "బుజ్జి చల్లని నీటిని చిలకరించి, చింటూ వేర్ల చుట్టూ మట్టిని మెల్లగా సరిచేసింది.",
+     "వెంటనే ఆ చిన్ని మొగ్గ అందంగా వికసించి ఇద్దరికీ సువాసనల కానుకనిచ్చింది."
     ],
-    "caption": "కలిసి పంచుకుంటే ఏ తినుబండారమైనా మరింత తియ్యగా మారుతుంది. ఈ చిన్న నవ్వును మీ స్నేహితులకు పంపండి!",
-    "moral": "స్నేహంతో కలిసి పంచుకునే ప్రతి చిన్న తినుబండారం మనసుకు అమూల్యమైన తీపిని ఇస్తుంది.",
-    "question": "మీరు మీ స్నేహితులతో ఎక్కువగా పంచుకునే తినుబండారం ఏమిటి?",
+    "caption": "ప్రకృతిని ప్రేమతో కాపాడితే అది మన చుట్టూ అమూల్యమైన నవ్వులను పూయిస్తుంది. మీరూ మొక్కలు నాటండి!",
+    "moral": "ప్రకృతిలోని చిన్న ప్రాణాన్ని ప్రేమతో కాపాడితే అది పదింతల ఆనందాన్ని తిరిగి ఇస్తుంది.",
+    "question": "మీరు మీ బడిలో లేదా ఇంట్లో ఎప్పుడైనా మొక్కలను ప్రేమగా కాపాడారా?",
     "characters": [
-     "A tiny fluffy brown squirrel wearing a bright red wool scarf, with big expressive black eyes.",
-     "A small cute grey mouse wearing a yellow sun cap, with big curious eyes and round pink ears."
+     "A tiny chubby bright yellow bumblebee with round fuzzy body, wearing a vibrant red knitted bowtie, with huge glossy black eyes.",
+     "A plump emerald-green caterpillar with smooth segmented body, wearing a bright orange sun hat, with large innocent dark eyes."
     ],
-    "opening_image": "A cozy Pixar-style warm shot on a wooden table near a sunny kitchen window, where a tiny brown squirrel wearing a red scarf and a grey mouse wearing a yellow cap stand side by side, admiring a single golden jaggery laddu sweet.",
+    "opening_image": "Pixar-style 3D medium close-up, a chubby bright yellow bumblebee with a red bowtie hovering next to a plump emerald-green caterpillar wearing an orange sun hat, both looking concerned at a drooping pink seedling between them in a vibrant sunlit school garden with blurred classroom windows in the background.",
     "beats": [
-     "The brown squirrel leaps forward happily and grabs the golden laddu, while the grey mouse droops its ears and looks down sadly with big teary eyes.",
-     "The squirrel stops, sees the sad mouse, melts emotionally, and carefully snaps the golden laddu into two equal pieces with a warm smile.",
-     "The squirrel gently extends its tiny paws to hand one half of the sweet laddu to the mouse, who brightens up with wide surprised eyes and joyful gasps.",
-     "Both characters sit together under the warm sunlight, munching their laddu pieces with happy expressions, giggling and giving each other a sweet side hug."
+     "The caterpillar gasps softly with big worried eyes looking at the wilted seedling, while the yellow bumblebee flutters its wings rapidly and hovers closer, gently touching a drooping petal.",
+     "The caterpillar picks up a wide green leaf and holds it over the seedling like an umbrella, while the bumblebee darts off-screen and quickly returns carrying a glowing round dewdrop between its tiny paws.",
+     "The bumblebee carefully tilts the glowing dewdrop over the dry soil, letting it splash softly, as the caterpillar gently pats down the moist earth with its small front feet, both smiling tenderly.",
+     "The pink seedling instantly stands upright and bursts into a radiant blooming flower, releasing sparkling pollen in the warm golden light, as the bee and caterpillar giggle joyfully and hug each other tightly."
     ],
-    "tag": "#sharing",
+    "tag": "#naturelove",
     "hashtags": [
+     "#kidsstories",
+     "#moralstory",
      "#telugureels",
-     "#moralstories",
      "#animation"
     ],
-    "seed": 766716,
-    "looks": "A tiny fluffy brown squirrel wearing a bright red wool scarf, with big expressive black eyes. AND A small cute grey mouse wearing a yellow sun cap, with big curious eyes and round pink ears.",
+    "seed": 60942,
+    "looks": "A tiny chubby bright yellow bumblebee with round fuzzy body, wearing a vibrant red knitted bowtie, with huge glossy black eyes. AND A plump emerald-green caterpillar with smooth segmented body, wearing a bright orange sun hat, with large innocent dark eyes.",
     "motions": [
-     "The brown squirrel leaps forward happily and grabs the golden laddu, while the grey mouse droops its ears and looks down sadly with big teary eyes. The characters look exactly the same: A tiny fluffy brown squirrel wearing a bright red wool scarf, with big expressive black eyes. AND A small cute grey mouse wearing a yellow sun cap, with big curious eyes and round pink ears.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The squirrel stops, sees the sad mouse, melts emotionally, and carefully snaps the golden laddu into two equal pieces with a warm smile. The characters look exactly the same: A tiny fluffy brown squirrel wearing a bright red wool scarf, with big expressive black eyes. AND A small cute grey mouse wearing a yellow sun cap, with big curious eyes and round pink ears.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The squirrel gently extends its tiny paws to hand one half of the sweet laddu to the mouse, who brightens up with wide surprised eyes and joyful gasps. The characters look exactly the same: A tiny fluffy brown squirrel wearing a bright red wool scarf, with big expressive black eyes. AND A small cute grey mouse wearing a yellow sun cap, with big curious eyes and round pink ears.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Both characters sit together under the warm sunlight, munching their laddu pieces with happy expressions, giggling and giving each other a sweet side hug. The characters look exactly the same: A tiny fluffy brown squirrel wearing a bright red wool scarf, with big expressive black eyes. AND A small cute grey mouse wearing a yellow sun cap, with big curious eyes and round pink ears.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+     "The caterpillar gasps softly with big worried eyes looking at the wilted seedling, while the yellow bumblebee flutters its wings rapidly and hovers closer, gently touching a drooping petal. The characters look exactly the same: A tiny chubby bright yellow bumblebee with round fuzzy body, wearing a vibrant red knitted bowtie, with huge glossy black eyes. AND A plump emerald-green caterpillar with smooth segmented body, wearing a bright orange sun hat, with large innocent dark eyes.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The caterpillar picks up a wide green leaf and holds it over the seedling like an umbrella, while the bumblebee darts off-screen and quickly returns carrying a glowing round dewdrop between its tiny paws. The characters look exactly the same: A tiny chubby bright yellow bumblebee with round fuzzy body, wearing a vibrant red knitted bowtie, with huge glossy black eyes. AND A plump emerald-green caterpillar with smooth segmented body, wearing a bright orange sun hat, with large innocent dark eyes.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The bumblebee carefully tilts the glowing dewdrop over the dry soil, letting it splash softly, as the caterpillar gently pats down the moist earth with its small front feet, both smiling tenderly. The characters look exactly the same: A tiny chubby bright yellow bumblebee with round fuzzy body, wearing a vibrant red knitted bowtie, with huge glossy black eyes. AND A plump emerald-green caterpillar with smooth segmented body, wearing a bright orange sun hat, with large innocent dark eyes.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The pink seedling instantly stands upright and bursts into a radiant blooming flower, releasing sparkling pollen in the warm golden light, as the bee and caterpillar giggle joyfully and hug each other tightly. The characters look exactly the same: A tiny chubby bright yellow bumblebee with round fuzzy body, wearing a vibrant red knitted bowtie, with huge glossy black eyes. AND A plump emerald-green caterpillar with smooth segmented body, wearing a bright orange sun hat, with large innocent dark eyes.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
     ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A cozy Pixar-style warm shot on a wooden table near a sunny kitchen window, where a tiny brown squirrel wearing a red scarf and a grey mouse wearing a yellow cap stand side by side, admiring a single golden jaggery laddu sweet. The ONLY characters in the picture: A tiny fluffy brown squirrel wearing a bright red wool scarf, with big expressive black eyes. AND A small cute grey mouse wearing a yellow sun cap, with big curious eyes and round pink ears.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Pixar-style 3D medium close-up, a chubby bright yellow bumblebee with a red bowtie hovering next to a plump emerald-green caterpillar wearing an orange sun hat, both looking concerned at a drooping pink seedling between them in a vibrant sunlit school garden with blurred classroom windows in the background. The ONLY characters in the picture: A tiny chubby bright yellow bumblebee with round fuzzy body, wearing a vibrant red knitted bowtie, with huge glossy black eyes. AND A plump emerald-green caterpillar with smooth segmented body, wearing a bright orange sun hat, with large innocent dark eyes.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+   },
+   {
+    "title": "సముద్ర తీరాన పచ్చని ప్రాణం",
+    "narration": [
+     "తీరంలో చిన్ని కొబ్బరి మొలక చెత్తలో చిక్కుకుని విలవిల్లాడుతోంది.",
+     "అది చూసి టింకూ పీత, గిరి తాబేలు వెంటనే ముందుకొచ్చాయి.",
+     "ఇద్దరూ కలిసి ఆ చెత్తను తొలగించి పచ్చని మొలకను కాపాడారు.",
+     "మొలక సంతోషంగా చిగురించగా, ఇద్దరు మిత్రులు ఆనందంగా గెంతులు వేశారు."
+    ],
+    "caption": "మనం కాపాడే ప్రతి చిన్న మొక్కే, రేపటి మన పచ్చని భవిష్యత్తుకు ప్రాణం పోస్తుంది! పర్యావరణాన్ని ప్రేమిద్దాం!",
+    "moral": "పరిసరాలను పరిశుభ్రంగా ఉంచి చిన్న మొక్కలను కాపాడటమే మనం ప్రకృతికి ఇచ్చే అసలైన కానుక.",
+    "question": "మీరు ఎప్పుడైనా ఇలా చిన్న మొక్కను నాటారా లేదా కాపాడారా?",
+    "characters": [
+     "Tinku is a tiny, cute cyan-blue baby crab with huge glassy black eyes, wearing a jaunty little red knitted beanie.",
+     "Giri is a chubby, warm olive-green baby sea turtle with large curious hazel eyes, wearing a cheerful bright yellow neckerchief."
+    ],
+    "opening_image": "A vibrant Pixar-style 3D close medium shot in a sunlit coconut grove right by the turquoise sea, where Tinku the cyan crab and Giri the olive-green baby turtle stand side by side filling most of the frame, looking down with concerned, wide eyes at a tiny green sprout trapped under dry debris in the golden sand.",
+    "beats": [
+     "Tinku the cyan crab points his little claw forward with worry, while Giri the green turtle leans in close, both blinking their wide expressive eyes as sea breeze rustles the nearby coconut fronds.",
+     "Tinku quickly scuttles forward to snip away a piece of tangled debris with his claw, while Giri grasps the rubbish with his mouth and carefully pulls it away into a tidy pile.",
+     "Both friends smile warmly as Giri gently pats moist golden sand around the tiny sprout's roots with his flipper, while Tinku sprinkles clear dew droplets over its fresh stem.",
+     "The tiny green sprout springs upright and unfurls a glossy leaf, as Tinku and Giri cheer excitedly, sharing a joyful high-five under the warm golden sunlight."
+    ],
+    "tag": "#protectnature",
+    "hashtags": [
+     "#teluguanimation",
+     "#naturelovers",
+     "#pixarstyle",
+     "#kidsanimation"
+    ],
+    "seed": 880621,
+    "looks": "Tinku is a tiny, cute cyan-blue baby crab with huge glassy black eyes, wearing a jaunty little red knitted beanie. AND Giri is a chubby, warm olive-green baby sea turtle with large curious hazel eyes, wearing a cheerful bright yellow neckerchief.",
+    "motions": [
+     "Tinku the cyan crab points his little claw forward with worry, while Giri the green turtle leans in close, both blinking their wide expressive eyes as sea breeze rustles the nearby coconut fronds. The characters look exactly the same: Tinku is a tiny, cute cyan-blue baby crab with huge glassy black eyes, wearing a jaunty little red knitted beanie. AND Giri is a chubby, warm olive-green baby sea turtle with large curious hazel eyes, wearing a cheerful bright yellow neckerchief.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Tinku quickly scuttles forward to snip away a piece of tangled debris with his claw, while Giri grasps the rubbish with his mouth and carefully pulls it away into a tidy pile. The characters look exactly the same: Tinku is a tiny, cute cyan-blue baby crab with huge glassy black eyes, wearing a jaunty little red knitted beanie. AND Giri is a chubby, warm olive-green baby sea turtle with large curious hazel eyes, wearing a cheerful bright yellow neckerchief.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Both friends smile warmly as Giri gently pats moist golden sand around the tiny sprout's roots with his flipper, while Tinku sprinkles clear dew droplets over its fresh stem. The characters look exactly the same: Tinku is a tiny, cute cyan-blue baby crab with huge glassy black eyes, wearing a jaunty little red knitted beanie. AND Giri is a chubby, warm olive-green baby sea turtle with large curious hazel eyes, wearing a cheerful bright yellow neckerchief.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The tiny green sprout springs upright and unfurls a glossy leaf, as Tinku and Giri cheer excitedly, sharing a joyful high-five under the warm golden sunlight. The characters look exactly the same: Tinku is a tiny, cute cyan-blue baby crab with huge glassy black eyes, wearing a jaunty little red knitted beanie. AND Giri is a chubby, warm olive-green baby sea turtle with large curious hazel eyes, wearing a cheerful bright yellow neckerchief.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+    ],
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A vibrant Pixar-style 3D close medium shot in a sunlit coconut grove right by the turquoise sea, where Tinku the cyan crab and Giri the olive-green baby turtle stand side by side filling most of the frame, looking down with concerned, wide eyes at a tiny green sprout trapped under dry debris in the golden sand. The ONLY characters in the picture: Tinku is a tiny, cute cyan-blue baby crab with huge glassy black eyes, wearing a jaunty little red knitted beanie. AND Giri is a chubby, warm olive-green baby sea turtle with large curious hazel eyes, wearing a cheerful bright yellow neckerchief.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
    }
   ]
  }

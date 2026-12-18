@@ -1,64 +1,44 @@
-run at 2026-12-18T13:50:34.244577+00:00 event=schedule
+run at 2026-12-18T18:52:49.517261+00:00 event=schedule
 MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: free Pollinations
-THIS RUN: animated (slot 2026-12-18@11)
+THIS RUN: queued (slot 2026-12-18@16)
+No queued reel waiting (the last Kaggle run made only one, or it was already posted).
 The flow folder is empty: upload more Google Flow videos to keep your own videos posting.
-Checking the Kaggle job started 21.1 h ago (1 reels: అమ్మమ్మ వంటగదిలోని తియ్యని స్నేహం)
-  Kaggle GPU working... 0 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 1 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 3 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 4 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 6 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 7 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 9 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 10 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 12 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 13 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 15 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 16 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 18 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 19 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 21 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 22 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 24 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 25 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 27 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 28 min (gu-reel-20261217-1643 has status "KernelWorkerStatus.QUEUED")
-  ::warning::Kaggle has kept the GPU job QUEUED for 30 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
-The earlier Kaggle job has not finished, so no new job is started this run.
-::warning::No reel posted for 27 h (Kaggle GPU not delivering). Posting a narrated picture-story reel instead (no GPU needed).
-Gemini gemini-3.8-flash error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=100)
-Gemini gemini-3.7-flash busy (503), retrying
-Gemini gemini-3.7-flash busy (503), retrying
-Gemini gemini-3.7-flash busy (503), retrying
-Gemini gemini-3.7-flash failed: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-Gemini gemini-3.6-flash error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=100)
-Gemini gemini-3.5-flash-lite busy (503), retrying
-Gemini gemini-3.5-flash-lite busy (503), retrying
-Story written by Gemini (gemini-3.5-flash-lite)
-AI Pixar story: మామిడి తోటలో పచ్చని కాపలా | chiku_parrot: A tiny bright green parrot with big curious eyes, wearing a tiny leaf hat, Pixar 3D animated style.
-Clip files found per story: {"snake_friend": 0, "lion_mouse": 0, "tortoise_rabbit": 0, "crow_fox": 0, "clever_rabbit": 0}
-Story: మామిడి తోటలో పచ్చని కాపలా (px-b94b7c47)
-Music: synthesized playful instrumental
-  shot 1/6 keyframe via pollinations
-  waiting 38s for the free image tier
-  shot 2/6 keyframe via pollinations
-  waiting 39s for the free image tier
-  shot 3/6 keyframe via pollinations
-  waiting 38s for the free image tier
-  shot 4/6 keyframe via pollinations
-  waiting 38s for the free image tier
+No saved reel to post, so this run makes a new animated reel instead (posts 1, saves 1).
+Checking the Kaggle job started 26.2 h ago (1 reels: అమ్మమ్మ వంటగదిలోని తియ్యని స్నేహం)
+  ::warning::Kaggle has kept the GPU job QUEUED for 0 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
+  The job is still QUEUED 26.2 h after it was started; stopping it and starting a fresh one.
+  Kaggle notebook telugu-reel-20261217-1643 deleted (stuck in Kaggle's queue)
+Story written by Gemini (gemini-3.8-flash)
+  reel 1 opening picture via pollinations (the GPU redraws it in the cute style)
+Short idea 1: బడి పూలతోటలో చిరు మొగ్గ చిరునవ్వు | A tiny chubby bright yellow bumblebee with round fuzzy body, wearing a vibrant red knitted bowtie, with huge glossy black eyes. AND A plump emerald-green caterpillar with smooth segmented body, wearing a bright orange sun hat, with large innocent dar
+  Story: బడి తోటలో ఎండకి వాడిపోయిన చిన్ని మొగ్గను చూసి నేస్తాలు కలవరపడ్డాయి. / చింటూ ఆకుతో ఎండ తగలకుండా నీడ పడితే, బుజ్జి మంచు బొట్టు తెచ్చింది. / బుజ్జి చల్లని నీటిని చిలకరించి, చింటూ వేర్ల చుట్టూ మట్టిని మెల్లగా సరిచేసింది. / వెంటనే ఆ చిన్ని మొగ్గ అందంగా వికసించి ఇద్దరికీ సువాసనల కానుకనిచ్చింది. / నీతి: ప్రకృతిలోని చిన్న ప్రాణాన్ని ప్రేమతో కాపాడితే అది పదింతల ఆనందాన్ని తిరిగి ఇస్తుంది.
+Story written by Gemini (gemini-3.8-flash)
   image attempt 1 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
   waiting 45s for the free image tier
-  shot 5/6 keyframe via pollinations
-  waiting 39s for the free image tier
-  shot 6/6 keyframe via pollinations
-Pixar clips ready in out/pixar/px-b94b7c47/ (6 of 6 shots)
-Cinematic clip mode: 6 clips
-Built out/reel.mp4 (5.4 MB, 30s)
+  reel 2 opening picture via pollinations (the GPU redraws it in the cute style)
+Short idea 2: సముద్ర తీరాన పచ్చని ప్రాణం | Tinku is a tiny, cute cyan-blue baby crab with huge glassy black eyes, wearing a jaunty little red knitted beanie. AND Giri is a chubby, warm olive-green baby sea turtle with large curious hazel eyes, wearing a cheerful bright yellow neckerchief.
+  Story: తీరంలో చిన్ని కొబ్బరి మొలక చెత్తలో చిక్కుకుని విలవిల్లాడుతోంది. / అది చూసి టింకూ పీత, గిరి తాబేలు వెంటనే ముందుకొచ్చాయి. / ఇద్దరూ కలిసి ఆ చెత్తను తొలగించి పచ్చని మొలకను కాపాడారు. / మొలక సంతోషంగా చిగురించగా, ఇద్దరు మిత్రులు ఆనందంగా గెంతులు వేశారు. / నీతి: పరిసరాలను పరిశుభ్రంగా ఉంచి చిన్న మొక్కలను కాపాడటమే మనం ప్రకృతికి ఇచ్చే అసలైన కానుక.
+  Kaggle push: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/saisrehan1/telugu-reel-20261218-1855
+  Kaggle GPU working... 0 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 1 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 3 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 4 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 6 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 7 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 9 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 10 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 12 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 13 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 15 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 16 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 18 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 19 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 21 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 22 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 24 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 25 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 27 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 28 min (gu-reel-20261218-1855 has status "KernelWorkerStatus.QUEUED")
+  ::warning::Kaggle has kept the GPU job QUEUED for 30 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
+No reel got enough animated scenes (see the video lines above).
+Nothing made this run; the next scheduled run will try again.
