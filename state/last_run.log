@@ -1,22 +1,10 @@
-run at 2026-12-21T01:16:39.846702+00:00 event=schedule
+run at 2026-12-21T07:19:08.462368+00:00 event=schedule
 MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: free Pollinations
-THIS RUN: animated (slot 2026-12-21@1)
+THIS RUN: queued (slot 2026-12-21@7)
+No queued reel waiting (the last Kaggle run made only one, or it was already posted).
 The flow folder is empty: upload more Google Flow videos to keep your own videos posting.
-Checking the Kaggle job started 27.1 h ago (2 reels: వర్షపు వేళ మిద్దెపై చిన్ని సంబరం, నదీ తీరపు సంతలో చిన్ని చేయూత)
-  ::warning::Kaggle has kept the GPU job QUEUED for 0 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
-  The job is still QUEUED 27.1 h after it was started; stopping it and starting a fresh one.
-  Kaggle notebook telugu-reel-20261219-2209 deleted (stuck in Kaggle's queue)
-Gemini gemini-3.8-flash busy (503), retrying
-Gemini gemini-3.8-flash error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=100)
-Story written by Gemini (gemini-3.7-flash)
-  reel 1 opening picture via pollinations (the GPU redraws it in the cute style)
-Short idea 1: సముద్రపు ఇసుకలో చిట్టి సిక్సర్ | Chitti is a tiny cheerful bright orange hermit crab with huge expressive black eyes and a bright red cricket cap on his shell. AND Bujji is a chubby friendly sea-green turtle with warm gentle eyes and a snug yellow sweatband across his forehead.
-  Story: కొబ్బరి తోట ఒడ్డున చిట్టి బ్యాట్ తిప్పబోయి కింద పడిపోయాడు. / వెంటనే బుజ్జి ఆప్యాయంగా లేపి చిట్టిలో కొత్త ఉత్సాహం నింపాడు. / ఓటమిని లెక్కచేయక చిట్టి మళ్లీ గురిపెట్టి బ్యాట్ గట్టిగా పట్టాడు. / ఈసారి బంతి ఆకాశంలోకి ఎగిరి ఇద్దరి ముఖాల్లో సంబరం నింపింది. / నీతి: మొదటి ప్రయత్నం విఫలమైనా ఆత్మవిశ్వాసంతో మళ్లీ మొదలుపెడితే అద్భుతమైన విజయం సొంతమవుతుంది.
-Story written by Gemini (gemini-3.7-flash)
-  reel 2 opening picture via pollinations (the GPU redraws it in the cute style)
-Short idea 2: పసిడి చేలో పట్టుదల గెలుపు | Pinky, a chubby light-brown harvest mouse with oversized ears, glossy dark eyes, and a bright yellow neck scarf. AND Chintu, a plump, friendly emerald-green grasshopper with big expressive cartoon eyes and a tiny red sun hat.
-  Story: పండిన చేలో పైనున్న గింజ కోసం ఎగిరిన చిట్టి కిందపడిపోయింది. / స్నేహితుడు చింటూ చిరునవ్వుతో భుజం తట్టి, మళ్లీ ప్రయత్నించమని ధైర్యం చెప్పాడు. / చిట్టి కన్నీళ్లు తుడుచుకుని, రెట్టింపు ఉత్సాహంతో మరోసారి ఎగరడానికి సిద్ధమైంది. / గాల్లోకి బలంగా దూకి, గింజను అందుకుని ఇద్దరూ ఆనందంతో గంతులు వేశారు. / నీతి: ఓటమికి కుంగిపోకుండా తిరిగి లేచే మనస్తత్వమే చివరకు మనల్ని గెలుపు తీరానికి చేరుస్తుంది.
-  Kaggle push: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/saisrehan1/telugu-reel-20261221-0121
+No saved reel to post, so this run makes a new animated reel instead (posts 1, saves 1).
+Checking the Kaggle job started 6.0 h ago (2 reels: సముద్రపు ఇసుకలో చిట్టి సిక్సర్, పసిడి చేలో పట్టుదల గెలుపు)
   Kaggle GPU working... 0 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 1 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 3 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
@@ -38,5 +26,5 @@ Short idea 2: పసిడి చేలో పట్టుదల గెలుప
   Kaggle GPU working... 27 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 28 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
   ::warning::Kaggle has kept the GPU job QUEUED for 30 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
-No reel got enough animated scenes (see the video lines above).
+The earlier Kaggle job has not finished, so no new job is started this run.
 Nothing made this run; the next scheduled run will try again.
