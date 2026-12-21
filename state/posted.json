@@ -728,86 +728,84 @@
   "2026-12-20@11"
  ],
  "kaggle_pending": {
-  "kernel": "saisrehan1/telugu-reel-20261219-2209",
-  "pushed": "2026-12-19T22:09:37.907177+00:00",
+  "kernel": "saisrehan1/telugu-reel-20261221-0121",
+  "pushed": "2026-12-21T01:21:04.957877+00:00",
   "ideas": [
    {
-    "title": "వర్షపు వేళ మిద్దెపై చిన్ని సంబరం",
+    "title": "సముద్రపు ఇసుకలో చిట్టి సిక్సర్",
     "narration": [
-     "మేడపై కురుస్తున్న వానలో కన్నా, చిట్టి గమనించారు జాలువారుతున్న నీటిని.",
-     "వ్యర్థంగా పోతున్న వాననీటిని ఒడిసిపట్టేందుకు బుజ్జి గిన్నెను వేగంగా లాగారు.",
-     "నిండిన స్వచ్ఛమైన నీటిని ఎండతో వాడిపోయిన చిన్ని మొక్క వద్దకు చేర్చారు.",
-     "ఆ నీటితో వికసించిన పువ్వును చూసి ఇద్దరూ సంతోషంతో ఎగిరి గంతేశారు."
+     "కొబ్బరి తోట ఒడ్డున చిట్టి బ్యాట్ తిప్పబోయి కింద పడిపోయాడు.",
+     "వెంటనే బుజ్జి ఆప్యాయంగా లేపి చిట్టిలో కొత్త ఉత్సాహం నింపాడు.",
+     "ఓటమిని లెక్కచేయక చిట్టి మళ్లీ గురిపెట్టి బ్యాట్ గట్టిగా పట్టాడు.",
+     "ఈసారి బంతి ఆకాశంలోకి ఎగిరి ఇద్దరి ముఖాల్లో సంబరం నింపింది."
     ],
-    "caption": "మన చిన్న ప్రయత్నంతో ఆదా చేసే నీరు మరో ప్రాణానికి కొత్త ఊపిరిని ఇస్తుంది! మీరు వర్షపు నీటిని ఆదా చేస్తారా?",
-    "moral": "చిన్న ఉపాయంతో ఆదా చేసిన నీరే కొత్త ప్రాణానికి పచ్చని చిరునవ్వు.",
-    "question": "మీ ఇంటి డాబాపై వర్షపు నీటిని ఎప్పుడైనా ఇలా ఉపయోగించారా?",
+    "caption": "ఓటమి గెలుపుకి మొదటి మెట్టు మాత్రమే! మీ స్నేహితుడికి పంపి ఉత్సాహపరచండి.",
+    "moral": "మొదటి ప్రయత్నం విఫలమైనా ఆత్మవిశ్వాసంతో మళ్లీ మొదలుపెడితే అద్భుతమైన విజయం సొంతమవుతుంది.",
+    "question": "మీరు ఎప్పుడైనా మళ్లీ ప్రయత్నించి అనుకున్నది సాధించారా?",
     "characters": [
-     "Kanna: A small, plump turquoise-blue bird with large expressive cartoon eyes and a warm yellow knitted beanie cap.",
-     "Chitti: A cheerful light-brown baby squirrel with big glistening dark eyes and a bright red knitted scarf around its neck."
+     "Chitti is a tiny cheerful bright orange hermit crab with huge expressive black eyes and a bright red cricket cap on his shell.",
+     "Bujji is a chubby friendly sea-green turtle with warm gentle eyes and a snug yellow sweatband across his forehead."
     ],
-    "opening_image": "Close medium shot of Kanna the turquoise bird and Chitti the light-brown baby squirrel sitting side by side on a rain-washed terracotta monsoon rooftop under a gentle drizzle, looking with curious wide eyes at water dripping from roof tiles, surrounded by warm cinematic monsoon lighting.",
+    "opening_image": "A bright Pixar-style medium close-up in a sunlit coconut grove beside a sparkling turquoise sea, showing Chitti the tiny orange hermit crab in a red cap holding a small driftwood bat, standing side by side with Bujji the chubby green turtle wearing a yellow sweatband, both large and smiling brightly at the viewer.",
     "beats": [
-     "Kanna points a wing upward while Chitti gasps with big round eyes, both watching thick crystal rainwater dripping rapidly off the edge of the clay roof tiles.",
-     "Chitti grabs one side and Kanna nudges the other, jointly sliding an empty polished brass bowl directly under the steady stream of falling water droplets.",
-     "As the brass bowl fills with sparkling rainwater, the two friends carefully guide the bowl across the wet rooftop towards a wilting potted green seedling in the corner.",
-     "They gently tip the bowl, pouring the water into the dry soil, causing the little plant to perk up and pop open a bright yellow blossom as both friends jump and cheer with wide joyful smiles."
+     "Bujji rolls a smooth round coconut like a bowling ball, while Chitti enthusiastically swings his bat, misses completely, spins around in a dizzy blur, and flops backward onto his shell in the soft sand.",
+     "Bujji quickly waddles over, gently flips Chitti back onto his tiny feet, dusts off his red cap, and gives him an affectionate high-five while pointing encouragingly toward the pitch.",
+     "Chitti shakes his head, grips the driftwood bat firmly with determination gleaming in his big eyes, and takes a confident batting stance as Bujji trots back and rolls the coconut again.",
+     "Chitti swings smoothly with perfect timing, cracking the coconut ball high into the sunny sky over a sandcastle, then leaps up into Bujji's open arms as both celebrate with happy cheers."
     ],
-    "tag": "#SaveWater",
+    "tag": "#nevergiveup",
     "hashtags": [
-     "#kidsstories",
-     "#moralstory",
-     "#monsoondreams",
-     "#savetheearth"
+     "#perseverance",
+     "#teluguanimation"
     ],
-    "seed": 8179,
-    "looks": "Kanna: A small, plump turquoise-blue bird with large expressive cartoon eyes and a warm yellow knitted beanie cap. AND Chitti: A cheerful light-brown baby squirrel with big glistening dark eyes and a bright red knitted scarf around its neck.",
+    "seed": 771538,
+    "looks": "Chitti is a tiny cheerful bright orange hermit crab with huge expressive black eyes and a bright red cricket cap on his shell. AND Bujji is a chubby friendly sea-green turtle with warm gentle eyes and a snug yellow sweatband across his forehead.",
     "motions": [
-     "Kanna points a wing upward while Chitti gasps with big round eyes, both watching thick crystal rainwater dripping rapidly off the edge of the clay roof tiles. The characters look exactly the same: Kanna: A small, plump turquoise-blue bird with large expressive cartoon eyes and a warm yellow knitted beanie cap. AND Chitti: A cheerful light-brown baby squirrel with big glistening dark eyes and a bright red knitted scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Chitti grabs one side and Kanna nudges the other, jointly sliding an empty polished brass bowl directly under the steady stream of falling water droplets. The characters look exactly the same: Kanna: A small, plump turquoise-blue bird with large expressive cartoon eyes and a warm yellow knitted beanie cap. AND Chitti: A cheerful light-brown baby squirrel with big glistening dark eyes and a bright red knitted scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "As the brass bowl fills with sparkling rainwater, the two friends carefully guide the bowl across the wet rooftop towards a wilting potted green seedling in the corner. The characters look exactly the same: Kanna: A small, plump turquoise-blue bird with large expressive cartoon eyes and a warm yellow knitted beanie cap. AND Chitti: A cheerful light-brown baby squirrel with big glistening dark eyes and a bright red knitted scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "They gently tip the bowl, pouring the water into the dry soil, causing the little plant to perk up and pop open a bright yellow blossom as both friends jump and cheer with wide joyful smiles. The characters look exactly the same: Kanna: A small, plump turquoise-blue bird with large expressive cartoon eyes and a warm yellow knitted beanie cap. AND Chitti: A cheerful light-brown baby squirrel with big glistening dark eyes and a bright red knitted scarf around its neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+     "Bujji rolls a smooth round coconut like a bowling ball, while Chitti enthusiastically swings his bat, misses completely, spins around in a dizzy blur, and flops backward onto his shell in the soft sand. The characters look exactly the same: Chitti is a tiny cheerful bright orange hermit crab with huge expressive black eyes and a bright red cricket cap on his shell. AND Bujji is a chubby friendly sea-green turtle with warm gentle eyes and a snug yellow sweatband across his forehead.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Bujji quickly waddles over, gently flips Chitti back onto his tiny feet, dusts off his red cap, and gives him an affectionate high-five while pointing encouragingly toward the pitch. The characters look exactly the same: Chitti is a tiny cheerful bright orange hermit crab with huge expressive black eyes and a bright red cricket cap on his shell. AND Bujji is a chubby friendly sea-green turtle with warm gentle eyes and a snug yellow sweatband across his forehead.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Chitti shakes his head, grips the driftwood bat firmly with determination gleaming in his big eyes, and takes a confident batting stance as Bujji trots back and rolls the coconut again. The characters look exactly the same: Chitti is a tiny cheerful bright orange hermit crab with huge expressive black eyes and a bright red cricket cap on his shell. AND Bujji is a chubby friendly sea-green turtle with warm gentle eyes and a snug yellow sweatband across his forehead.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Chitti swings smoothly with perfect timing, cracking the coconut ball high into the sunny sky over a sandcastle, then leaps up into Bujji's open arms as both celebrate with happy cheers. The characters look exactly the same: Chitti is a tiny cheerful bright orange hermit crab with huge expressive black eyes and a bright red cricket cap on his shell. AND Bujji is a chubby friendly sea-green turtle with warm gentle eyes and a snug yellow sweatband across his forehead.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
     ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Close medium shot of Kanna the turquoise bird and Chitti the light-brown baby squirrel sitting side by side on a rain-washed terracotta monsoon rooftop under a gentle drizzle, looking with curious wide eyes at water dripping from roof tiles, surrounded by warm cinematic monsoon lighting. The ONLY characters in the picture: Kanna: A small, plump turquoise-blue bird with large expressive cartoon eyes and a warm yellow knitted beanie cap. AND Chitti: A cheerful light-brown baby squirrel with big glistening dark eyes and a bright red knitted scarf around its neck.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A bright Pixar-style medium close-up in a sunlit coconut grove beside a sparkling turquoise sea, showing Chitti the tiny orange hermit crab in a red cap holding a small driftwood bat, standing side by side with Bujji the chubby green turtle wearing a yellow sweatband, both large and smiling brightly at the viewer. The ONLY characters in the picture: Chitti is a tiny cheerful bright orange hermit crab with huge expressive black eyes and a bright red cricket cap on his shell. AND Bujji is a chubby friendly sea-green turtle with warm gentle eyes and a snug yellow sweatband across his forehead.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
    },
    {
-    "title": "నదీ తీరపు సంతలో చిన్ని చేయూత",
+    "title": "పసిడి చేలో పట్టుదల గెలుపు",
     "narration": [
-     "నది ఒడ్డు సంతలో పండ్ల బుట్టతో తాబేలు తాత నడవలేక ఆగాడు.",
-     "అది చూసిన బుజ్జి బాతు పిల్ల వెంటనే పరుగెత్తుకుంటూ వెళ్లి బుట్టను భుజాన ఎత్తుకుంది.",
-     "ఇద్దరూ కలిసి అడుగులో అడుగు వేస్తూ మెల్లగా ఎత్తైన బల్లపైకి బుట్టను చేర్చారు.",
-     "తాత ప్రేమగా అందించిన తియ్యని పండును తీసుకుని బుజ్జి ఎంతో మురిసిపోయింది."
+     "పండిన చేలో పైనున్న గింజ కోసం ఎగిరిన చిట్టి కిందపడిపోయింది.",
+     "స్నేహితుడు చింటూ చిరునవ్వుతో భుజం తట్టి, మళ్లీ ప్రయత్నించమని ధైర్యం చెప్పాడు.",
+     "చిట్టి కన్నీళ్లు తుడుచుకుని, రెట్టింపు ఉత్సాహంతో మరోసారి ఎగరడానికి సిద్ధమైంది.",
+     "గాల్లోకి బలంగా దూకి, గింజను అందుకుని ఇద్దరూ ఆనందంతో గంతులు వేశారు."
     ],
-    "caption": "వృద్ధుల భారంలో చిరు భాగం పంచుకుంటే, లభించే ఆశీర్వాదం జీవితాంతం వెన్నంటే ఉంటుంది! ❤️🤝",
-    "moral": "పెద్దల నడకకు చిన్ని ఆసరాగా నిలవడమే మన హృదయానికి దక్కే అత్యున్నత సంస్కారం.",
-    "question": "మీరు ఈ రోజు ఏ పెద్దవారికైనా ఇలాంటి చిన్న సాయం చేశారా?",
+    "caption": "కిందపడ్డామని ఆగిపోతే గెలుపు రాదు, లేచి మళ్లీ ప్రయత్నిస్తే విజయం ఖాయం! మీ మిత్రుడికి షేర్ చేయండి.",
+    "moral": "ఓటమికి కుంగిపోకుండా తిరిగి లేచే మనస్తత్వమే చివరకు మనల్ని గెలుపు తీరానికి చేరుస్తుంది.",
+    "question": "మీరు ఏదైనా పనిలో విఫలమైనప్పుడు మళ్లీ ప్రయత్నించి ఎప్పుడైనా గెలిచారా?",
     "characters": [
-     "A tiny, cheerful yellow duckling with fluffy down feathers, sparkling round brown eyes, and a bright sky-blue neckerchief tied neatly around its neck.",
-     "An elderly, wise olive-green tortoise with gentle wrinkled eyes, weathered textured shell, and a cozy crimson-red knitted scarf wrapped warmly around his neck."
+     "Pinky, a chubby light-brown harvest mouse with oversized ears, glossy dark eyes, and a bright yellow neck scarf.",
+     "Chintu, a plump, friendly emerald-green grasshopper with big expressive cartoon eyes and a tiny red sun hat."
     ],
-    "opening_image": "A heartwarming Pixar-style 3D close medium shot in a vibrant riverside market bathed in warm golden afternoon sunlight; on the left, an elderly olive-green tortoise in a crimson scarf pauses on a wooden ramp beside a heavy woven basket of bright oranges, and on the right, a fluffy little yellow duckling in a sky-blue neckerchief gazes at him with deep concern, both characters large, clearly detailed, and side by side.",
+    "opening_image": "Pixar-style 3D animated close medium shot, warm golden sunset lighting in a ripe paddy field at harvest. Pinky, a cute chubby light-brown mouse wearing a yellow scarf, and Chintu, a small green grasshopper wearing a red sun hat, sit side by side on golden straw near a tall paddy sheaf, looking up with bright curious eyes filling most of the frame.",
     "beats": [
-     "The elderly tortoise struggles to lift the heavy basket up the ramp, his legs trembling slightly as the basket wobbles, while the yellow duckling gasps softly and steps forward with determined compassion in its wide eyes.",
-     "The yellow duckling scurries quickly to the underside of the heavy basket, bracing its soft feathered back and small wings against the wicker base to take on the weight, puffing its cheeks as the tortoise looks down with touched surprise.",
-     "Moving rhythmically together, the tortoise and duckling push upward step by steady step until the woven basket lands safely on the flat wooden market dock with a soft wooden thud and a tiny spray of golden dust.",
-     "Breathing a sigh of warm relief, the tortoise gently pats the duckling's head and hands it a shiny orange, while the duckling hugs the fruit to its chest and beams with joyful pride in the glowing sunlight."
+     "Pinky jumps ambitiously toward the tall golden sheaf, misses the stem by inches, and tumbles comically into a soft pile of loose hay with a small puff of golden dust, sitting up with droopy ears.",
+     "Chintu hops over, gently brushes the straw off Pinky's yellow scarf, pats Pinky's shoulder encouragingly with a warm smile, and demonstrates a crouch-and-spring jump gesture.",
+     "Pinky wipes his nose, nods resolutely with gleaming determined eyes, crouches deep into the straw, wiggling his tail and tensing his tiny legs to build momentum.",
+     "Pinky launches high into the air with a golden dust sparkle, lands firmly atop the golden paddy bundle, raises the ripe grain triumphantly, while Chintu jumps below cheering in wild celebration."
     ],
-    "tag": "#elderlycare",
+    "tag": "#nevergiveup",
     "hashtags": [
      "#kidsstories",
      "#moralstory",
-     "#kindnessmatters",
+     "#perseverance",
      "#telugustories"
     ],
-    "seed": 796288,
-    "looks": "A tiny, cheerful yellow duckling with fluffy down feathers, sparkling round brown eyes, and a bright sky-blue neckerchief tied neatly around its neck. AND An elderly, wise olive-green tortoise with gentle wrinkled eyes, weathered textured shell, and a cozy crimson-red knitted scarf wrapped warmly around his neck.",
+    "seed": 258935,
+    "looks": "Pinky, a chubby light-brown harvest mouse with oversized ears, glossy dark eyes, and a bright yellow neck scarf. AND Chintu, a plump, friendly emerald-green grasshopper with big expressive cartoon eyes and a tiny red sun hat.",
     "motions": [
-     "The elderly tortoise struggles to lift the heavy basket up the ramp, his legs trembling slightly as the basket wobbles, while the yellow duckling gasps softly and steps forward with determined compassion in its wide eyes. The characters look exactly the same: A tiny, cheerful yellow duckling with fluffy down feathers, sparkling round brown eyes, and a bright sky-blue neckerchief tied neatly around its neck. AND An elderly, wise olive-green tortoise with gentle wrinkled eyes, weathered textured shell, and a cozy crimson-red knitted scarf wrapped warmly around his neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "The yellow duckling scurries quickly to the underside of the heavy basket, bracing its soft feathered back and small wings against the wicker base to take on the weight, puffing its cheeks as the tortoise looks down with touched surprise. The characters look exactly the same: A tiny, cheerful yellow duckling with fluffy down feathers, sparkling round brown eyes, and a bright sky-blue neckerchief tied neatly around its neck. AND An elderly, wise olive-green tortoise with gentle wrinkled eyes, weathered textured shell, and a cozy crimson-red knitted scarf wrapped warmly around his neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Moving rhythmically together, the tortoise and duckling push upward step by steady step until the woven basket lands safely on the flat wooden market dock with a soft wooden thud and a tiny spray of golden dust. The characters look exactly the same: A tiny, cheerful yellow duckling with fluffy down feathers, sparkling round brown eyes, and a bright sky-blue neckerchief tied neatly around its neck. AND An elderly, wise olive-green tortoise with gentle wrinkled eyes, weathered textured shell, and a cozy crimson-red knitted scarf wrapped warmly around his neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Breathing a sigh of warm relief, the tortoise gently pats the duckling's head and hands it a shiny orange, while the duckling hugs the fruit to its chest and beams with joyful pride in the glowing sunlight. The characters look exactly the same: A tiny, cheerful yellow duckling with fluffy down feathers, sparkling round brown eyes, and a bright sky-blue neckerchief tied neatly around its neck. AND An elderly, wise olive-green tortoise with gentle wrinkled eyes, weathered textured shell, and a cozy crimson-red knitted scarf wrapped warmly around his neck.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+     "Pinky jumps ambitiously toward the tall golden sheaf, misses the stem by inches, and tumbles comically into a soft pile of loose hay with a small puff of golden dust, sitting up with droopy ears. The characters look exactly the same: Pinky, a chubby light-brown harvest mouse with oversized ears, glossy dark eyes, and a bright yellow neck scarf. AND Chintu, a plump, friendly emerald-green grasshopper with big expressive cartoon eyes and a tiny red sun hat.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Chintu hops over, gently brushes the straw off Pinky's yellow scarf, pats Pinky's shoulder encouragingly with a warm smile, and demonstrates a crouch-and-spring jump gesture. The characters look exactly the same: Pinky, a chubby light-brown harvest mouse with oversized ears, glossy dark eyes, and a bright yellow neck scarf. AND Chintu, a plump, friendly emerald-green grasshopper with big expressive cartoon eyes and a tiny red sun hat.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Pinky wipes his nose, nods resolutely with gleaming determined eyes, crouches deep into the straw, wiggling his tail and tensing his tiny legs to build momentum. The characters look exactly the same: Pinky, a chubby light-brown harvest mouse with oversized ears, glossy dark eyes, and a bright yellow neck scarf. AND Chintu, a plump, friendly emerald-green grasshopper with big expressive cartoon eyes and a tiny red sun hat.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Pinky launches high into the air with a golden dust sparkle, lands firmly atop the golden paddy bundle, raises the ripe grain triumphantly, while Chintu jumps below cheering in wild celebration. The characters look exactly the same: Pinky, a chubby light-brown harvest mouse with oversized ears, glossy dark eyes, and a bright yellow neck scarf. AND Chintu, a plump, friendly emerald-green grasshopper with big expressive cartoon eyes and a tiny red sun hat.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
     ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A heartwarming Pixar-style 3D close medium shot in a vibrant riverside market bathed in warm golden afternoon sunlight; on the left, an elderly olive-green tortoise in a crimson scarf pauses on a wooden ramp beside a heavy woven basket of bright oranges, and on the right, a fluffy little yellow duckling in a sky-blue neckerchief gazes at him with deep concern, both characters large, clearly detailed, and side by side. The ONLY characters in the picture: A tiny, cheerful yellow duckling with fluffy down feathers, sparkling round brown eyes, and a bright sky-blue neckerchief tied neatly around its neck. AND An elderly, wise olive-green tortoise with gentle wrinkled eyes, weathered textured shell, and a cozy crimson-red knitted scarf wrapped warmly around his neck.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Pixar-style 3D animated close medium shot, warm golden sunset lighting in a ripe paddy field at harvest. Pinky, a cute chubby light-brown mouse wearing a yellow scarf, and Chintu, a small green grasshopper wearing a red sun hat, sit side by side on golden straw near a tall paddy sheaf, looking up with bright curious eyes filling most of the frame. The ONLY characters in the picture: Pinky, a chubby light-brown harvest mouse with oversized ears, glossy dark eyes, and a bright yellow neck scarf. AND Chintu, a plump, friendly emerald-green grasshopper with big expressive cartoon eyes and a tiny red sun hat.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
    }
   ]
  }
