@@ -1,28 +1,80 @@
-run at 2026-12-22T00:32:22.298166+00:00 event=schedule
+run at 2026-12-22T07:32:05.090484+00:00 event=schedule
 MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: free Pollinations
-THIS RUN: animated (slot 2026-12-22@1)
+THIS RUN: queued (slot 2026-12-22@7)
+No queued reel waiting (the last Kaggle run made only one, or it was already posted).
 The flow folder is empty: upload more Google Flow videos to keep your own videos posting.
-Checking the Kaggle job started 23.2 h ago (2 reels: సముద్రపు ఇసుకలో చిట్టి సిక్సర్, పసిడి చేలో పట్టుదల గెలుపు)
-  Kaggle GPU working... 0 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 1 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 3 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 4 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 6 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 7 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 9 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 10 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 12 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 13 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 15 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 16 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 18 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 19 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 21 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 22 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 24 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 25 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 27 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
-  Kaggle GPU working... 28 min (gu-reel-20261221-0121 has status "KernelWorkerStatus.QUEUED")
+No saved reel to post, so this run makes a new animated reel instead (posts 1, saves 1).
+Checking the Kaggle job started 30.2 h ago (2 reels: సముద్రపు ఇసుకలో చిట్టి సిక్సర్, పసిడి చేలో పట్టుదల గెలుపు)
+  ::warning::Kaggle has kept the GPU job QUEUED for 0 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
+  The job is still QUEUED 30.2 h after it was started; stopping it and starting a fresh one.
+  Kaggle notebook telugu-reel-20261221-0121 deleted (stuck in Kaggle's queue)
+Gemini gemini-3.8-flash busy (503), retrying
+Gemini gemini-3.8-flash busy (503), retrying
+Gemini gemini-3.8-flash busy (503), retrying
+Gemini gemini-3.8-flash failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini gemini-3.7-flash busy (503), retrying
+Gemini gemini-3.7-flash busy (503), retrying
+Gemini gemini-3.7-flash busy (503), retrying
+Gemini gemini-3.7-flash failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini gemini-3.6-flash busy (503), retrying
+Gemini gemini-3.6-flash busy (503), retrying
+Gemini gemini-3.6-flash busy (503), retrying
+Gemini gemini-3.6-flash failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini gemini-3.5-flash-lite busy (503), retrying
+Story written by Gemini (gemini-3.5-flash-lite)
+  reel 1 opening picture via pollinations (the GPU redraws it in the cute style)
+Short idea 1: రైల్వే స్టేషన్ లో కురిసిన జాలి | A fluffy orange kitten with big expressive emerald green eyes, wearing a tiny sky blue woolen scarf. AND A chubby little puppy with soft brown fur, big curious dark eyes, and a bright yellow raincoat.
+  Story: పెద్ద వర్షంలో వణికిపోతున్న చిన్న కుక్కపిల్లను చూసింది. / నీలం రంగు తొడుగుతో పిల్లి గొడుగును అందించింది. / చలిలో ఉన్న దానికి ప్రేమగా ఆశ్రయం కల్పించింది. / ఇద్దరూ కలిసి వర్షంలో సంతోషంగా నడిచారు. / నీతి: ఆపదలో ఉన్న మూగ జీవాలకు చేసే సాయమే నిజమైన మానవత్వం.
+Gemini gemini-3.5-flash-lite busy (503), retrying
+Gemini gemini-3.5-flash-lite busy (503), retrying
+Story written by Gemini (gemini-3.5-flash-lite)
+Short concept attempt 1 failed: too similar to an earlier video
+Story written by Gemini (gemini-3.5-flash-lite)
+  reel 2 opening picture via pollinations (the GPU redraws it in the cute style)
+Short idea 2: అలల చెంత దాచిన తీపి నీరు | A bright orange little crab with big expressive eyes and a tiny red bowtie. AND A pastel green tiny snail with a glossy shell and large curious eyes.
+  Story: సముద్రపు ఒడ్డున చిన్ని పీత నీటి కోసం తిరుగుతోంది. / దాంతో పాటు ఉన్న బుజ్జి నత్త నీటిని జాగ్రత్తగా దాచింది. / రెండు కలిసి సముద్రపు నీటిని వెలుపలికి రాకుండా ఆపాయి. / చిన్న ప్రయత్నంతో ఒడ్డున అందమైన నీటి కుంట నిలిచింది. / నీతి: చిన్న నీటి చుక్కలను కూడబెట్టడమే మన రేపటి జీవనాధారం.
+  Kaggle push: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/saisrehan1/telugu-reel-20261222-0737
+  Kaggle GPU working... 0 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 1 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 3 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 4 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 6 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 7 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 9 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 10 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 12 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 13 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 15 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 16 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 18 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 19 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 21 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 22 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 24 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 25 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 27 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
+  Kaggle GPU working... 28 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
   ::warning::Kaggle has kept the GPU job QUEUED for 30 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
-The earlier Kaggle job has not finished, so no new job is started this run.
+No reel got enough animated scenes (see the video lines above).
 Nothing made this run; the next scheduled run will try again.

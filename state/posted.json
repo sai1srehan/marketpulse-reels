@@ -735,84 +735,87 @@
   "2026-12-21@16"
  ],
  "kaggle_pending": {
-  "kernel": "saisrehan1/telugu-reel-20261221-0121",
-  "pushed": "2026-12-21T01:21:04.957877+00:00",
+  "kernel": "saisrehan1/telugu-reel-20261222-0737",
+  "pushed": "2026-12-22T07:37:30.708951+00:00",
   "ideas": [
    {
-    "title": "సముద్రపు ఇసుకలో చిట్టి సిక్సర్",
+    "title": "రైల్వే స్టేషన్ లో కురిసిన జాలి",
     "narration": [
-     "కొబ్బరి తోట ఒడ్డున చిట్టి బ్యాట్ తిప్పబోయి కింద పడిపోయాడు.",
-     "వెంటనే బుజ్జి ఆప్యాయంగా లేపి చిట్టిలో కొత్త ఉత్సాహం నింపాడు.",
-     "ఓటమిని లెక్కచేయక చిట్టి మళ్లీ గురిపెట్టి బ్యాట్ గట్టిగా పట్టాడు.",
-     "ఈసారి బంతి ఆకాశంలోకి ఎగిరి ఇద్దరి ముఖాల్లో సంబరం నింపింది."
+     "పెద్ద వర్షంలో వణికిపోతున్న చిన్న కుక్కపిల్లను చూసింది.",
+     "నీలం రంగు తొడుగుతో పిల్లి గొడుగును అందించింది.",
+     "చలిలో ఉన్న దానికి ప్రేమగా ఆశ్రయం కల్పించింది.",
+     "ఇద్దరూ కలిసి వర్షంలో సంతోషంగా నడిచారు."
     ],
-    "caption": "ఓటమి గెలుపుకి మొదటి మెట్టు మాత్రమే! మీ స్నేహితుడికి పంపి ఉత్సాహపరచండి.",
-    "moral": "మొదటి ప్రయత్నం విఫలమైనా ఆత్మవిశ్వాసంతో మళ్లీ మొదలుపెడితే అద్భుతమైన విజయం సొంతమవుతుంది.",
-    "question": "మీరు ఎప్పుడైనా మళ్లీ ప్రయత్నించి అనుకున్నది సాధించారా?",
+    "caption": "మూగ జీవాలపై మన చూపించే చిన్న జాలే వాటికి ప్రపంచం.",
+    "moral": "ఆపదలో ఉన్న మూగ జీవాలకు చేసే సాయమే నిజమైన మానవత్వం.",
+    "question": "మీరు ఎప్పుడైనా వర్షంలో తడిచిన మూగ జీవాలకు సాయం చేశారా?",
     "characters": [
-     "Chitti is a tiny cheerful bright orange hermit crab with huge expressive black eyes and a bright red cricket cap on his shell.",
-     "Bujji is a chubby friendly sea-green turtle with warm gentle eyes and a snug yellow sweatband across his forehead."
+     "A fluffy orange kitten with big expressive emerald green eyes, wearing a tiny sky blue woolen scarf.",
+     "A chubby little puppy with soft brown fur, big curious dark eyes, and a bright yellow raincoat."
     ],
-    "opening_image": "A bright Pixar-style medium close-up in a sunlit coconut grove beside a sparkling turquoise sea, showing Chitti the tiny orange hermit crab in a red cap holding a small driftwood bat, standing side by side with Bujji the chubby green turtle wearing a yellow sweatband, both large and smiling brightly at the viewer.",
+    "opening_image": "A warm cinematic medium shot near a brightly lit railway station platform during a gentle rain, where the orange kitten with a sky-blue scarf and the brown puppy in a yellow raincoat stand side by side, looking directly at the camera with large expressive eyes.",
     "beats": [
-     "Bujji rolls a smooth round coconut like a bowling ball, while Chitti enthusiastically swings his bat, misses completely, spins around in a dizzy blur, and flops backward onto his shell in the soft sand.",
-     "Bujji quickly waddles over, gently flips Chitti back onto his tiny feet, dusts off his red cap, and gives him an affectionate high-five while pointing encouragingly toward the pitch.",
-     "Chitti shakes his head, grips the driftwood bat firmly with determination gleaming in his big eyes, and takes a confident batting stance as Bujji trots back and rolls the coconut again.",
-     "Chitti swings smoothly with perfect timing, cracking the coconut ball high into the sunny sky over a sandcastle, then leaps up into Bujji's open arms as both celebrate with happy cheers."
+     "The brown puppy shivers slightly under the heavy rain near the railway tracks, while the orange kitten looks at it with deep concern and opens its eyes wide.",
+     "The orange kitten steps forward and holds a tiny red umbrella over the shivering puppy, its face softening into a warm, comforting smile.",
+     "The brown puppy stops shivering, wags its tail happily, and bumps its head affectionately against the kitten in gratitude.",
+     "Both animals turn together and walk side by side under the umbrella along the platform, leaving glowing little paw print sparks on the wet ground."
     ],
-    "tag": "#nevergiveup",
+    "tag": "#animalrescue",
     "hashtags": [
-     "#perseverance",
-     "#teluguanimation"
+     "#telugureels",
+     "#telugu",
+     "#teluguanimation",
+     "#trending",
+     "#kindness"
     ],
-    "seed": 771538,
-    "looks": "Chitti is a tiny cheerful bright orange hermit crab with huge expressive black eyes and a bright red cricket cap on his shell. AND Bujji is a chubby friendly sea-green turtle with warm gentle eyes and a snug yellow sweatband across his forehead.",
+    "seed": 458699,
+    "looks": "A fluffy orange kitten with big expressive emerald green eyes, wearing a tiny sky blue woolen scarf. AND A chubby little puppy with soft brown fur, big curious dark eyes, and a bright yellow raincoat.",
     "motions": [
-     "Bujji rolls a smooth round coconut like a bowling ball, while Chitti enthusiastically swings his bat, misses completely, spins around in a dizzy blur, and flops backward onto his shell in the soft sand. The characters look exactly the same: Chitti is a tiny cheerful bright orange hermit crab with huge expressive black eyes and a bright red cricket cap on his shell. AND Bujji is a chubby friendly sea-green turtle with warm gentle eyes and a snug yellow sweatband across his forehead.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Bujji quickly waddles over, gently flips Chitti back onto his tiny feet, dusts off his red cap, and gives him an affectionate high-five while pointing encouragingly toward the pitch. The characters look exactly the same: Chitti is a tiny cheerful bright orange hermit crab with huge expressive black eyes and a bright red cricket cap on his shell. AND Bujji is a chubby friendly sea-green turtle with warm gentle eyes and a snug yellow sweatband across his forehead.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Chitti shakes his head, grips the driftwood bat firmly with determination gleaming in his big eyes, and takes a confident batting stance as Bujji trots back and rolls the coconut again. The characters look exactly the same: Chitti is a tiny cheerful bright orange hermit crab with huge expressive black eyes and a bright red cricket cap on his shell. AND Bujji is a chubby friendly sea-green turtle with warm gentle eyes and a snug yellow sweatband across his forehead.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Chitti swings smoothly with perfect timing, cracking the coconut ball high into the sunny sky over a sandcastle, then leaps up into Bujji's open arms as both celebrate with happy cheers. The characters look exactly the same: Chitti is a tiny cheerful bright orange hermit crab with huge expressive black eyes and a bright red cricket cap on his shell. AND Bujji is a chubby friendly sea-green turtle with warm gentle eyes and a snug yellow sweatband across his forehead.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+     "The brown puppy shivers slightly under the heavy rain near the railway tracks, while the orange kitten looks at it with deep concern and opens its eyes wide. The characters look exactly the same: A fluffy orange kitten with big expressive emerald green eyes, wearing a tiny sky blue woolen scarf. AND A chubby little puppy with soft brown fur, big curious dark eyes, and a bright yellow raincoat.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The orange kitten steps forward and holds a tiny red umbrella over the shivering puppy, its face softening into a warm, comforting smile. The characters look exactly the same: A fluffy orange kitten with big expressive emerald green eyes, wearing a tiny sky blue woolen scarf. AND A chubby little puppy with soft brown fur, big curious dark eyes, and a bright yellow raincoat.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The brown puppy stops shivering, wags its tail happily, and bumps its head affectionately against the kitten in gratitude. The characters look exactly the same: A fluffy orange kitten with big expressive emerald green eyes, wearing a tiny sky blue woolen scarf. AND A chubby little puppy with soft brown fur, big curious dark eyes, and a bright yellow raincoat.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Both animals turn together and walk side by side under the umbrella along the platform, leaving glowing little paw print sparks on the wet ground. The characters look exactly the same: A fluffy orange kitten with big expressive emerald green eyes, wearing a tiny sky blue woolen scarf. AND A chubby little puppy with soft brown fur, big curious dark eyes, and a bright yellow raincoat.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
     ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A bright Pixar-style medium close-up in a sunlit coconut grove beside a sparkling turquoise sea, showing Chitti the tiny orange hermit crab in a red cap holding a small driftwood bat, standing side by side with Bujji the chubby green turtle wearing a yellow sweatband, both large and smiling brightly at the viewer. The ONLY characters in the picture: Chitti is a tiny cheerful bright orange hermit crab with huge expressive black eyes and a bright red cricket cap on his shell. AND Bujji is a chubby friendly sea-green turtle with warm gentle eyes and a snug yellow sweatband across his forehead.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A warm cinematic medium shot near a brightly lit railway station platform during a gentle rain, where the orange kitten with a sky-blue scarf and the brown puppy in a yellow raincoat stand side by side, looking directly at the camera with large expressive eyes. The ONLY characters in the picture: A fluffy orange kitten with big expressive emerald green eyes, wearing a tiny sky blue woolen scarf. AND A chubby little puppy with soft brown fur, big curious dark eyes, and a bright yellow raincoat.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
    },
    {
-    "title": "పసిడి చేలో పట్టుదల గెలుపు",
+    "title": "అలల చెంత దాచిన తీపి నీరు",
     "narration": [
-     "పండిన చేలో పైనున్న గింజ కోసం ఎగిరిన చిట్టి కిందపడిపోయింది.",
-     "స్నేహితుడు చింటూ చిరునవ్వుతో భుజం తట్టి, మళ్లీ ప్రయత్నించమని ధైర్యం చెప్పాడు.",
-     "చిట్టి కన్నీళ్లు తుడుచుకుని, రెట్టింపు ఉత్సాహంతో మరోసారి ఎగరడానికి సిద్ధమైంది.",
-     "గాల్లోకి బలంగా దూకి, గింజను అందుకుని ఇద్దరూ ఆనందంతో గంతులు వేశారు."
+     "సముద్రపు ఒడ్డున చిన్ని పీత నీటి కోసం తిరుగుతోంది.",
+     "దాంతో పాటు ఉన్న బుజ్జి నత్త నీటిని జాగ్రత్తగా దాచింది.",
+     "రెండు కలిసి సముద్రపు నీటిని వెలుపలికి రాకుండా ఆపాయి.",
+     "చిన్న ప్రయత్నంతో ఒడ్డున అందమైన నీటి కుంట నిలిచింది."
     ],
-    "caption": "కిందపడ్డామని ఆగిపోతే గెలుపు రాదు, లేచి మళ్లీ ప్రయత్నిస్తే విజయం ఖాయం! మీ మిత్రుడికి షేర్ చేయండి.",
-    "moral": "ఓటమికి కుంగిపోకుండా తిరిగి లేచే మనస్తత్వమే చివరకు మనల్ని గెలుపు తీరానికి చేరుస్తుంది.",
-    "question": "మీరు ఏదైనా పనిలో విఫలమైనప్పుడు మళ్లీ ప్రయత్నించి ఎప్పుడైనా గెలిచారా?",
+    "caption": "ప్రతి చిన్న చుక్క భవిష్యత్తు కోసం ఎంతో విలువైనది.",
+    "moral": "చిన్న నీటి చుక్కలను కూడబెట్టడమే మన రేపటి జీవనాధారం.",
+    "pp_question": "మీరు ఇంట్లో నీటిని ఎలా దాస్తారు?",
     "characters": [
-     "Pinky, a chubby light-brown harvest mouse with oversized ears, glossy dark eyes, and a bright yellow neck scarf.",
-     "Chintu, a plump, friendly emerald-green grasshopper with big expressive cartoon eyes and a tiny red sun hat."
+     "A bright orange little crab with big expressive eyes and a tiny red bowtie.",
+     "A pastel green tiny snail with a glossy shell and large curious eyes."
     ],
-    "opening_image": "Pixar-style 3D animated close medium shot, warm golden sunset lighting in a ripe paddy field at harvest. Pinky, a cute chubby light-brown mouse wearing a yellow scarf, and Chintu, a small green grasshopper wearing a red sun hat, sit side by side on golden straw near a tall paddy sheaf, looking up with bright curious eyes filling most of the frame.",
+    "opening_image": "A close medium shot of a bright orange little crab wearing a tiny red bowtie and a pastel green tiny snail with a glossy shell, standing side by side and fully visible on damp sand near a sunlit coconut grove by the sea, cinematic warm lighting.",
     "beats": [
-     "Pinky jumps ambitiously toward the tall golden sheaf, misses the stem by inches, and tumbles comically into a soft pile of loose hay with a small puff of golden dust, sitting up with droopy ears.",
-     "Chintu hops over, gently brushes the straw off Pinky's yellow scarf, pats Pinky's shoulder encouragingly with a warm smile, and demonstrates a crouch-and-spring jump gesture.",
-     "Pinky wipes his nose, nods resolutely with gleaming determined eyes, crouches deep into the straw, wiggling his tail and tensing his tiny legs to build momentum.",
-     "Pinky launches high into the air with a golden dust sparkle, lands firmly atop the golden paddy bundle, raises the ripe grain triumphantly, while Chintu jumps below cheering in wild celebration."
+     "The orange crab quickly scuttles across the wet sand, waving its tiny claws with an anxious and hurried expression.",
+     "The green snail slowly glides forward, pushing a tiny smooth pebble to block a small leaking stream of water in the sand.",
+     "Both characters team up, gently patting moist sand together to form a tiny, secure wall around a small puddle of fresh water.",
+     "They turn to face each other with huge joyful smiles, raising their tiny claws and antennae in a proud, happy cheer as gentle sea spray glistens around them."
     ],
-    "tag": "#nevergiveup",
+    "tag": "#watersaving",
     "hashtags": [
-     "#kidsstories",
-     "#moralstory",
-     "#perseverance",
-     "#telugustories"
+     "#telugureels",
+     "#telugu",
+     "#teluguanimation",
+     "#trending"
     ],
-    "seed": 258935,
-    "looks": "Pinky, a chubby light-brown harvest mouse with oversized ears, glossy dark eyes, and a bright yellow neck scarf. AND Chintu, a plump, friendly emerald-green grasshopper with big expressive cartoon eyes and a tiny red sun hat.",
+    "seed": 19323,
+    "looks": "A bright orange little crab with big expressive eyes and a tiny red bowtie. AND A pastel green tiny snail with a glossy shell and large curious eyes.",
     "motions": [
-     "Pinky jumps ambitiously toward the tall golden sheaf, misses the stem by inches, and tumbles comically into a soft pile of loose hay with a small puff of golden dust, sitting up with droopy ears. The characters look exactly the same: Pinky, a chubby light-brown harvest mouse with oversized ears, glossy dark eyes, and a bright yellow neck scarf. AND Chintu, a plump, friendly emerald-green grasshopper with big expressive cartoon eyes and a tiny red sun hat.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Chintu hops over, gently brushes the straw off Pinky's yellow scarf, pats Pinky's shoulder encouragingly with a warm smile, and demonstrates a crouch-and-spring jump gesture. The characters look exactly the same: Pinky, a chubby light-brown harvest mouse with oversized ears, glossy dark eyes, and a bright yellow neck scarf. AND Chintu, a plump, friendly emerald-green grasshopper with big expressive cartoon eyes and a tiny red sun hat.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Pinky wipes his nose, nods resolutely with gleaming determined eyes, crouches deep into the straw, wiggling his tail and tensing his tiny legs to build momentum. The characters look exactly the same: Pinky, a chubby light-brown harvest mouse with oversized ears, glossy dark eyes, and a bright yellow neck scarf. AND Chintu, a plump, friendly emerald-green grasshopper with big expressive cartoon eyes and a tiny red sun hat.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
-     "Pinky launches high into the air with a golden dust sparkle, lands firmly atop the golden paddy bundle, raises the ripe grain triumphantly, while Chintu jumps below cheering in wild celebration. The characters look exactly the same: Pinky, a chubby light-brown harvest mouse with oversized ears, glossy dark eyes, and a bright yellow neck scarf. AND Chintu, a plump, friendly emerald-green grasshopper with big expressive cartoon eyes and a tiny red sun hat.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
+     "The orange crab quickly scuttles across the wet sand, waving its tiny claws with an anxious and hurried expression. The characters look exactly the same: A bright orange little crab with big expressive eyes and a tiny red bowtie. AND A pastel green tiny snail with a glossy shell and large curious eyes.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "The green snail slowly glides forward, pushing a tiny smooth pebble to block a small leaking stream of water in the sand. The characters look exactly the same: A bright orange little crab with big expressive eyes and a tiny red bowtie. AND A pastel green tiny snail with a glossy shell and large curious eyes.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "Both characters team up, gently patting moist sand together to form a tiny, secure wall around a small puddle of fresh water. The characters look exactly the same: A bright orange little crab with big expressive eyes and a tiny red bowtie. AND A pastel green tiny snail with a glossy shell and large curious eyes.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces.",
+     "They turn to face each other with huge joyful smiles, raising their tiny claws and antennae in a proud, happy cheer as gentle sea spray glistens around them. The characters look exactly the same: A bright orange little crab with big expressive eyes and a tiny red bowtie. AND A pastel green tiny snail with a glossy shell and large curious eyes.. Cute stylized Pixar-style 3D cartoon animation, smooth natural motion, consistent faces."
     ],
-    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. Pixar-style 3D animated close medium shot, warm golden sunset lighting in a ripe paddy field at harvest. Pinky, a cute chubby light-brown mouse wearing a yellow scarf, and Chintu, a small green grasshopper wearing a red sun hat, sit side by side on golden straw near a tall paddy sheaf, looking up with bright curious eyes filling most of the frame. The ONLY characters in the picture: Pinky, a chubby light-brown harvest mouse with oversized ears, glossy dark eyes, and a bright yellow neck scarf. AND Chintu, a plump, friendly emerald-green grasshopper with big expressive cartoon eyes and a tiny red sun hat.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
+    "still_prompt": "Adorable stylized 3D cartoon, still frame from a modern Pixar or Disney animated feature film. A close medium shot of a bright orange little crab wearing a tiny red bowtie and a pastel green tiny snail with a glossy shell, standing side by side and fully visible on damp sand near a sunlit coconut grove by the sea, cinematic warm lighting. The ONLY characters in the picture: A bright orange little crab with big expressive eyes and a tiny red bowtie. AND A pastel green tiny snail with a glossy shell and large curious eyes.. No other people or animals. Cute cartoon characters with big round heads, huge sparkling glossy eyes, small rounded bodies, soft smooth simplified textures, friendly appealing faces with clear expressions, clean simple shapes, each character clearly separated and fully visible (not overlapping), any people are wholesome kids in modest fully clothed outfits, bright warm cinematic lighting, vibrant saturated colours, soft depth of field, high quality 3D render, subsurface scattering. Not realistic, not photographic, not creepy. No text, no watermark."
    }
   ]
  }
