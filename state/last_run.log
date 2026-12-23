@@ -1,8 +1,10 @@
-run at 2026-12-23T06:18:29.814235+00:00 event=workflow_dispatch
+run at 2026-12-23T07:26:59.900344+00:00 event=workflow_dispatch
 MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: Nano Banana (Gemini), then free Pollinations
-THIS RUN: animated (slot 2026-12-23@1)
+THIS RUN: queued (slot 2026-12-23@7)
+No queued reel waiting (the last Kaggle run made only one, or it was already posted).
 The flow folder is empty: upload more Google Flow videos to keep your own videos posting.
-Checking the Kaggle job started 22.7 h ago (2 reels: రైల్వే స్టేషన్ లో కురిసిన జాలి, అలల చెంత దాచిన తీపి నీరు)
+No saved reel to post, so this run makes a new animated reel instead (posts 1, saves 1).
+Checking the Kaggle job started 23.8 h ago (2 reels: రైల్వే స్టేషన్ లో కురిసిన జాలి, అలల చెంత దాచిన తీపి నీరు)
   Kaggle GPU working... 0 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 1 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 3 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
@@ -25,4 +27,44 @@ Checking the Kaggle job started 22.7 h ago (2 reels: రైల్వే స్�
   Kaggle GPU working... 28 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
   ::warning::Kaggle has kept the GPU job QUEUED for 30 min (Kaggle has no free T4 GPU right now, or this account already has GPU jobs running). Not waiting longer; a later run collects it once it runs, or replaces it if it is still stuck.
 The earlier Kaggle job has not finished, so no new job is started this run.
-Nothing made this run; the next scheduled run will try again.
+::warning::No reel posted for 15 h (Kaggle GPU not delivering). Posting a narrated picture-story reel instead (no GPU needed).
+Gemini gemini-3.8-flash error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=100)
+Gemini gemini-3.7-flash busy (503), retrying
+Gemini gemini-3.7-flash error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=100)
+Gemini gemini-3.6-flash busy (503), retrying
+Gemini gemini-3.6-flash busy (503), retrying
+Gemini gemini-3.6-flash busy (503), retrying
+Gemini gemini-3.6-flash failed: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini gemini-3.5-flash-lite busy (503), retrying
+Story written by Gemini (gemini-3.5-flash-lite)
+AI Pixar story: సముద్రపు ఒడ్డున ఇసుక కోట సవాల్ | chinni_crab: A cute, small bright orange crab with big shiny black eyes, wearing a tiny blue shell hat. | pintu_turtle: A friendly baby green turtle with a polished round shell and a cheerful, wide smiling face.
+Clip files found per story: {"snake_friend": 0, "lion_mouse": 0, "tortoise_rabbit": 0, "crow_fox": 0, "clever_rabbit": 0}
+Story: సముద్రపు ఒడ్డున ఇసుక కోట సవాల్ (px-2e7d33ce)
+Music: synthesized playful instrumental
+  ::warning::Nano Banana not available with this Gemini key (free picture quota used up, or the image model needs billing): 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er. Using the free Pollinations pictures instead.
+  shot 1/6 keyframe via pollinations
+  waiting 38s for the free image tier
+  shot 2/6 keyframe via pollinations
+  waiting 38s for the free image tier
+  shot 3/6 keyframe via pollinations
+  waiting 37s for the free image tier
+  shot 4/6 keyframe via pollinations
+  waiting 39s for the free image tier
+  image attempt 1 failed: 503 {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full
+  waiting 44s for the free image tier
+  shot 5/6 keyframe via pollinations
+  waiting 38s for the free image tier
+  shot 6/6 keyframe via pollinations
+Pixar clips ready in out/pixar/px-2e7d33ce/ (6 of 6 shots)
+Cinematic clip mode: 6 clips
+Built out/reel.mp4 (7.1 MB, 44s)
