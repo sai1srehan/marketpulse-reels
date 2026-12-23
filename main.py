@@ -4127,7 +4127,7 @@ def generate():
             if generate_devotional_post(state, ig):
                 return
         quiet_h = hours_since_last_post(state)
-        limit_h = float(os.getenv("FALLBACK_STORY_HOURS", "20"))
+        limit_h = float(os.getenv("FALLBACK_STORY_HOURS", "3"))
         if not (task in ("animated", "queued") and limit_h > 0 and quiet_h >= limit_h):
             print("Nothing made this run; the next scheduled run will try again.")
             set_output("has_post", "false")
