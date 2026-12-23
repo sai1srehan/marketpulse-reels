@@ -1770,8 +1770,86 @@ def pixar_shots(story):
     return scenes, looks
 
 
-def free_image(prompt, seed, path):
-    """Pixar-style keyframe from a free model. Returns the provider name."""
+_NANO = {"models": None, "off": ""}
+
+
+def nano_models():
+    """Gemini image models ("Nano Banana") your GEMINI_API_KEY can use, best first (or GEMINI_IMAGE_MODEL)."""
+    if _NANO["models"] is not None:
+        return _NANO["models"]
+    forced = [m.strip() for m in (os.getenv("GEMINI_IMAGE_MODEL") or "").split(",") if m.strip()]
+    found = []
+    try:
+        r = requests.get("https://generativelanguage.googleapis.com/v1beta/models", headers={"x-goog-api-key": gemini_key()},
+                         params={"pageSize": 200}, timeout=30)
+        r.raise_for_status()
+        for md in r.json().get("models", []):
+            name = md.get("name", "").replace("models/", "")
+            mm = re.fullmatch(r"gemini-(\d+(?:\.\d+)*)-(flash|pro)(?:-lite)?-image(?:-preview)?(?:-\d+)?", name)
+            # flash = "Nano Banana" (has a free quota). "Nano Banana Pro" is paid only: used only if you name it in
+            # the GEMINI_IMAGE_MODEL variable, so the bot never runs up a bill by itself
+            if mm and mm.group(2) == "flash" and "generateContent" in md.get("supportedGenerationMethods", []):
+                found.append((tuple(int(x) for x in mm.group(1).split(".")), name))
+    except Exception as e:
+        print(f"  Nano Banana model list failed ({str(e)[:120]})")
+    found.sort(reverse=True)
+    _NANO["models"] = list(dict.fromkeys(forced + [n for _, n in found][:3] + ["gemini-2.5-flash-image"]))
+    return _NANO["models"]
+
+
+def nano_banana_image(prompt, path, refs=()):
+    """Picture from Google's Nano Banana (Gemini image model) with your GEMINI_API_KEY, 9:16. refs = earlier pictures
+    to copy the characters from, so they look the same in every shot. Returns the model name; raises on failure."""
+    if _NANO["off"]:
+        raise RuntimeError(_NANO["off"])
+    parts = [{"inline_data": {"mime_type": "image/png", "data": base64.b64encode(pathlib.Path(r).read_bytes()).decode()}}
+             for r in refs if pathlib.Path(r).exists()]
+    text = prompt + (" Keep every character EXACTLY as in the reference picture (same species, colours, clothes, face), "
+                     "new pose and scene as described." if parts else "") + " Vertical 9:16 picture, no text, no letters."
+    last = ""
+    for model in nano_models():
+        try:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                              headers={"x-goog-api-key": gemini_key(), "Content-Type": "application/json"},
+                              json={"contents": [{"role": "user", "parts": parts + [{"text": text}]}],
+                                    "generationConfig": {"responseModalities": ["IMAGE"],
+                                                         "imageConfig": {"aspectRatio": "9:16"}}}, timeout=150)
+            if r.status_code in (404, 400) and "imageConfig" in r.text:   # older model: no aspect-ratio option
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                  headers={"x-goog-api-key": gemini_key(), "Content-Type": "application/json"},
+                                  json={"contents": [{"role": "user", "parts": parts + [{"text": text}]}],
+                                        "generationConfig": {"responseModalities": ["TEXT", "IMAGE"]}}, timeout=150)
+            if r.status_code == 404:
+                continue
+            if r.status_code in (429, 403, 401) or (r.status_code == 400 and "billing" in r.text.lower()):
+                last = f"{r.status_code} {r.text[:160]}"
+                continue
+            r.raise_for_status()
+            for c in r.json().get("candidates", []):
+                for prt in (c.get("content") or {}).get("parts", []):
+                    blob = prt.get("inlineData") or prt.get("inline_data")
+                    if blob and blob.get("data"):
+                        Image.open(__import__("io").BytesIO(base64.b64decode(blob["data"]))).convert("RGB").save(path)
+                        return f"Nano Banana ({model})"
+            last = f"no picture returned: {str(r.json())[:160]}"
+        except Exception as e:
+            last = str(e)[:200]
+    if "429" in last or "billing" in last.lower() or "403" in last:
+        # quota/billing: stop asking for the rest of this run (saves minutes); Pollinations takes over
+        _NANO["off"] = f"Nano Banana unavailable this run ({last[:120]})"
+        print(f"  ::warning::Nano Banana not available with this Gemini key (free picture quota used up, or the "
+              f"image model needs billing): {last[:160]}. Using the free Pollinations pictures instead.")
+    raise RuntimeError(last or "Nano Banana failed")
+
+
+def free_image(prompt, seed, path, refs=()):
+    """Pixar-style keyframe: Nano Banana (your Gemini key) first, then the free models. Returns the provider name."""
+    if gemini_key() and os.getenv("NANO_BANANA", "1") != "0":
+        try:
+            return nano_banana_image(prompt, path, refs)
+        except Exception as e:
+            if not _NANO["off"]:
+                print(f"  Nano Banana failed ({str(e)[:160]}); trying the free picture services")
     hf = (os.getenv("HF_TOKEN") or "").strip()
     if hf:
         try:
@@ -1852,7 +1930,9 @@ def make_pixar_clips(story, force=False):
         try:
             if force or not still.exists():
                 # scene first: image models weight the start of the prompt most, so the action must lead
-                prov = free_image(f"{scene} {looks} {PIXAR_STILL}.", seed + i, still)
+                # shots 2+ copy the characters from shot 1 (Nano Banana uses it as a reference picture)
+                prov = free_image(f"{scene} {looks} {PIXAR_STILL}.", seed + i, still,
+                                  refs=[kf / "shot1.png"] if i > 1 else ())
                 cover_fit(still)
                 print(f"  shot {i}/{len(scenes)} keyframe via {prov}")
             still_to_clip(still, clip, secs, CAMERA_MOVES[(i - 1) % len(CAMERA_MOVES)])
@@ -4016,7 +4096,8 @@ def generate():
     print(f"MODE: PIXAR_STORIES={os.getenv('PIXAR_STORIES', '0')} MANUAL_VIDEOS={os.getenv('MANUAL_VIDEOS', '0')} "
           f"OMNI_VIDEOS={os.getenv('OMNI_VIDEOS', '0')} | story AI: "
           f"{'Gemini' if gemini_key() else 'Claude' if anthropic_key() else 'free Pollinations'} | "
-          f"images: {'Hugging Face' if os.getenv('HF_TOKEN') else 'free Pollinations'}")
+          f"images: {'Nano Banana (Gemini), then ' if gemini_key() and os.getenv('NANO_BANANA', '1') != '0' else ''}"
+          f"{'Hugging Face' if os.getenv('HF_TOKEN') else 'free Pollinations'}")
     if manual_wanted():
         if not generate_manual(state, ig):
             set_output("has_post", "false")
