@@ -1,8 +1,8 @@
-run at 2026-12-23T02:17:54.350650+00:00 event=schedule
-MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: free Pollinations
+run at 2026-12-23T06:18:29.814235+00:00 event=workflow_dispatch
+MODE: PIXAR_STORIES=1 MANUAL_VIDEOS=0 OMNI_VIDEOS=0 | story AI: Gemini | images: Nano Banana (Gemini), then free Pollinations
 THIS RUN: animated (slot 2026-12-23@1)
 The flow folder is empty: upload more Google Flow videos to keep your own videos posting.
-Checking the Kaggle job started 18.7 h ago (2 reels: రైల్వే స్టేషన్ లో కురిసిన జాలి, అలల చెంత దాచిన తీపి నీరు)
+Checking the Kaggle job started 22.7 h ago (2 reels: రైల్వే స్టేషన్ లో కురిసిన జాలి, అలల చెంత దాచిన తీపి నీరు)
   Kaggle GPU working... 0 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 1 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
   Kaggle GPU working... 3 min (gu-reel-20261222-0737 has status "KernelWorkerStatus.QUEUED")
